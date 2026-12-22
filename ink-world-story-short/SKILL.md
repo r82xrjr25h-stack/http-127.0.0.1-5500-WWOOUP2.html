@@ -172,6 +172,7 @@ const dawn = { at: at.morn, n: 10, draw: (f) => {
 - Looking the other way (camera toward +z) turns the scene dark. Keep a second copy of each light with `dir` z negative, or a side light when the shot turns round.
 - A view through a spyglass is a ring fixed to the camera. Its material must write 0 into alpha (`CustomBlending`, `blendSrcAlpha: ZeroFactor`), otherwise the ink lines of the scene shine through the black.
 - A word on a map or sign must not touch a face: keep it on the other side of the frame for the whole move, not only in the first frame.
+- A crowd (`Troop`) turns edge-on during a dissolve when it is placed before `setCam()`: two scenes with two cameras are drawn in turn. End every `draw()` with `faceTroops()`. After the big render, look at 4 frames in the middle of every dissolve.
 - A crowd hidden behind a wall must show heads and shoulders. Hats alone read as a row of stones.
 - The last two seconds need one more small event after the last word starts (a loaf falls on the boss's hat), or the film ends on a still picture.
 - The payoff shot needs faces in it. A huge object turning alone looks small: put two people with their backs to us in the foreground, then let them turn round.
