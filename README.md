@@ -1,0 +1,9 @@
+# Ink World Story Shorts
+
+- `TOPICS.md`: the ten topics in making order, with hook, joke, mechanism, last line, facts and sources
+- `ink-world-story-short/`: the skill. Start with `SKILL.md`; the style studies are in `references/`, the render engine in `engine/`
+- `ink-world-story-short.skill`: the same skill packed for upload
+- `demo/gold-box-opening-14s.mp4`: test film made with the engine (first 14 seconds of a script)
+- `research/`: 28 researched topic candidates with fact checks
+
+Make a film: copy `engine/` to a new folder, run `bash setup.sh`, then `./make.sh` lists every step.

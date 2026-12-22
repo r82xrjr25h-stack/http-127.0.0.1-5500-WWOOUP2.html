@@ -1,0 +1,17 @@
+HOOK | N | He lowered a wooden box into the sea, and by morning, there was gold in it.
+CHORUS | N | And the whole pier laughs, because all this harbor ever gives anyone is boots.
+WORLD | N | You see, he swears the sea is full of gold, and his box just has to sit there and drink it.
+WORLD | N | So two rich men lower the box themselves, on their own rope, and guard it all night.
+JAB | D | If I catch a cod, do I still get paid?
+COUNT | N | Nobody comes near it.
+COUNT | N | But at sunrise they pull it up, and there's gold in the bottom.
+CHORUS | N | Now the whole town lines up to hand him its savings, and the only one they laugh at is the old woman asking how it works.
+TURN | N | Then one Monday, every single box comes up empty.
+COUNT | N | Tuesday, empty.
+COUNT | N | By Friday, all they've caught is another boot.
+JAB2 | N | And the whole town just shrugs, and sits back down to wait.
+JAB2 | D | The sea's just tired. Let it rest.
+BLOW | N | But his office is empty too, and he's on a ship to Europe with their money.
+MECH | N | All those nights, while they sat up top guarding the rope, his partner was walking along the bottom in a diving suit.
+MECH | N | He'd open their box, drop in a pinch of gold, and walk home for breakfast.
+CLOSE | N | They guarded that box all night so nobody could take gold out, and never once wondered who was putting it in.

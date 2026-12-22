@@ -1,0 +1,134 @@
+---
+name: ink-world-story-short
+description: Make a finished 60-70 second vertical cartoon story Short (1080x1920) where ink-outlined, white-headed cut-out characters act inside a deep 3D storybook world, told by one dry narrator with 1-3 word captions. Covers topic choice, fact check, script with linter, three.js render engine, camera, acting, music, effects, mix and QA. Use it whenever the user wants a Short, Reel or TikTok like "How a Mirror Rigged a Horse Race", "The Ancient Jar That Warned an Empire" or the railroad-gap film, says "ink world", "storybook 3D style", "this cartoon style", "clever trick story", "everyone laughed but he was right", asks for topic ideas or a script for such a channel, or wants one scene, character or set in that look, even if they do not name the skill.
+---
+
+# Ink World Story Short
+
+One person does one odd thing, everybody laughs three times, and the last word turns the laugh round. The picture is flat ink people inside a real 3D world, and the camera never fully stops.
+
+The style was measured on three films (Mirror, Jar, Rail). Copy the **grammar**: pace, camera, ink, light, captions, story mechanics. Never copy their characters, sets, sentences, plots or tunes. That keeps the channel original, which matters for monetisation and for the viewer.
+
+## 0. What to read when
+| Doing | Read |
+|---|---|
+| choosing a topic | `references/topics.md` |
+| writing or fixing a script | `references/story.md` §1 formulas, §7 linter; example: `references/example-script-gold-box.txt` |
+| planning shots | `references/camera.md` §6 (14 moves, 65 s timeline) |
+| designing people or sets | `references/art.md` §1-3 people, §4-6 world |
+| music, effects, mix | `references/sound.md` §4-5 |
+| "how did they do that?" | `references/film-mirror.md`, `film-jar.md`, `film-railroad.md` |
+
+Do not load them all. Each step below names the one it needs.
+
+## 1. Standing rules of the channel owner
+- 1080x1920, 30 fps, one MP4 of 100-150 MB for a full film. Master -14 LUFS.
+- No hard cuts between places: dissolve, portal or a travelling camera. At most one whip. Very little shake.
+- No whoosh and no paper-flip sounds, although the references use both.
+- Nobody freezes: every person on screen breathes, blinks and shifts weight.
+- Close-ups a little wider than feels natural. Nothing cut at the frame edge by accident.
+- Voice: "Hal - Your Animated Social Media Buddy" (ElevenLabs, eleven_v4). Generate **once per film**, after the script is final: every generation costs credits.
+- Facts are checked, and what is invented is listed in the video description.
+- Open choice, ask once per channel: the owner's older advice wants a hero name and a closing question to camera. None of the three references has either. Default: follow the references.
+
+## 2. Workflow
+1. **Topic.** Offer 3-5, using the six tests in `topics.md`. Search for existing Shorts in plain words *and* in the story's own language. Two sources for the core fact.
+2. **Script.** Write it in the lint format, one sentence per line: `BEAT | N or D | text`. Run `python3 scripts/lint_script.py script.txt` until no hard rule fails. Show it to the user before spending voice credits.
+3. **Voice.** One generation. Save the audio and the word times that come back with it.
+4. **Project.** Copy `engine/` to a new folder and work there. Run `bash setup.sh`, then `./make.sh voice in.mp3 raw.json script.txt`.
+5. **Shots.** Fill the shot table (§5). Build sets and props, then one `draw()` per shot in `web/story.js`.
+6. **Look.** `./make.sh look "10,48,98"` until frames pass §7. Look at real frames; code that runs is not a picture that works.
+7. **Lint** with `./make.sh lint`, then **render** with `./make.sh render` (about 1.2 s per frame in each of 3 processes on 4 CPU cores without a graphics card, so roughly 13 minutes for a 65 s film; resumable, run it in the background).
+8. **Sound.** Write `audio.py` from `score.py`, then `./make.sh sound`.
+9. **Encode and check.** `./make.sh encode "Title"`, `./make.sh qa "Title"`, then watch a contact sheet of the *finished* file next to the numbers in §7.
+
+## 3. Story in one page
+210-250 words, 16-24 sentences, 3.4-3.8 words per second.
+
+| beat | share of words | job |
+|---|---|---|
+| HOOK | 0-8 % | He + past verb + object + one odd detail. 8-20 words. No reason, no name, no year |
+| CHORUS, WORLD | 5-28 % | who laughs, what they are proud of, where we are. One "You see," |
+| LOW, second laugh | 28-52 % | it seems to fail; nickname or public loss |
+| **TURN "Then ..."** | **starts 50-55 %** | one small physical change |
+| COUNT | 6-10 % | two or three steps, same framing |
+| JAB 2, third laugh | **ends 70-73 %** | the mocker sees the proof and reads it wrongly |
+| BLOW and MECH | 71-93 % | explain → prove, or prove → explain. No jokes here |
+| CLOSE | last 6-9 % | one slower sentence; the crowd's own word comes back, turned round, last |
+
+Three formulas with slots are in `story.md` §1: **Head Start** (he knew earlier than they did), **Laughed-Out Alarm** (the warning was right), **Ugly Fix** (nature punishes what looks perfect). Pick one by its topic test.
+
+The narrator never raises his voice, never says "said", never explains the joke and never asks for a like. The film stops on the last word.
+
+## 4. Look in one page
+- **People are flat drawings, the world is solid.** White round heads, black stick limbs, dark plum ink. One hat + one saturated body colour + one prop = one role that still reads at 25 pixels.
+- **Faces change through a blink:** half closed → closed (mouth swaps here) → open, 4 frames. A shock is the exception: 1 frame, no blink.
+- **Ink:** thick and dark near the lens, thin and coloured far away, gone in the distance. Glowing things carry no ink.
+- **Shadows are violet or indigo, never grey or black.** One warm light, one cool shadow.
+- **Every shot has three depths:** something soft near the lens, the person, a deep background.
+- **Light tells the story.** Each act has its own time of day and moves in one direction.
+- Two looks share the engine. *Storybook* (Mirror, Jar): warm stone and wood, median saturation .40-.45. *Vivid* (Rail): harder sun, .50-.58.
+- No lens vignette. Captions: white heavy Franklin, black outline, centre at 70.7 % of the height, 1-3 words. Keep heads above 67 % and nothing important between 66 and 75 %.
+
+## 5. Camera in one page
+- A slow push (.18-.30 % per frame) is the default under any line. A dead stop is a statement: save it.
+- A fast move every 2-3.4 s, about **27 frames**, ease `e1`, no overshoot. After it stay slow for .5-1.3 s so the line can be read.
+- New framing every 1.4-1.6 s, new place every 3-5 s on a 6-10 frame dissolve, started .05-.2 s after the first word.
+- Move toward the thing the sentence names. Never the same fast move twice in a row.
+- Vertical field of view 60-80 degrees, roll 0, horizon at 42-48 %.
+- Once or twice per film go **through** the story object (`tr: 'portal'`). It is the signature move.
+
+Shot table, one row per framing, before any code:
+`word # | words | set | framing | move (number from camera.md §6) | who does what on which word | sound`
+
+## 6. The engine
+```
+engine/  make.sh        every step, see its first lines        audio.py  example score: rewrite per film
+  web/story.js  example film: sets once at load, then one draw(f) per shot, then the film([...]) table
+  web/act.js    P() pose, walker(), laugh(), reach(), kick(), punch()     web/film.js  transitions
+  web/cast.js   LOOK.* people, HATS.*                 web/char2d.js  bodies, faces, expressions
+  web/sb.js     storybook sets and materials          web/sea.js     water, pier, boats, sea floor, kelp
+  web/gallery.js  test scenes of every set piece      web/engine.js  light, ink, blur, camera
+  score.py      fx(frame, sound, class), bed(), finish()     tools/  vo, lint, mix, captions, encode, qa
+```
+Everything is a pure function of the frame number, so any frame can be drawn alone and by any process.
+
+**Hang every beat on a word.** `w(i)` is the frame on which word *i* starts. Never type a frame number for a beat: when the voice changes, the film must still fit.
+
+```js
+const dawn = { at: at.morn, n: 10, draw: (f) => {
+  only('pier');                                             // 1 which set
+  setCam(camAt([{ f: 40, p: [0,1,5], l: [.7,.3,2.8], fov: 60 }, { f: 70, p: [.2,3,6], l: [.2,2.4,2], fov: 60, e: 'e1' }], f)); // 2 camera FIRST
+  P('hero', f, [-.4, Y, 1.4], { ex: [[0,'smug'],[52,'grin']], touchR: [.1, 2.5, 1.9] });    // 3 then people
+  applyLight('sbDawn', [0,0,0], 16);                        // 4 light last
+} };
+```
+
+**Traps that cost time**
+- `setCam()` must come before any `P()` or `reach()`. They read the camera; posed first, a person turns their back or the hand misses the object on random frames.
+- `touchL/touchR` are world points: put the object's handle there and the hand lands exactly. When a hand lets go, start the new arm angle from `reach()`, or it jumps.
+- Small bright things (gold, sparks, lamps) turn muddy under ink. Use `glowM()`.
+- A new prop: build it from `sb.js` materials so it gets painted grain, then look at it at half size.
+- If the crowd hides behind a prop, raise and widen the camera before moving people.
+- `qa` lists one-frame flashes. A fast object can trigger a false alarm: look at the frame and its two neighbours before you change anything.
+- Copy `gallery.js` idioms for castle, cottage, hall and street instead of starting from nothing.
+
+**A new character:** add a `LOOK` entry with one hat, one body colour, 6-10 small details for a lead and 2-3 for a crowd. View it at MS and at 25 px.
+
+## 7. Acceptance numbers
+Measure, then look. A film that hits the numbers and bores you has failed.
+
+| check | target |
+|---|---|
+| script linter | 0 hard fails |
+| acting linter | 0 findings, except people the camera deliberately leaves behind |
+| median saturation | storybook .40-.45, vivid .50-.58 (single shots .35-.60) |
+| time share of the camera | hold 5-14 %, slow 30-37 %, drift 15-25 %, fast 25-40 % |
+| hard cuts | 0-1 |
+| effects | .55-.85 per second over a full film, at most 2 hero hits, story sound heard 4+ times |
+| music under voice | -19 dB, no ducking, one loop and tempo, three or more layer changes on sentence starts |
+| master | -14 LUFS +-.3, true peak under -2, loudness range 2-3.5 |
+| end | film stops .5-.9 s after the last word |
+
+## 8. Deliver
+Send the MP4 with: title, two alternatives, a description that says what is dramatised and lists the sources, and the sources themselves. If you delivered only a scene or a test, say so.

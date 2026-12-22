@@ -1,0 +1,115 @@
+# Topics: how to choose, and the first ten
+
+**Contents:** How to choose · The ten · Bench · Already used or crowded
+
+## How to choose
+A topic is right for this style when all six are true.
+1. **One person, one odd physical act, in one sentence.** "He tied a ball of silk to a post and had it whipped." If the first sentence needs a reason, it is the wrong first sentence.
+2. **Big thing + small household thing.** Highway + car jack, monster + umbrella stand, army + bread. Channels under 2,000 subscribers reached 1.7-2.8 million views in one month with exactly this shape (vidIQ, December 2026).
+3. **A crowd with a reason to laugh.** The laugh returns three times and is turned round by the last word.
+4. **One cutaway picture explains everything** in under 14 seconds.
+5. **Four or five sets, one hero object.**
+6. **True, with two sources**, and what you invent is written down.
+
+Titles: 4-7 words, name the object, leave the answer out. Avoid "laughed" in the title: it is overused and the weak results in our sample had it.
+**Before production, search YouTube for the story in plain words and in the language of the country it happened in.** Small channels copy fast: "gold from the sea" had no English Short in our first check and at least seven in the next, all from six weeks, most under 10,000 views.
+
+## The ten (in making order)
+
+### 1. The Highway Built the Wrong Way Round · Jakarta, 1988
+- **Open:** He poured a giant concrete bridge arm facing the wrong way, right above a traffic jam.
+- **They laugh:** drivers in the jam. "Professor! The cars go this way!"
+- **Truth in one picture:** cut the pillar open: two flat discs with oil pumped between them. The oil lifts the arm by a hair, it floats, and a light push turns it 90 degrees. He got the idea when his own jacked-up car spun on an oily garage floor.
+- **End:** By morning the bridge was facing the right way, and the only thing still stuck was everyone who'd laughed.
+- **True:** engineer Tjokorda Raka Sukawati; built along the road so traffic could keep moving; first full turn 27 July 1988 at 10 pm; over 400 tons (sources say 440 or 480). **Ours:** the laughing drivers.
+- **Competition:** about ten Indonesian Shorts, best 64,000 views; in English only small explainers (10 to 2,100 views), no story version found.
+- Sources: [Wikipedia](https://en.wikipedia.org/wiki/Sosrobahu), [Jakarta Post](https://www.thejakartapost.com/news/2014/12/11/man-1000-shoulders.html), [GridOto](https://www.gridoto.com/amp/221815776/sosrobahu-teknologi-jalan-layang-terinspirasi-dongrak-mobil?page=all)
+
+### 2. The Judge Who Whipped a Ball of Silk · China, 400s
+- **Open:** He tied a ball of silk to a post and ordered his guards to whip it.
+- **They laugh:** the whole courtyard. "Has it confessed yet?"
+- **Truth in one picture:** two women both claim the silk; one sells needles, one sells sugar. The whip lands and specks of iron drift down on a white cloth.
+- **End:** The silk never said a word, but the dust under it did all the talking.
+- **True:** magistrate Fu Yan, *Book of Southern Qi*, chapter 53. One official history only, so say "the old records say". **Ours:** jokes, crowd, white cloth.
+- **Competition:** none found.
+- Source: [Book of Southern Qi, ch. 53 (Chinese)](https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B753)
+
+### 3. The Umbrella Stand That Faked a Monster · Loch Ness, 1933
+- **Open:** Someone carried an umbrella stand down to a cold lake at night and pressed it into the mud.
+- **They laugh:** reporters, at the quiet museum man. "He wants to measure its shoes!"
+- **Truth in one picture:** the plaster cast of the monster's foot beside a stuffed hippo foot with two umbrellas in it.
+- **End:** The whole world went hunting for a monster that was standing by somebody's front door, holding umbrellas.
+- **True:** December 1933 prints found by Marmaduke Wetherell for the Daily Mail; the Natural History Museum said hippo, from a stuffed foot (umbrella stand or ashtray). Nobody knows who did it, so say "someone". **Ours:** the night walk, the hallway.
+- **Competition:** many Loch Ness Shorts about the toy-submarine photo; none found about the footprint.
+- Sources: [PBS Nova](https://www.pbs.org/wgbh/nova/article/legend-loch-ness), [Nature, January 1934](https://www.nature.com/articles/133056b0.pdf)
+
+### 4. The Bread Ovens That Fooled an Army · New Jersey, 1781
+- **Open:** The general stopped his hungry army and told them to build bread ovens the size of a house.
+- **They laugh:** enemy spies. "That's not an army, that's a bakery!"
+- **Truth in one picture:** a map: smoke beside the city, a dotted line of soldiers slipping away south. Nobody builds ovens in a place he is about to leave.
+- **End:** By the time the enemy smelled a trick, the bread was the only thing still there.
+- **True:** Chatham, August 1781; a French officer wrote that the ovens were ordered on purpose to mislead. They also really fed troops and were one trick of several. **Ours:** jokes, the last loaf, oven size.
+- **Competition:** none found on the ovens; general videos on Washington's deceptions exist.
+- Sources: [Journal of the American Revolution](https://allthingsliberty.com/2017/09/french-bread-connection/), [US Army](https://www.army.mil/article/296233/deception_and_the_battle_of_yorktown)
+
+### 5. The Minister Who Dug Up Main Street · China, 1010s
+- **Open:** He smashed the emperor's main street into a giant ditch, and then he flooded it.
+- **They laugh:** shopkeepers without a street. "The fire was in the palace. What did the street do?"
+- **Truth in one picture:** one side view, three states: the ditch gives the building earth, the canal floats the timber to the gate, the rubble fills it back into a street.
+- **End:** The emperor came to see the hole everyone had complained about, and found out he was standing on it.
+- **True:** Shen Kuo's *Dream Pool Essays* tell it of minister Ding Wei after a palace fire. One source, written about 70 years later. **Ours:** the mockery, the visit.
+- **Competition:** none found in English.
+- Sources: [Baidu Baike (Chinese)](https://baike.baidu.com/item/%E4%B8%80%E4%B8%BE%E6%B5%8E%E4%B8%89%E5%BD%B9/5238207), [Ding Wei](https://en.wikipedia.org/wiki/Ding_Wei_(Song_dynasty))
+
+### 6. The Broomstick That Stopped the Ocean · South Africa, 1963
+- **Open:** He sawed a broomstick into three pieces and nailed them together like a child's toy.
+- **They laugh:** harbour men beside a smashed sea wall. His father asks what he is playing with.
+- **Truth in one picture:** a heap of twisted H shapes with their legs hooked together. The wave runs into the gaps, splits, and dies inside.
+- **End:** For years the waves had broken that wall, and now the wall is what breaks the waves.
+- **True:** the dolos, East London harbour, after the 1963 storm; used worldwide. Credit is disputed between Eric Merrifield and Aubrey Kruger: say "a young draughtsman" and put both names in the description. Never say it cannot fail (Sines, 1978). **Ours:** worker jokes.
+- **Competition:** product clips only.
+- Sources: [Aubrey Kruger](https://en.wikipedia.org/wiki/Aubrey_Kruger), [TimesLIVE](https://timeslive.co.za/news/sci-tech/2016-07-27-sa-inventor-of-dolos-sea-buffer-system-dies-aged-82)
+
+### 7. The Bridge That Carried Water Uphill · Japan, 1854
+- **Open:** He built a stone bridge twenty feet too low, and then he poured a river into it.
+- **They laugh:** thirsty farmers above. "Headman, water doesn't climb."
+- **Truth in one picture:** a bent garden hose: down one side, up the other. The same U drawn across the valley.
+- **End:** They'd sworn the water would never come, and now his only problem was making it stop. (Two giant jets burst from the bridge.)
+- **True:** Tsujun Bridge, Futa Yasunosuke, sealed stone pipes, about 6 m below the source. **Ours:** the mockery (no source for it).
+- **Competition:** Japanese Shorts and Roman-siphon Shorts; no English story found. Demand hint: a water-up-a-mountain Short made 347,000 views on a channel with 785 subscribers.
+- Sources: [Government of Japan](https://gov-online.go.jp/eng/publicity/book/hlj/html/202309/202309_05_en.html), [Wikipedia](https://en.wikipedia.org/wiki/Ts%C5%ABjun_Bridge)
+
+### 8. The Castle That Grew in One Night · Japan, 1590
+- **Open:** He cut down a whole forest in one night and left a castle standing there.
+- **They laugh:** lords feasting on the wall of the castle he surrounds. "He'll get hungry before we do."
+- **Truth in one picture:** side view: a row of trees is a stage curtain, the castle is finished behind it, the trees fall.
+- **End:** It took him eighty days to build a castle in one night.
+- **True:** Ishigakiyama, siege of Odawara, about 80 days. The overnight reveal is **legend**: say "the story goes". **Ours:** the feast talk.
+- **Competition:** one English Short found.
+- Sources: [Wikipedia](https://en.wikipedia.org/wiki/Ishigakiyama_Ichiya_Castle), [Kanagawa travel](https://trip.pref.kanagawa.jp/destination/ishigakiyama-castle/187)
+
+### 9. The Puddle That Cheated at Baseball · Philadelphia, 1900
+- **Open:** He stopped the baseball game and started digging a hole with his shoes.
+- **They laugh:** the whole stand. "Lose your lunch money?"
+- **Truth in one picture:** field cutaway: a man with binoculars, a wire under the grass, a buzzer under the puddle, a foot on top.
+- **End:** They laughed at him for digging up nothing, until he pulled on the wire and the far end had a man on it.
+- **True:** 17 September 1900, Tommy Corcoran found the box; Morgan Murphy read the signals. A rival manager later denied the buzzer. **Ours:** pulling the wire to the man. Needs one plain line: "If you know which ball is coming, you can hit it."
+- **Competition:** one long video, no Short found.
+- Source: [SABR](https://sabr.org/gamesproj/game/september-17-1900-phillies-pearce-chiles-caught-using-technology-to-steal-signs/)
+
+### 10. The Garden Hose That Won a Bike Race · Belfast, 1889
+- **Open:** An animal doctor wrapped a garden hose around the wheels of his son's tricycle.
+- **They laugh:** racers on thin hard wheels. "Are you going to ride it or milk it?"
+- **Truth in one picture:** two wheels meet one pebble: the hard wheel climbs it, the air wheel swallows it.
+- **End:** Four races and four wins later, the only wheels anyone laughed at were the hard ones.
+- **True:** John Boyd Dunlop; Willie Hume won all four events and was jeered first (best documented laugh of the ten). Not the first air tyre: Thomson had a patent in the 1840s. **Ours:** heckles, one afternoon.
+- **Competition:** one close Short ("They Laughed at His Fat Tyres"), so lead with hose and tricycle.
+- Sources: [Open University](https://www.open.edu/openlearn/history-the-arts/history/social-economic-history/whizzing-all-directions-history-cycling-ireland), [Willie Hume](https://en.wikipedia.org/wiki/Willie_Hume)
+
+## Bench
+- **The Flower Seller Who Became a Goddess** (Athens, 550s BC; Herodotus 1.60 and Aristotle). No Short found. The hero is seizing power, so handle with care.
+- **The Golf Tee That Held Up a Building** (Wisconsin, 1937). Very visual; two Shorts exist.
+- **The Paper Bag That Flew Before the King** (Lisbon, 1709). Nothing in English found; the curtain joke has one source.
+
+## Already used or crowded: do not repeat
+Gold box in the sea (crowded; it is only this skill's example) · steel ball in a skyscraper · bending wings · coin ridges · crumple zones · elevator teeth · golf-ball dimples · revolving doors · chicken cannon · elephants on the Brooklyn Bridge · trains that carry sand · ships' giant nose · circus boat · Harrison's clock · Jenner · Wegener · Desert Dome · rail gaps, mirror at the racetrack, dragon jar (the references themselves).
