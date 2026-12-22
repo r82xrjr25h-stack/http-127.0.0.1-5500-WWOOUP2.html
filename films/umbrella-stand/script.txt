@@ -1,0 +1,22 @@
+HOOK | N | Somebody carried an umbrella stand down to a freezing lake, and stamped it in the mud.
+CHORUS | N | And you saw nothing.
+CHORUS | N | Because by breakfast, the whole country has a monster.
+WORLD | N | You see, a big newspaper sent its bravest hunter to this lake, and look what he found.
+CHORUS | D | Twenty feet long! And shy!
+WORLD | N | Four fat toes, walking straight into the water.
+WORLD | N | Now look at those footprints, because something is wrong with them.
+WORLD | N | Everybody else is busy.
+LOW | N | The paper prints it as a fact, thousands of people go camping in the rain, and a circus turns up with an empty cage.
+LOW | N | Only one man stays home, a quiet man in a museum, and he wants that foot in plaster.
+JAB | D | What for? To measure its shoes?
+TURN | N | Then the footprints land on his desk.
+COUNT | N | He counts the toes, he checks the heel, and he drinks his tea.
+COUNT | N | And he puts them in a row, same foot, same foot, same foot.
+JAB2 | D | So it's hopping!
+JAB2 | N | And for one beautiful minute, the whole newspaper believes in a hopping monster.
+BLOW | N | But the quiet man knows that foot, and it belongs to a hippo.
+MECH | N | Scotland doesn't have hippos, but it does have hallways.
+MECH | N | And back then, fancy houses kept umbrellas in a real hippo's foot.
+MECH | N | So somebody took out the umbrellas, and stamped the same foot all the way to the water.
+MECH | N | They never found out who, and you still saw nothing.
+CLOSE | N | And that's how thousands of people stood soaking wet in the rain, looking for an umbrella stand.

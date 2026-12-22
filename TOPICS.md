@@ -37,12 +37,13 @@ Titles: 4-7 words, name the object, leave the answer out. Avoid "laughed" in the
 - Source: [Book of Southern Qi, ch. 53 (Chinese)](https://zh.wikisource.org/zh-hans/%E5%8D%97%E9%BD%8A%E6%9B%B8_(%E5%9B%9B%E5%BA%AB%E5%85%A8%E6%9B%B8%E6%9C%AC)/%E5%8D%B753)
 
 ### 3. The Umbrella Stand That Faked a Monster · Loch Ness, 1933
+**Made:** `films/umbrella-stand/`. The final script differs from the notes below.
 - **Open:** Someone carried an umbrella stand down to a cold lake at night and pressed it into the mud.
 - **They laugh:** reporters, at the quiet museum man. "He wants to measure its shoes!"
 - **Truth in one picture:** the plaster cast of the monster's foot beside a stuffed hippo foot with two umbrellas in it.
 - **End:** The whole world went hunting for a monster that was standing by somebody's front door, holding umbrellas.
 - **True:** December 1933 prints found by Marmaduke Wetherell for the Daily Mail; the Natural History Museum said hippo, from a stuffed foot (umbrella stand or ashtray). Nobody knows who did it, so say "someone". **Ours:** the night walk, the hallway.
-- **Competition:** many Loch Ness Shorts about the toy-submarine photo; none found about the footprint.
+- **Competition (checked again in December 2026):** about twenty Shorts on the hippo footprint, most from October to December 2026 and small (110 to 3,300 views, largest related one 17,600). Our angle is different: the viewer is the only witness, every print has the same broken toe, and the paper believes in a hopping monster.
 - Sources: [PBS Nova](https://www.pbs.org/wgbh/nova/article/legend-loch-ness), [Nature, January 1934](https://www.nature.com/articles/133056b0.pdf)
 
 ### 4. The Bread Ovens That Fooled an Army · New Jersey, 1781

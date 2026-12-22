@@ -46,7 +46,7 @@ def lint(S,words=None,partial=False):
     for x in c: run=run+1 if x>=18 else 0; mx=max(mx,run)
     rule('R05',1,mx,mx<=2,'<=2 in a row','Three long sentences in a row: put a short one between')
     h=W[0]; ht=S[0][2]
-    rule('R06',1,f"{len(h)}: {h[0]} {h[1]}",8<=len(h)<=20 and h[0] in('He','She','They'),'8-20 words, starts He/She/They','Hook must be one person doing one physical act')
+    rule('R06',1,f"{len(h)}: {h[0]} {h[1]}",8<=len(h)<=20 and h[0] in('He','She','They','Somebody','Someone'),'8-20 words, starts He/She/They (Somebody if nobody knows who)','Hook must be one person doing one physical act')
     hv=h[1].lower() in PASTV or h[1].lower().endswith('ed')
     rule('R07',1,h[1],hv,'word 2 = past-tense physical verb','Verb must come second and be past tense (sawed, put, bet)')
     rule('R08',1,len(re.findall(REASON,ht.lower())),not re.search(REASON,ht.lower()),'0','Hook gives the reason away')

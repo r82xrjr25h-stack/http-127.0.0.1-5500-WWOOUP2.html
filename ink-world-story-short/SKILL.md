@@ -34,11 +34,11 @@ Do not load them all. Each step below names the one it needs.
 ## 2. Workflow
 1. **Topic.** Offer 3-5, using the six tests in `topics.md`. Search for existing Shorts in plain words *and* in the story's own language. Two sources for the core fact.
 2. **Script.** Write it in the lint format, one sentence per line: `BEAT | N or D | text`. Run `python3 scripts/lint_script.py script.txt` until no hard rule fails. Show it to the user before spending voice credits.
-3. **Voice.** One generation. Save the audio and the word times that come back with it.
+3. **Voice.** One generation. Save the audio and the word times that come back with it. If only the audio comes back, do not pay again: `tools/align.py voice.mp3 script.txt raw.json` finds the word times on this machine.
 4. **Project.** Copy `engine/` to a new folder and work there. Run `bash setup.sh`, then `./make.sh voice in.mp3 raw.json script.txt`.
 5. **Shots.** Fill the shot table (§5). Build sets and props, then one `draw()` per shot in `web/story.js`.
 6. **Look.** `./make.sh look "10,48,98"` until frames pass §7. Look at real frames; code that runs is not a picture that works.
-7. **Lint** with `./make.sh lint`, then **render** with `./make.sh render` (about 1.2 s per frame in each of 3 processes on 4 CPU cores without a graphics card, so roughly 13 minutes for a 65 s film; resumable, run it in the background).
+7. **Lint** with `./make.sh lint`. Then `./make.sh draft`: the whole film small in about 3 minutes, as pages of every 8th frame. Read them like a comic: is somebody in every picture, does each move arrive at the thing the sentence names? Fix here, not after the big render. Then **render** with `./make.sh render` (about 1.2 s per frame in each of 3 processes on 4 CPU cores without a graphics card, so roughly 13 minutes for a 65 s film; resumable, run it in the background).
 8. **Sound.** Write `audio.py` from `score.py`, then `./make.sh sound`.
 9. **Encode and check.** `./make.sh encode "Title"`, `./make.sh qa "Title"`, then watch a contact sheet of the *finished* file next to the numbers in §7.
 
@@ -59,6 +59,15 @@ Do not load them all. Each step below names the one it needs.
 Three formulas with slots are in `story.md` §1: **Head Start** (he knew earlier than they did), **Laughed-Out Alarm** (the warning was right), **Ugly Fix** (nature punishes what looks perfect). Pick one by its topic test.
 
 The narrator never raises his voice, never says "said", never explains the joke and never asks for a like. The film stops on the last word.
+
+### Playful people
+A film is playful when the people do something nobody asked for. Give each lead one body habit and one thing that moves by itself, then let the habit fail once.
+- **One silhouette joke each:** a moustache wider than the hat, a scarf up to the eyes, tufts of hair like clouds. It must read at 25 pixels.
+- **A witness who never speaks.** An animal that stands in nearly every shot of one place, chews, looks at the wrong thing and once looks at us. It costs nothing in the script and pays at the end.
+- **Let someone notice the camera.** A thief who sees the viewer and puts a finger to the lips makes the viewer a part of the story in one second. Pay it back near the end.
+- **Show what a person imagines** as a pale drawing behind them, and let it obey the words ("and shy!": it hides behind the speaker).
+- **A wrong idea gets its own scene**, played completely straight and on the beat: if the paper believes in a hopping monster, everybody hops.
+- **Same words, same picture, same notes.** When a line repeats ("same foot, same foot"), repeat the framing and the music exactly.
 
 ### The first frame and the viewer's part
 Most viewers decide in the first second, often with the sound off. So the opening is a picture problem before it is a sentence problem.
@@ -87,6 +96,11 @@ Most viewers decide in the first second, often with the sound off. So the openin
 - Vertical field of view 60-80 degrees, roll 0, horizon at 42-48 %.
 - Once or twice per film go **through** the story object (`tr: 'portal'`). It is the signature move.
 
+**One flowing line.** Plan the moves as a chain, not shot by shot: where one move ends, the next begins. Mix orbit, pull-back, push through, flight and side walk, and put a slow drift between them. Good links from the third film: out of a printed picture into the place where it is read; through a painting on the wall to the real lake; along footprints into the water; past a person to the thing standing behind them all the time; out over the water to show what is behind everybody's back.
+- Following somebody who hops or walks in steps: let the camera follow the **average** of their path over about 19 frames, never the person. Otherwise the picture hops too.
+- When the camera orbits, move the person a little the same way, so the face stays in the picture.
+- A wide pull-back at the end needs its foreground objects low and closed until the camera has passed them.
+
 Shot table, one row per framing, before any code:
 `word # | words | set | framing | move (number from camera.md §6) | who does what on which word | sound`
 
@@ -101,6 +115,9 @@ engine/  make.sh        every step, see its first lines        audio.py  example
                 flyover deck, T pillar with an arm that turns, pump with dial, street clock
   web/court.js  old China: tiled roofs, hall with painted beams, red walls, lanterns, market stalls, pagoda, bamboo;
                 Silk ball, Whip + lash(), Fluff, Iron specks, Cloth (falls and lies), Ants on a path, hen, 3D judge's hat
+  web/loch.js   Scottish lake by night, dawn, day, rain: shore, footprints, castle, tents; hippo-foot umbrella stand, umbrellas,
+                plaster casts, circus cage; sheep, monster and hippo as drawings (Spr);
+                mudAt() throws wet mud from a stamping foot
   web/gallery.js  test scenes of every set piece      web/engine.js  light, ink, blur, camera
   score.py      fx(frame, sound, class), bed(), finish()     tools/  vo, lint, mix, captions, encode, qa
 ```
@@ -134,13 +151,21 @@ const dawn = { at: at.morn, n: 10, draw: (f) => {
 
 - Someone leaning out of a car or house window: `bust: 1` (no legs), waist just inside the wall, a strong `lean`. If the frame cuts across the face, move them 10 cm further out.
 - People behind a table with something held in front of them: stand them 40-50 cm higher. Nobody sees the feet, and the face stays clear.
+- Round puffs are dust. Never use them for mud or water: they read as cannon balls. Heavy things need small clods on arcs (`mudAt`), and anything that flies must shrink before it reaches the lens.
+- Look at four frames at **full size** in the first five minutes of the render. Small previews hide ugly particles.
+- With `touchL/touchR` the engine steps a person toward the object. Anything they carry (a bag, a bundle on the back) must hang on `A.name.root.position`, not on the place you asked for.
+- Put an object *on* somebody's back in front of the body when we see the back, and behind the body when we see the face.
+- An umbrella or shield in front of a face fills the whole picture sooner than you think: under a third of the width, close to the face.
+- Flat decals on a curled paper disappear at the edges. Give the decal the same curl.
+- When people dance or hop in the picture, start the music of that part exactly on the frame of the first landing and hop once per beat.
 - A pose that switches with `cond ? {touchL} : {armL}` makes the hand jump. Compute `reach()` in every frame and `lerp` between the two angles.
 - An arrow or halo over a head is seen edge-on at eye level. Tilt it about 30 degrees and keep it one head above the hat.
 - The payoff shot needs faces in it. A huge object turning alone looks small: put two people with their backs to us in the foreground, then let them turn round.
 
-**Finished films to copy from**, both in the repository, each with `story.js` for the shots, `sets.js` for building all sets once and `audio.py` for a full score:
+**Finished films to copy from**, all in the repository, each with `story.js` for the shots, `sets.js` for building all sets once and `audio.py` for a full score:
 - `films/highway-wrong-way/` (17 shots, 66 s): modern city, night, machines.
 - `films/silk-judge/` (14 shots, 66 s): old China, hook on frame 0, viewer game, hidden clue, robes and hats.
+- `films/umbrella-stand/` (22 shots, 69 s): Scotland 1933, six new people, silent witness, linked camera moves, newsroom, museum, hallway.
 
 **A new character:** add a `LOOK` entry with one hat, one body colour, 6-10 small details for a lead and 2-3 for a crowd. View it at MS and at 25 px.
 
