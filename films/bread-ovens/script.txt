@@ -1,0 +1,20 @@
+HOOK | N | He marched a hungry army toward the enemy's city, and stopped to bake three thousand loaves of bread.
+CHORUS | N | And two spies are crying with laughter.
+CHORUS | D | That's no army, that's a bakery!
+WORLD | N | You see, the enemy holds New York, and everybody knows this general wants it back.
+WORLD | N | So he needs boats, and guns, and for some reason, ovens the size of a house.
+LOW | N | Even his own soldiers don't know the plan, so they place bets, and you can too.
+LOW | N | So the spies run home to the boss.
+JAB | D | Careful, sir! He's got butter!
+LOW | N | But the boss isn't laughing, because an army that builds ovens is an army that stays.
+LOW | N | So he locks up the whole city, and points every gun at the smoke.
+TURN | N | Then one morning, the smoke is still there, but something else isn't.
+COUNT | N | The ovens are hot, the bread is done, and the bakers are waving.
+COUNT | N | Now count the soldiers, because the spies don't.
+JAB2 | D | Still baking, boss!
+JAB2 | N | And for days, an entire city gets ready to fight a sandwich.
+BLOW | N | But there's nobody left to eat the bread.
+MECH | N | The army is long gone, marching south, the other way, to win the war.
+MECH | N | Because nobody builds a kitchen in a house he's about to leave, and the general counts on that.
+MECH | N | He even buys his bricks from the biggest gossips in town.
+CLOSE | N | And that's how a whole city full of soldiers got ready for war, and spent days hiding from a bakery.

@@ -47,12 +47,13 @@ Titles: 4-7 words, name the object, leave the answer out. Avoid "laughed" in the
 - Sources: [PBS Nova](https://www.pbs.org/wgbh/nova/article/legend-loch-ness), [Nature, January 1934](https://www.nature.com/articles/133056b0.pdf)
 
 ### 4. The Bread Ovens That Fooled an Army · New Jersey, 1781
+**Made:** `films/bread-ovens/`
 - **Open:** The general stopped his hungry army and told them to build bread ovens the size of a house.
 - **They laugh:** enemy spies. "That's not an army, that's a bakery!"
 - **Truth in one picture:** a map: smoke beside the city, a dotted line of soldiers slipping away south. Nobody builds ovens in a place he is about to leave.
 - **End:** By the time the enemy smelled a trick, the bread was the only thing still there.
 - **True:** Chatham, August 1781; a French officer wrote that the ovens were ordered on purpose to mislead. They also really fed troops and were one trick of several. **Ours:** jokes, the last loaf, oven size.
-- **Competition:** none found on the ovens; general videos on Washington's deceptions exist.
+- **Competition (checked again December 2026):** five small videos on the ovens or the bluff, 146-1,019 views each. All explain it as a military lesson; none tells it from the spies' side.
 - Sources: [Journal of the American Revolution](https://allthingsliberty.com/2017/09/french-bread-connection/), [US Army](https://www.army.mil/article/296233/deception_and_the_battle_of_yorktown)
 
 ### 5. The Minister Who Dug Up Main Street · China, 1010s

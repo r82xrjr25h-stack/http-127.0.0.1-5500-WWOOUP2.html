@@ -38,7 +38,7 @@ Do not load them all. Each step below names the one it needs.
 4. **Project.** Copy `engine/` to a new folder and work there. Run `bash setup.sh`, then `./make.sh voice in.mp3 raw.json script.txt`.
 5. **Shots.** Fill the shot table (§5). Build sets and props, then one `draw()` per shot in `web/story.js`.
 6. **Look.** `./make.sh look "10,48,98"` until frames pass §7. Look at real frames; code that runs is not a picture that works.
-7. **Lint** with `./make.sh lint`. Then `./make.sh draft`: the whole film small in about 3 minutes, as pages of every 8th frame. Read them like a comic: is somebody in every picture, does each move arrive at the thing the sentence names? Fix here, not after the big render. Then **render** with `./make.sh render` (about 1.2 s per frame in each of 3 processes on 4 CPU cores without a graphics card, so roughly 13 minutes for a 65 s film; resumable, run it in the background).
+7. **Lint** with `./make.sh lint`. Then `./make.sh draft`: the whole film small in about 3 minutes, as pages of every 8th frame. Read them like a comic: is somebody in every picture, does each move arrive at the thing the sentence names? Fix here, not after the big render. Then **render** with `./make.sh render` (about 1.2-1.7 s per frame in each of 3 processes on 4 CPU cores without a graphics card, so roughly 13-20 minutes for a 65 s film; resumable, run it in the background).
 8. **Sound.** Write `audio.py` from `score.py`, then `./make.sh sound`.
 9. **Encode and check.** `./make.sh encode "Title"`, `./make.sh qa "Title"`, then watch a contact sheet of the *finished* file next to the numbers in §7.
 
@@ -67,6 +67,8 @@ A film is playful when the people do something nobody asked for. Give each lead 
 - **Let someone notice the camera.** A thief who sees the viewer and puts a finger to the lips makes the viewer a part of the story in one second. Pay it back near the end.
 - **Show what a person imagines** as a pale drawing behind them, and let it obey the words ("and shy!": it hides behind the speaker).
 - **A wrong idea gets its own scene**, played completely straight and on the beat: if the paper believes in a hopping monster, everybody hops.
+- **Give the witness a small life of its own.** The duck in the fourth film steals bread, gets fatter in every scene, places the only correct bet and wins the last shot. Nobody ever mentions it. One change per scene is enough.
+- **Costumes that fool nobody.** Two spies dressed as bushes in every scene, taken completely seriously by everybody.
 - **Same words, same picture, same notes.** When a line repeats ("same foot, same foot"), repeat the framing and the music exactly.
 
 ### The first frame and the viewer's part
@@ -118,6 +120,9 @@ engine/  make.sh        every step, see its first lines        audio.py  example
   web/loch.js   Scottish lake by night, dawn, day, rain: shore, footprints, castle, tents; hippo-foot umbrella stand, umbrellas,
                 plaster casts, circus cage; sheep, monster and hippo as drawings (Spr);
                 mudAt() throws wet mud from a stamping foot
+  web/bread.js  army camp, 1781: house-size brick ovens (also half built), loaves, bread pyramids and walls, Fly (things thrown
+                through the air), Smoke columns, Troop (hundreds of soldiers with five moods in one call), tents, boat wagons,
+                cannons that aim, palisade, gate, giant padlock, signposts, waving flags; duck as a drawing (DUCK)
   web/gallery.js  test scenes of every set piece      web/engine.js  light, ink, blur, camera
   score.py      fx(frame, sound, class), bed(), finish()     tools/  vo, lint, mix, captions, encode, qa
 ```
@@ -161,12 +166,21 @@ const dawn = { at: at.morn, n: 10, draw: (f) => {
 - When people dance or hop in the picture, start the music of that part exactly on the frame of the first landing and hop once per beat.
 - A pose that switches with `cond ? {touchL} : {armL}` makes the hand jump. Compute `reach()` in every frame and `lerp` between the two angles.
 - An arrow or halo over a head is seen edge-on at eye level. Tilt it about 30 degrees and keep it one head above the hat.
+- `ramp(x, a, b)` needs a < b. For a value that runs backwards write `clamp((a - x) / (a - b))`; the wrong order gives 0 without an error.
+- A pull-back that starts close and ends wide flies through whoever stands in between. Give the move an upward `arc`, and let the people pop up from below just after the lens has passed.
+- People "at" a table: keep them at least 40 cm in front of its edge, or the table top cuts through the flat figure.
+- Looking the other way (camera toward +z) turns the scene dark. Keep a second copy of each light with `dir` z negative, or a side light when the shot turns round.
+- A view through a spyglass is a ring fixed to the camera. Its material must write 0 into alpha (`CustomBlending`, `blendSrcAlpha: ZeroFactor`), otherwise the ink lines of the scene shine through the black.
+- A word on a map or sign must not touch a face: keep it on the other side of the frame for the whole move, not only in the first frame.
+- A crowd hidden behind a wall must show heads and shoulders. Hats alone read as a row of stones.
+- The last two seconds need one more small event after the last word starts (a loaf falls on the boss's hat), or the film ends on a still picture.
 - The payoff shot needs faces in it. A huge object turning alone looks small: put two people with their backs to us in the foreground, then let them turn round.
 
 **Finished films to copy from**, all in the repository, each with `story.js` for the shots, `sets.js` for building all sets once and `audio.py` for a full score:
 - `films/highway-wrong-way/` (17 shots, 66 s): modern city, night, machines.
 - `films/silk-judge/` (14 shots, 66 s): old China, hook on frame 0, viewer game, hidden clue, robes and hats.
 - `films/umbrella-stand/` (22 shots, 69 s): Scotland 1933, six new people, silent witness, linked camera moves, newsroom, museum, hallway.
+- `films/bread-ovens/` (15 shots, 67 s): army camp and walled city 1781, big crowds, table map with toys, spyglass view, betting game, march with three characters (army, spies, boss).
 
 **A new character:** add a `LOOK` entry with one hat, one body colour, 6-10 small details for a lead and 2-3 for a crowd. View it at MS and at 25 px.
 

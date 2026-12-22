@@ -17,6 +17,7 @@ BPM=120; B=60/BPM; BAR=4*B; rng=np.random.default_rng(4)
 P=dict(pizz=45,clar=71,bassn=70,glock=9,marim=12,bass=32,str=48,trem=44,timp=47,harp=46,horn=60,tuba=58,flute=73,xylo=13,cel=8,choir=52,trump=56,staccato=49,picc=72,accord=21,hpsi=6,oboe=68,vln=40,mute=59,vib=11,musicbox=10,organ=19,tbone=57,tbell=14,banjo=105,whistle=78,sax=66,sitar=104)
 n2=dict(C=0,D=2,E=4,F=5,G=7,A=9,B=11)
 def nt(s):
+    if not isinstance(s,str): return s
     k=n2[s[0]]; i=1
     while s[i] in '#b': k+=1 if s[i]=='#' else -1; i+=1
     return k+12*(int(s[i:])+1)
