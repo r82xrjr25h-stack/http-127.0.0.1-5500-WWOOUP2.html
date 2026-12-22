@@ -24,7 +24,7 @@ const spot = []; { const r = rng(12); for (let i = 0; i < 26; i++) { const s = i
 const mspot = []; for (let j = 0; j < 9; j++) for (let i = -2; i <= 2; i++) mspot.push([i * 1.02 + (j % 2) * .2, 0, 4.6 + j * 1.35]); export const column = new K.Troop(G, mspot, { side: 'us' });
 export const postNY = K.postSB(G, 2.55, .5, [['NEW YORK', 1, 2.45, '#fff3da', '#2a2024', 2.1]], { ry: PI, h: 2.9 }); export const postBet = K.postSB(G, -10.4, 3.4, [['NEW YORK', 1, 2.5], ['VIRGINIA', 1, 1.95, '#ffe0a0']], { h: 2.9, ry: .2 });
 // the betting table: two barrels, two hats
-export const bets = B.grp(G); for (const [x, t] of [[-.78, 'NEW YORK'], [.78, 'VIRGINIA']]) { B.barrel(bets, x, 2.5, 1.12); const m = sign(bets, t, x, .56, 3.0, 1.12, .30, { font: 'LF', fs: .78, col: '#2a2024', bg: x < 0 ? '#fff3da' : '#ffe0a0' }); m.rotation.x = -.06; }
+export const bets = B.grp(G); for (const [x, t] of [[-.78, 'NEW YORK'], [.78, 'VIRGINIA']]) { B.barrel(bets, x, 2.5, 1.12); const m = sign(bets, t, x, .90, 3.0, 1.12, .30, { font: 'LF', fs: .78, col: '#2a2024', bg: x < 0 ? '#fff3da' : '#ffe0a0' }); m.rotation.x = -.06; }
 // the hedge where two bushes are not bushes
 export const hedge = B.grp(G, [-7.2, 0, 9.0]); B.bushesSB(hedge, [[-3.0, .4, 1.3], [-2.0, .2, 1.1], [2.5, .2, 1.2], [3.4, .5, 1.4], [.1, .75, .98], [-1.1, .8, .92], [1.25, .75, .95]], { kind: 'green' });
 // the building site: one unfinished oven and a long wall of bread, at x = 34

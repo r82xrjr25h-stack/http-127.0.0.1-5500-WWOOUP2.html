@@ -171,6 +171,7 @@ const dawn = { at: at.morn, n: 10, draw: (f) => {
 - People "at" a table: keep them at least 40 cm in front of its edge, or the table top cuts through the flat figure.
 - Looking the other way (camera toward +z) turns the scene dark. Keep a second copy of each light with `dir` z negative, or a side light when the shot turns round.
 - A view through a spyglass is a ring fixed to the camera. Its material must write 0 into alpha (`CustomBlending`, `blendSrcAlpha: ZeroFactor`), otherwise the ink lines of the scene shine through the black.
+- Signs and captions share the picture: a sign at 66-75 % of the height mixes with the spoken word ("NEW YORK place VIRGINIA"). Look at every shot with written words once *with captions burned in*, before the big render.
 - A word on a map or sign must not touch a face: keep it on the other side of the frame for the whole move, not only in the first frame.
 - A crowd (`Troop`) turns edge-on during a dissolve when it is placed before `setCam()`: two scenes with two cameras are drawn in turn. End every `draw()` with `faceTroops()`. After the big render, look at 4 frames in the middle of every dissolve.
 - A crowd hidden behind a wall must show heads and shoulders. Hats alone read as a row of stones.
