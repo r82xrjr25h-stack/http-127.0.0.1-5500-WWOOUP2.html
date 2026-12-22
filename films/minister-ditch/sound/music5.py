@@ -133,8 +133,8 @@ def film():
     """first full track against notes/words.md (30 fps, N 2100)"""
     # 1 hook 6-82: knock, knock, SLAM on 6 (hero 1), two scoops and a half, stops dead on "buffalo" (blink = silence)
     block(1/30,74); block(3.5/30,62,False); s=S(6,82,5); crash(s.t(0),'A5',96); lead(s.t(0),BAR1+[('E4',.25),('E4',.25),('A5',.5)],s.q,92); comp(s.t(0),['A','F#m'],s.q,74); add(s.t(4),.3,'bass','E2',94); add(s.t(4),.3,'tuba','E2',80); dagu(s.t(4),92); [pk(s.t(4),x,70,.5) for x in ('B3','E4','G#4')]
-    # 2 flood 119 (hero 2), then the street screams in minor from 148, "Palaces go up!" is a climb into the next shot
-    s=S(119,309,13); crash(s.t(0),'D',100); [pk(s.t(k*.125),x,84-4*k,.7,k/12,.7) for k,x in enumerate(('D4','F#4','A4','D5','F#5','A5','D6','A5','F#5','D5','A4','F#4'))]; sus(s.t(0),'D',1.8*s.q,74); sus(s.t(0),'D',1.8*s.q,66,'choir'); grumble(s,2,6,90)
+    # 2 flood 121 (hero 2), then the street screams in minor from 148, "Palaces go up!" is a climb into the next shot
+    s=S(121,309,13); crash(s.t(0),'D',100); [pk(s.t(k*.125),x,84-4*k,.7,k/12,.7) for k,x in enumerate(('D4','F#4','A4','D5','F#5','A5','D6','A5','F#5','D5','A4','F#4'))]; sus(s.t(0),'D',1.8*s.q,74); sus(s.t(0),'D',1.8*s.q,66,'choir'); grumble(s,2,6,90)
     [(add(s.t(b),.3,'mute',x,74),add(s.t(b),.35,'bassn',y,96),dagu(s.t(b),80)) for b,x,y in ((8,'Eb5','Eb3'),(9.9,'C5','A2'))]; [(pk(s.t(11+k*.25),n,60+4*k,.5,.3+.05*k,.7),add(s.t(11+k*.25),.12,'pizz',n,64+4*k)) for k,n in enumerate(('A3','B3','C#4','E4','F#4','A4','B4','C#5'))]
     # 3 the throne: a small court march, tune light on top; "no roof" = one beat of nothing; the pile goes down to the Bb
     s=S(309,484,11.5); lead(s.t(0),BAR1+BAR2[:6],s.q,72,0,'flute',.8,False); comp(s.t(0),['A','F#m','D'],s.q,56,'bassn'); [add(s.t(b),s.q*.4,'hpsi',nt(x)+12,50) for b in (.5,1.5,2.5,3.5) for x in ('E4','C#4')]
@@ -143,12 +143,13 @@ def film():
     s=S(484,598,7.5); b=s.at(501); three([s.t(b),s.t(b+.33),s.t(b+.66)],-2,84,ins=('marim','bassn')); b=s.at(532); three([s.t(b),s.t(b+.33),s.t(b+.66)],0,76); comp(s.t(0),['A','D'],s.q,50,None,2,True,True,False)
     for i,(f,v) in enumerate(((568,54),(579,38),(590,26))): b=s.at(f); [add(s.t(b+j*.22),.3,'flute',n,v,24+80*(i%2)) for j,n in enumerate(('F#5','E5','C#5'))]
     sus(s.t(4),'Esus',3.2*s.q,34)
-    # 5 three problems (608, 618, 628), one shovel: the band stands up
-    s=S(598,688,6); add(s.t(0),s.q*.5,'pizz','A3',74); three([608/30,618/30,628/30],0,92); cue(608/30,'problem1'); cue(618/30,'problem2'); cue(628/30,'problem3'); add(s.t(3),2.8*s.q,'str','E4',50); add(s.t(3),2.8*s.q,'str','A3',50); [pk(s.t(3.9+k*.25),n,60+5*k,.5,.5,.7) for k,n in enumerate(('E4','F#4','A4','B4'))]; crash(s.t(5),'E',84,False); roll(s.t(5.25),s.t(5.95),20,58)
+    # 5 three problems (608, 613, 618), one shovel: the band stands up
+    s=S(598,692,6); add(s.t(0),s.q*.5,'pizz','A3',74); three([608/30,613/30,618/30],0,92); cue(608/30,'problem1'); cue(613/30,'problem2'); cue(618/30,'problem3'); add(s.t(3),2.8*s.q,'str','E4',50); add(s.t(3),2.8*s.q,'str','A3',50); [pk(s.t(3.9+k*.25),n,60+5*k,.5,.5,.7) for k,n in enumerate(('E4','F#4','A4','B4'))]; crash(s.t(5),'E',84,False); roll(s.t(5.25),s.t(5.95),20,58)
     # 6 the digging machine, four scoops; then nobody can move the buffalo: the machine strains and stops
-    s=S(688,832,10); machine(s,0,4,88); [add(s.t(8),1.35*s.q,'trem',x,58) for x in ('B3','E4','Bb4')]; [add(s.t(8+k*.25),s.q*.22,'bassn',nt('E2')+k,78+3*k) for k in range(5)]; roll(s.t(8),s.t(9.3),14,50); add(s.t(9.5),.3,'bassn','Bb2',88); add(s.t(9.5),.3,'tuba','Bb1',74); add(s.t(9.75),.2,'bassn','A2',80)
+    # beat = 15 frames from the first bite (692): door off 722, beard 767; eight people push 788-814 (climb), the street sinks at 818 (Bb, A), then a gap
+    s=S(692,842,10); machine(s,0,3,88); [add(s.t(6.4),1.6*s.q,'trem',x,56) for x in ('B3','E4','Bb4')]; [add(s.t(6.4+k*.33),s.q*.3,'bassn',nt('E2')+k,76+3*k) for k in range(5)]; roll(s.t(6.4),s.t(8),14,50); add(s.t(8.4),.3,'bassn','Bb2',88); add(s.t(8.4),.3,'tuba','Bb1',76); add(s.t(8.75),.25,'bassn','A2',80)
     # 7 four problems: the three notes in a hurry, number four is the wrong one (885), pompous fanfare for the Minister of Holes that slips on its last step
-    s=S(832,944,7); three([846/30,853/30,860/30],0,84); three([],0,92,wrong=885/30); cue(885/30,'problem4'); b=s.at(906); q=.23
+    s=S(832,944,7); three([834/30,838/30,842/30],0,84); cue(846/30,'board4'); three([],0,92,wrong=885/30); cue(885/30,'problem4'); b=s.at(906); q=.23
     for i,(n,l) in enumerate((('A4',.7),('A4',.3),('C#5',.5),('E5',.5),('A5',.9))): t=906/30+q*sum((.7,.3,.5,.5,.9)[:i]); add(t,q*l*.9,'trump',n,80); add(t,q*l*.9,'horn',nt(n)-12,74); add(t,q*l*.9,'tbone',nt(n)-12,66)
     crash(906/30,'A5',80,False); t=906/30+q*2.9; add(t,.32,'tbone','Bb3',84); add(t,.32,'tuba','Bb1',84); add(t+.02,.3,'trump','Bb4',60); dagu(t,84)
     # 8 guesses: tip-toe in minor; dungeon = gong and monks, buffalo bath = bubbles, the little girl = her own small tune in major; it thins out to a clock and stops at 1108
@@ -163,7 +164,7 @@ def film():
     # 10 the riverbank: a low held breath, the cell at half speed in one flute, grows, and stops .35 s before the river (hero 3)
     s=S(1168,1251,5.5); [add(s.t(0),4.6*s.q,'str',x,40+4*i) for i,x in enumerate(('A2','E3','A3'))]; line(s.t(.25),[('A4',.5),('A4',.5),('A5',1),('F#5',.5),('E5',.5),('C#5',.75)],'flute',72,0,s.q,64); [add(s.t(2.5),2.2*s.q,'choir',x,46) for x in ('E3','A3','B3')]; [pk(s.t(3+k*.25),n,34+5*k,.5,.3+.06*k) for k,n in enumerate(('E3','A3','B3','E4','A4','B4'))]; [add(s.t(.0+k),.3,'pizz','A2',52) for k in range(4)]
     # 11 the river as a bus: B part, wide open; a little stop bell where the things are set down
-    s=S(1251,1384,9); crash(s.t(0),'D',100); river(s,0,8,90); b=1349/30; add(b,.6,'glock','E6',60); add(b+.16,.6,'glock','C#6',56); crash(s.t(8),'A5',74,False); add(s.t(8),.5*s.q,'str','A4',70)
+    s=S(1251,1384,9); crash(s.t(0),'D',100); river(s,0,8,90); crash(s.t(8),'A5',74,False); add(s.t(8),.5*s.q,'str','A4',70)
     # 12 "Who ordered the soup?" two polite plucks, then silence to 1423
     pk(1388/30,'E4',60,.5); pk(1398/30,'A4',60,.4)
     # 13 everybody laughs: the tune as a polka, trombone laughs along, then one player after the other stops
@@ -174,15 +175,15 @@ def film():
     b=s.at(1562); crash(s.t(3.5),'A',90); proof(s,3.5,12,70,24,[5.5,7.5,9.5,11.5,13.5]); [add(s.t(15.5),.3,i,x,84) for i,x in (('str','A4'),('horn','A3'),('timp','A2'))]; dagu(s.t(15.5),96)
     # 15 one hole (one plucked note), one pile (four steps down to the wrong note)
     s=S(1746,1852,7); hole(1783/30,84); cue(1783/30,'one hole'); sus(s.t(0),'A5',1.6*s.q,34); [(add(1809/30+i*.36,.32,'tuba',n,84),add(1809/30+i*.36,.32,'bassn',nt(n)+12,92),add(1809/30+i*.36,.3,'clar',nt(n)+24,60),pk(1809/30+i*.36,nt(n)+24,70,.6),dagu(1809/30+i*.36,70)) for i,n in enumerate(('F#2','E2','C#2','Bb1'))]
-    # 16 three problems (1852, 1861, 1870), nothing ... one hole: home (1889)
-    three([1852/30,1861/30,1870/30],0,90,end=1889/30); cue(1889/30,'home')
+    # 16 three problems (1852, 1856, 1860: the boards), nothing ... one hole: home (1889)
+    three([1852/30,1856/30,1860/30],0,90,end=1889/30); cue(1889/30,'home')
     # 17 the emperor, beads and slippers; he looks left, he looks right; home on "palace" (2039); three notes and a trapdoor into frame 0
     s=S(1902,2039,9); lead(s.t(0),BAR1,s.q,76,0,'flute',.8,False); comp(s.t(0),['A','F#m'],s.q,54,'bassn'); [add(s.t(b+.5),s.q*.3,'hpsi',x,46) for b in range(4) for x in ('E5','C#5')]
-    for i,f in enumerate((1971,1983)): line(f/30,[('F#5',.25),('E5',.25)],'flute',62,0,s.q,(16,112)[i]); add(f/30,.25,'pizz','E3',62)
+    for i,f in enumerate((1969,1976)): line(f/30,[('F#5',.25),('E5',.25)],'flute',62,0,s.q,(16,112)[i]); add(f/30,.25,'pizz','E3',62)
     add(1995/30,1.4,'trem','E4',40); add(1995/30,1.4,'trem','A4',36); three([2016/30,2023/30,2031/30],0,86,end=2039/30); cue(2039/30,'home2')
-    joke(2054/30,.36,80); block(2097/30,50)
-MUTE=[(82,108),(1108,1149),(1160,1168),(1408,1423),(1504,1511),(1876,1888.6)]                                              # blink, your turn, before the dam, the soup, nobody looks, one ... hole
-RIDE=[(148,300,.8),(688,832,.8),(944,1108,-1),(1168,1251,-1.2),(1251,1384,1.),(1583,1746,.8)]
+    joke(2045/30,.36,80); block(2097/30,50)
+MUTE=[(82,121),(1108,1149),(1160,1168),(1408,1423),(1504,1511),(1868,1888.6)]                                              # blink, your turn, before the dam, the soup, nobody looks, one ... hole
+RIDE=[(148,300,.8),(692,832,.8),(944,1108,-1),(1168,1251,-1.2),(1251,1384,1.),(1583,1746,.8)]
 def sketch():
     """the sketchbook: every variation alone, from second .3"""
     import os; os.makedirs('work/sketch',exist_ok=True); Q=15
@@ -191,4 +192,4 @@ def sketch():
         E.clear(); DR.clear(); MX[:]=0; f(); m=verb(render(E,DR),.2) if E or DR else np.zeros((N,2)); m=m/max(1e-9,np.abs(m).max())+verb(MX,.16); end=int((max([e[0]+e[1] for e in E]+[np.nonzero(np.abs(MX).max(1)>1e-3)[0].max()/SR if MX.any() else 0])+1)*SR); m=m[:end]; wrf(f'work/sketch/{k}.wav',m/np.abs(m).max()*.8); print(k,round(end/SR,1),'s',len(E),'notes')
 if __name__=='__main__':
     if 'sketch' in sys.argv: sketch()
-    else: film(); HUSH.extend([(1,6,'hero'),(108,119,'hero'),(1240,1251,'hero')]); HER.extend([6,119,1251,1889]); finish(mute=MUTE,ride=RIDE); json.dump(CUE,open('work/music_cues.json','w')); print(len(CUE),'cues')
+    else: film(); HUSH.extend([(1,6,'hero'),(110,121,'hero'),(1240,1251,'hero')]); HER.extend([6,121,1251,1889]); finish(mute=MUTE,ride=RIDE); json.dump(CUE,open('work/music_cues.json','w')); print(len(CUE),'cues')
