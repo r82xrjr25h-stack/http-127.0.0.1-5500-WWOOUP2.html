@@ -33,7 +33,7 @@ const sHook = { at: 0, draw: (f) => { const t1 = w(12), tk = w(16), an = w(17), 
   const sl = ramp(f, si - 6, si + 4, 'outBack'); whipper(f, H1, { lean: -.10 * back(f, H1) * -1 - .16 * bump(f, t1, t1 + 2, t1 + 12) - .20 * near - .06 * sl, ex: [[-9, 'rage'], [16, 'squash'], [30, 'smug'], [w(11), 'rage'], [t1 + 12, 'ring'], [an + 6, 'dot'], [la + 14, 'worry'], [si - 4, 'deadpan']], lp: f > si - 4 ? lips(f, WORDS, 27, 30) : null, armL: [lerp(-46, -92, sl), lerp(84, 22 + 10 * S(f * .25), sl)], handL: sl > .5 ? 'open' : 'fist', turn: -.15 * near + .25 * sl, hy: -3 * bump(f, ba, ba + 3, ba + 9) });
   if (f > t1 + 30 || f < 4) P('guard2', f, [-1.78, 0, -1.6], { yaw: .4, ex: [[-9, 'ring'], [la - 4, 'laugh']], ...laugh(f, la - 4, .8) });
   fluff.at(f, [{ f0: -1, o: [.1, 1.42, 1.32], n: 34, v: .105, s: .20, lens: .30, seed: 5 }, { f0: t1, o: [.1, 1.42, 1.32], n: 26, v: .11, s: .18, lens: .12, seed: 9, life: 80 }]);
-  sky('kDay', [-.3, 1.6, 4.8], [.16, 1.5, .2], 20, [0, 0, 0], f > an - 2 && f < ju ? 13 : 7); } };
+  sky('kDay', [-.3, 1.6, 4.8], [.16, 1.5, .2], 20, [0, 0, 0], 7); } };
 
 // ================================================================ 2 the market: tug of war, two stalls, "go on, pick one"
 const POINTER = (g) => { g.save(); g.translate(0, 0); g.beginPath(); g.roundRect(-70, -190, 140, 70, 16); g.fillStyle = '#d8453a'; g.fill(); ink(g, 13); g.beginPath(); g.moveTo(-62, -122); g.lineTo(62, -122); g.bezierCurveTo(86, -80, 84, -10, 60, 6); g.bezierCurveTo(48, 20, 34, 14, 30, 0); g.lineTo(28, 118); g.bezierCurveTo(26, 148, -18, 148, -20, 118); g.lineTo(-22, 2); g.bezierCurveTo(-58, 10, -88, -20, -84, -60); g.quadraticCurveTo(-80, -100, -62, -122); g.closePath(); g.fillStyle = '#fff'; g.fill(); ink(g, 13); line(g, [[30, -6], [30, -44]], 9); line(g, [[-22, 6], [-22, -30]], 9); g.restore(); };
@@ -98,7 +98,7 @@ const sNoon = { at: w(99), draw: (f) => { const b = w(102), lw = w(104), no = w(
   const sc = ramp(f, lw + 8, lw + 20, 'outBack'); X.score.scale.set(1, Math.max(.01, sc), 1);
   const hot = f > tn, jp = [-.98, 0, .92]; silk(f, [], { tail: { up: .7, wag: .5 + 1.6 * ramp(f, lo, lo + 8) }, rot: [0, 0, .03 * S(f * .12)] }); P('judge', f, jp, { yaw: .62, lean: .17 + .02 * S(f * .4), armL: [-58, 62], armR: [46, 84], handL: 'fist', fx: hot ? { sweat: f } : {}, ex: [[-9, 'stern'], [lo - 2, 'rage'], [st - 6, { eye: 'ring', brow: [18, 18, -4], mouth: 'teeth' }], [st + 10, 'squash']] });
   P('guard', f, [1.30, 0, -.35], { yaw: -.2, lean: .10 + .05 * S(f * .09), ht: .22, hy: 5 * S(f * .09), armL: [-30, 100], armR: [30, 100], ex: [[-9, 'calm']] }); if (f < jw + 14) { P('sugar', f, [-2.35, 0, 3.1], { yaw: .5, armR: [58, -40 + 8 * S(f * .4)], propR: 'candy', optR: { rot: .2 }, ex: [[-9, 'happy']] }); P('farmer1', f, [-2.85, 0, 1.9], { yaw: .6, ex: [[-9, 'ring']], armR: [54, 20] }); P('needle', f, [2.55, 0, 3.0], { yaw: -.4, ex: [[-9, 'worry']] }); }
-  sky('kNoon', f < tn - 20 ? [.5, 1.7, 5] : [0, 3, 12], f < tn - 20 ? [2, 1.7, .7] : [0, 2.6, -2], 20, [0, 0, 0], f > lw + 4 && f < lo ? 15 : 7); } };
+  sky('kNoon', [.5, 1.7, 5], [2, 1.7, .7], 20, [0, 0, 0], 7); } };
 
 // ================================================================ 8-9 a clean white cloth, one more crack, fluff, then the specks
 const cloth = new K.Cloth(), iron = new K.Iron(420), CW = 1.22, CL = 2.1, H3 = [[w(143) + 5, 1.05]];

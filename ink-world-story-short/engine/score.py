@@ -1,3 +1,4 @@
+import json
 """score.py — the layer every film's audio.py imports: class-levelled effects, tempo-locked music, one writer.
 Levels are dB against the speaking voice and were measured on three reference films (references/sound.md):
 hero 0 (at most 2 per film) · story -8 · light -14 · tick -13 · wash -12 · bed -16 · air -22."""
@@ -38,8 +39,9 @@ def knock(): return mixed(wood(.22),.5*boom(.22,95))
 # --- write --------------------------------------------------------------------------------------------------
 def wrf(p,x):
     from scipy.io import wavfile; wavfile.write(p,SR,x[:int(DUR*SR)].astype(np.float32))
-def finish(under=None,mute=()):
-    """under=(f0,f1): music goes under water there. mute=[(f0,f1)]: stop bars, the band is silent"""
+def finish(under=None,mute=(),ride=()):
+    """under=(f0,f1): music goes under water there. mute=[(f0,f1)]: stop bars, the band is silent. ride=[(f0,f1,dB)]: whole mix up or down by up to 1.5 dB, laughs up, suspense down"""
+    json.dump([list(q) for q in ride],open('work/ride.json','w'))
     m=verb(render(E,DR),.20)
     if under:
         w_=np.zeros(len(m)); a,b=[int(q/30*SR) for q in under]; b=min(b,len(m)); r=int(.35*SR); w_[a:b]=1; w_[a:a+r]=np.linspace(0,1,r)[:max(0,len(m)-a)]; d=np.stack([lp(m[:,c],620) for c in (0,1)],1)*1.5; m=m*(1-w_[:,None])+d*w_[:,None]

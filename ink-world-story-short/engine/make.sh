@@ -17,6 +17,6 @@ case "$1" in
  render) up; T=$(n); K=${2:-3}; for ((i=0;i<K;i++)); do (for t in 1 2 3 4 5 6; do RESUME=1 Q=0.96 node render.mjs frames $((i*T/K))-$(((i+1)*T/K-1)) $MOD > work/r$i.log 2>&1 && break; sleep 3; done) & done; wait; echo "$(ls frames | wc -l) of $T frames";;
  sound) n > work/N; $PY audio.py; $PY tools/mix.py work/vo.wav work/music.wav work/sfx.wav work/mix.wav $($PY -c "print($(n)/30)"); $PY tools/captions.py work/words.json work/cap.ass;;
  encode) bash tools/encode.sh "$2" "${3:-14.5}";;
- qa) $PY tools/qa.py "out/$2.mp4"; $PY tools/flash.py frames; $PY tools/glitch.py frames;;
+ qa) $PY tools/qa.py "out/$2.mp4"; $PY tools/flash.py frames; $PY tools/glitch.py frames; $PY tools/skypop.py frames;;
  *) sed -n 2,11p make.sh;;
 esac

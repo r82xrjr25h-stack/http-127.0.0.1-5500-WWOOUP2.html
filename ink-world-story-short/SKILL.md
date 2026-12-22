@@ -128,6 +128,8 @@ const dawn = { at: at.morn, n: 10, draw: (f) => {
 - Dark spikes round a soft thing make it read as an insect. Draw fluff as a bundle of pale strands with one thin outline.
 - Words built from small pieces: put all pieces at almost the same angle. Random angles blur the letters.
 - A missing import does not stop the page server, it makes `look` hang. Read the log in the output folder first.
+- One sky per shot: call `sunBehind()` with one fixed camera key for the whole shot. If the angle switches on a word, the clouds jump and no tool reports it.
+- Loudness range under 2: use `finish(ride=[(f0, f1, dB)])`, laughs up 1 dB, suspense down 1.5 dB.
 - Copy `gallery.js` idioms for castle, cottage, hall and street instead of starting from nothing.
 
 - Someone leaning out of a car or house window: `bust: 1` (no legs), waist just inside the wall, a strong `lean`. If the frame cuts across the face, move them 10 cm further out.
