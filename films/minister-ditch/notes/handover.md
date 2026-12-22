@@ -18,3 +18,5 @@
 - shots-3: tea house door hidden, stall and chair stand on LAND from f1377, minister leaves the landing on the dam board at f1362-1392 and comes back on the first raft.
 - **Shared bug, for the director**: applyLight('palRuin') sets POST.inkCol violet; stWarm (and the other street lights) do not set inkCol, so street frames rendered after a palace frame in the same process get violet outlines (differs per render chunk). I reset POST.inkCol = [.055,.040,.062] in my street row; s3/s4 need the same, or put inkCol into the street lights.
 - When the buffalo looks at us (atUs 1) from about 35 deg to its side, C5.buffalo cuts off a horn tip at the card edge. s2.js has `bufWide` (same drawing on a card 1.25 wider): copy it for shot 20 if needed.
+
+Part 3 polish: s3.js now has a hard cut at 1170 hidden by straw hats; first row blends only 3 frames (n: 3) and keeps part 2's laugh pose until 1085; POST.inkCol reset removed.

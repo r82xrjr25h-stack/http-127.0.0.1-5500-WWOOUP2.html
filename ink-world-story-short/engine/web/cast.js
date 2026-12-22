@@ -299,3 +299,5 @@ Object.assign(LOOK, {
   goss2: { ...base, gown: 1, torso: 246, tw: 48, bw: 100, arm: 158, scale: .94, costume: COS.gown('#8a5fb0', '#ffe6f0'), hat: mobcap('#fff6ea', '#3f8fc8'), hair: HAIR.bob('#c9c0d4'), faceExtra: oldLady },
   goss3: { ...base, torso: 170, tw: 56, bw: 76, legs: 164, arm: 168, costume: COS.vest('#fff6e4', '#5f8a4a', '#e2443a', { pants: '#5a4a44' }), sleeve: ['#fff6e4', '#d8cbb4', .7], hat: straw, hair: HAIR.tufts('#e0d8e4'), stache: '#e0d8e4', nose: 1 },
 });
+// film 5: bare hair throws no shadow on the face; COS and HAIR for other cast files
+for (const k of ['needle', 'sugar', 'farmer2', 'porter', 'auntie']) LOOK[k].noShade = 1; export { COS, HAIR, topknot, greyBob, both, rosy, round, handle, goatee, wispBeard };

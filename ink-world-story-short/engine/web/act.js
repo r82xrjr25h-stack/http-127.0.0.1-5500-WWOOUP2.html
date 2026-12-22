@@ -1,10 +1,14 @@
 // act.js — acting helpers shared by every film. Everything is a pure function of the frame number, so any frame can be rendered alone.
-import { clamp, lerp, ramp, camera, THREE } from './engine.js';
-import { Actor, F, expr, idle, walkPath, walkFn, U } from './char2d.js';
+import { clamp, lerp, ramp, camera, THREE, POST } from './engine.js';
+import { Actor, F, expr, idle, walkPath, walkFn, U, HIST, hideAll } from './char2d.js';
 export const V = THREE.Vector3, TAU = Math.PI * 2; const S = Math.sin, C = Math.cos;
 export const A = {}, SEED = {};
 // addCast({name: LOOK...}) once at the top of story.js. The same look can be registered under two names when two copies stand in one shot.
 export const addCast = (looks) => { for (const k in looks) { A[k] = new Actor(looks[k]); SEED[k] = Object.keys(A).length * 1.37 + 1; } return A; };
+
+// withHist(f, draw, reset): plays the 18 frames before f without painting anything, then draws f for real. Hat wings, beads, sleeves, hair and bellies then hang behind the
+// movement, although frame f can still be drawn alone. film.js does this for every shot; code that paints canvases by itself can skip its work while HIST.on is set.
+export const withHist = (f, draw, reset = hideAll) => { const P0 = { ...POST }; HIST.map.clear(); HIST.on = 1; try { for (let k = 9; k > 0; k--) draw(f - 2 * k); } finally { HIST.on = 0; Object.assign(POST, P0); reset(); } draw(f); HIST.map.clear(); };
 
 // --- curves -------------------------------------------------------------------------------------------------
 export const osc = (f, per, ph = 0) => S((f / per) * TAU + ph);
@@ -25,7 +29,7 @@ const cheat = (pos, o) => { const cy = Math.atan2(camera.position.x - pos[0], ca
 // --- pose, walk ---------------------------------------------------------------------------------------------
 // P(name, f, [x,y,z], opts): stands, breathes, blinks, shifts weight. opts: ex (expression track [[frame,'smug'],...]), lp (lips()), armL/armR [x,y], handL/handR,
 // touchL/touchR (world points), yaw, turn, lean, hy, ht, mode:'sit', seat, prop..., still:1 only for sleepers
-export const P = (n, f, pos, o = {}) => { if (o.touchL || o.touchR) pos = stepIn(n, pos, o); if (!o.back && o.headAt == null) o = { ...o, turn: (o.turn || 0) + cheat(pos, o) }; const s = SEED[n], { ex, lp, nod = 0, ...r } = o, d = idle(f, s), lv = r.still ? 0 : 1; return A[n].pose({ ...d, ...r, lean: (r.lean || 0) + lv * .026 * S(f / 13 + s * 2.1), ht: d.ht + (r.ht || 0) + nod * .05 + lv * .035 * S(f / 13 + s * 2.1 - .6), hy: (r.hy || 0) + nod * 7 - lv * 3.4 * Math.abs(S(f / 12 + s)), sq: d.sq * (r.sq || 1) * (1 - Math.abs(nod) * .012), pos, face: { look: sac(f, s), ...(ex ? expr(f, ex, s * 3 | 0) : F.smug), ...(lp && lp.mo > .03 ? { mo: lp.mo, mw: lp.mw } : {}) } }); };
+export const P = (n, f, pos, o = {}) => { if (o.touchL || o.touchR) pos = stepIn(n, pos, o); if (!o.back && o.headAt == null) o = { ...o, turn: (o.turn || 0) + cheat(pos, o) }; const s = SEED[n], { ex, lp, nod = 0, ...r } = o, d = idle(f, s), lv = r.still ? 0 : 1; return A[n].pose({ ...d, ...r, lean: (r.lean || 0) + lv * .026 * S(f / 13 + s * 2.1), ht: d.ht + (r.ht || 0) + nod * .05 + lv * .035 * S(f / 13 + s * 2.1 - .6), hy: (r.hy || 0) + nod * 7 - lv * 3.4 * Math.abs(S(f / 12 + s)), sq: d.sq * (r.sq || 1) * (1 - Math.abs(nod) * .012), pos, face: { look: sac(f, s), ...(ex ? expr(f, ex, s * 3 | 0) : F[A[n].L.face] || F.smug), ...(lp && lp.mo > .03 ? { mo: lp.mo, mw: lp.mw } : {}) } }); };
 const armBlend = (o, f, sw, y) => { if (!o.win) return o; const k = Math.min(ramp(f, o.win[0], o.win[0] + 8), 1 - ramp(f, (o.win[1] ?? 1e9) - 8, o.win[1] ?? 1e9)), bl = (a, b) => b ? a.map((v, i) => lerp(v, b[i], k)) : a; return { ...o, armL: bl([-20 + sw, y], o.armL), armR: bl([20 - sw, y], o.armR) }; };
 // walker(name, f, [[frame,[x,y,z]],...]): walks between marks with planted feet. win: [from, to] = frames in which armL/armR override the swing
 export const walker = (n, f, path, o = {}) => { const w = walkPath(f, path, { scale: A[n].L.scale || 1, stride: o.stride ?? 60, endYaw: o.endYaw }), sw = w.walk != null ? S(w.walk * TAU) * 44 : 0; return P(n, f, w.pos, { yaw: w.yaw, walk: w.walk, stride: w.stride, lean: w.moving ? .05 * Math.sign(S(w.yaw - Math.atan2(camera.position.x - w.pos[0], camera.position.z - w.pos[2]))) : 0, armL: [-20 - sw, 128], armR: [20 + sw, 128], ...armBlend(o, f, -sw, 128) }); };

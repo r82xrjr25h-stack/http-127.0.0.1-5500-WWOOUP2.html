@@ -17,6 +17,7 @@ The style was measured on three films (Mirror, Jar, Rail). Copy the **grammar**:
 | planning shots | `references/camera.md` §6 (14 moves, 65 s timeline) |
 | designing people or sets | `references/art.md` §1-3 people, §4-6 world |
 | music, effects, mix | `references/sound.md` §4-5 |
+| **"more playful", "more sound effects", "better than the references", or work with several agents** | `references/playful.md` |
 | "how did they do that?" | `references/film-mirror.md`, `film-jar.md`, `film-railroad.md` |
 
 Do not load them all. Each step below names the one it needs.
@@ -123,8 +124,14 @@ engine/  make.sh        every step, see its first lines        audio.py  example
   web/bread.js  army camp, 1781: house-size brick ovens (also half built), loaves, bread pyramids and walls, Fly (things thrown
                 through the air), Smoke columns, Troop (hundreds of soldiers with five moods in one call), tents, boat wagons,
                 cannons that aim, palisade, gate, giant padlock, signposts, waving flags; duck as a drawing (DUCK)
+  web/cast5.js  13 people of old China with moving hat wings, beads and sleeves, buffalo, egret, props in the hand, thought clouds, plaques
+  web/ditch.js  sets_street.js  old main street that gets dug up: ditch, dam, flood wave, rafts, new wall, paving that closes
+  web/palace.js sets_palace.js  burnt palace, throne, sliding heap, new palace, view under the paving
   web/gallery.js  test scenes of every set piece      web/engine.js  light, ink, blur, camera
-  score.py      fx(frame, sound, class), bed(), finish()     tools/  vo, lint, mix, captions, encode, qa
+  score.py      fx(frame, sound, class), bed(), finish()     tools/  vo, lint, mix, captions, encode, qa, pause
+  look.sh, draft.sh, mux.sh   contact sheet with captions; small moving film of any range + sheets; same film with a new sound
+  playful/      louder sound kit: sfx5.py (104 effects), recordings, music5.py, score.py, mix.py, example audio.py.
+                Use it with: cp -r playful/* . && mv mix.py tools/
 ```
 Everything is a pure function of the frame number, so any frame can be drawn alone and by any process.
 
@@ -176,6 +183,9 @@ const dawn = { at: at.morn, n: 10, draw: (f) => {
 - A crowd (`Troop`) turns edge-on during a dissolve when it is placed before `setCam()`: two scenes with two cameras are drawn in turn. End every `draw()` with `faceTroops()`. After the big render, look at 4 frames in the middle of every dissolve.
 - A crowd hidden behind a wall must show heads and shoulders. Hats alone read as a row of stones.
 - The last two seconds need one more small event after the last word starts (a loaf falls on the boss's hat), or the film ends on a still picture.
+- **Judge motion on a moving draft, not on stills.** `./draft.sh 0 480 a` shows in a minute what no single picture shows: a camera that rests for two seconds, a face that lives behind the captions, two copies of one person in a dissolve.
+- Never mux a draft while the mixer writes the sound file: copy the file first (`mux.sh` does).
+- A dark line along the edge of the picture was the ink pass looking outside the frame. Fixed in `engine.js`. Outline colour is now reset by every light, so scenes can be drawn in any order.
 - The payoff shot needs faces in it. A huge object turning alone looks small: put two people with their backs to us in the foreground, then let them turn round.
 
 **Finished films to copy from**, all in the repository, each with `story.js` for the shots, `sets.js` for building all sets once and `audio.py` for a full score:
@@ -183,6 +193,8 @@ const dawn = { at: at.morn, n: 10, draw: (f) => {
 - `films/silk-judge/` (14 shots, 66 s): old China, hook on frame 0, viewer game, hidden clue, robes and hats.
 - `films/umbrella-stand/` (22 shots, 69 s): Scotland 1933, six new people, silent witness, linked camera moves, newsroom, museum, hallway.
 - `films/bread-ovens/` (15 shots, 67 s): army camp and walled city 1781, big crowds, table map with toys, spyglass view, betting game, march with three characters (army, spies, boss).
+
+- `films/minister-ditch/` (21 shots, 70 s): Kaifeng 1015, the playful mode at full strength: hook with two big hits, wave, rafts, three problems on boards, picture-timed sound, hidden loop.
 
 **A new character:** add a `LOOK` entry with one hat, one body colour, 6-10 small details for a lead and 2-3 for a crowd. View it at MS and at 25 px.
 

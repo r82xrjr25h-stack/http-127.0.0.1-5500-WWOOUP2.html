@@ -1,5 +1,5 @@
 # cues part 3: frame | effect | left/right -1..1 | S N B H | what is seen
-1084 | heads_turn | 0 | N | all heads turn to us one after another (last one 1098)
+1086 | heads_turn | 0 | N | they still laugh as in part 2 until 1085, then the heads turn to us one after another 1086 1088 1090 1093 1095 1098
 1086 | guess_pop k=0 | -.6 | S | dungeon thought pops up
 1090 | guess_pop k=1 | 0 | S | bath thought pops up
 1094 | guess_pop k=2 | .6 | S | ? thought pops up
@@ -12,7 +12,8 @@
 1145 | guess_pop k=1 | -.6 | N | coin thought pops up
 1147 | small_gong | -.6 | S | "coin!"
 1154 | mud_suck | .3 | S | minister drops his nose to the ground
-1172 | drip | -.5 | S | mist, near silence
+1165 | umbrella_pop | 0 | N | contact 1168: two straw hats rise and cover the lens (full at 1168)
+1170 | slide_down d=.35 | 0 | S | hats fall away, near one first, the far one uncovers the dam 1174-1179; near silence after it
 1181 | hm happy | -.2 | S | finger on his lips, sly smile
 1195 | plank_pull | .3 | N | board comes open on the red ribbon (pok 1209)
 1211 | trickle grow | .3 | S | the polite first water on the carpet steps
@@ -38,8 +39,11 @@
 1398 | fish_blub | .2 | N | live fish comes up out of the soup
 1411 | chopstick_tick | .2 | S | the fish blinks, silence to 1423
 1424 | laugh_big | 0 | B | everybody laughs, one after another
-1450 | laugh_small | -.3 | N | girl and tea man
-1478 | laugh_big | .1 | N | second wave of laughter, quieter under the voice
+1438 | laugh_small | 0 | N | camera passes the howling girl (close 1436-1448)
+1452 | laugh_small | 0 | N | tea man close (1450-1464)
+1468 | laugh_small | -.1 | N | parcel man close, starts to howl (1466-1480)
+1478 | hm question | .1 | S | straw hat almost looks behind him (head turns 1477-1490)
+1489 | laugh_big | .1 | N | he laughs on, all together, quieter under the voice
 1496 | slab_land | -.6 | S | last stones of the wall
 1501 | roof_tiles n=6 | -.5 | N | gold edge drops on the wall, nobody looks
 1508 | finish_chime | -.4 | S | wall is finished, in the silence 1504-1511
