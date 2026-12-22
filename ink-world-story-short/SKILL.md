@@ -88,6 +88,8 @@ engine/  make.sh        every step, see its first lines        audio.py  example
   web/act.js    P() pose, walker(), laugh(), reach(), kick(), punch()     web/film.js  transitions
   web/cast.js   LOOK.* people, HATS.*                 web/char2d.js  bodies, faces, expressions
   web/sb.js     storybook sets and materials          web/sea.js     water, pier, boats, sea floor, kelp
+  web/city.js   tropical road and traffic jam: cars, vans, three-wheelers, buses, motorbikes, palms, wires,
+                flyover deck, T pillar with an arm that turns, pump with dial, street clock
   web/gallery.js  test scenes of every set piece      web/engine.js  light, ink, blur, camera
   score.py      fx(frame, sound, class), bed(), finish()     tools/  vo, lint, mix, captions, encode, qa
 ```
@@ -112,6 +114,14 @@ const dawn = { at: at.morn, n: 10, draw: (f) => {
 - If the crowd hides behind a prop, raise and widen the camera before moving people.
 - `qa` lists one-frame flashes. A fast object can trigger a false alarm: look at the frame and its two neighbours before you change anything.
 - Copy `gallery.js` idioms for castle, cottage, hall and street instead of starting from nothing.
+
+- Someone leaning out of a car or house window: `bust: 1` (no legs), waist just inside the wall, a strong `lean`. If the frame cuts across the face, move them 10 cm further out.
+- People behind a table with something held in front of them: stand them 40-50 cm higher. Nobody sees the feet, and the face stays clear.
+- A pose that switches with `cond ? {touchL} : {armL}` makes the hand jump. Compute `reach()` in every frame and `lerp` between the two angles.
+- An arrow or halo over a head is seen edge-on at eye level. Tilt it about 30 degrees and keep it one head above the hat.
+- The payoff shot needs faces in it. A huge object turning alone looks small: put two people with their backs to us in the foreground, then let them turn round.
+
+**A finished film to copy from:** `films/highway-wrong-way/` in the repository (17 shots, 66 s): `story.js` for the shots, `sets.js` for building all sets once, `audio.py` for a full score.
 
 **A new character:** add a `LOOK` entry with one hat, one body colour, 6-10 small details for a lead and 2-3 for a crowd. View it at MS and at 25 px.
 

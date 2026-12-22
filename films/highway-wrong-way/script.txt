@@ -1,0 +1,24 @@
+HOOK | N | He built a four hundred ton bridge arm above a traffic jam, and pointed it the wrong way.
+CHORUS | N | And the whole traffic jam laughs.
+CHORUS | D | Hey, Professor! You put it on sideways!
+WORLD | N | You see, the city needs a new road on top of the old one, held up on giant arms.
+WORLD | N | But to pour an arm over the cars, you'd have to fill every lane with poles.
+WORLD | N | So he pours it down the middle, in nobody's way, and swears he'll turn it later.
+JAB | D | Turn it? It's heavier than the whole jam!
+LOW | N | In his first test, the block floats up, and won't come back down.
+LOW | N | So now they call it the world's heaviest weather vane.
+LOW | N | And he makes his bosses a promise.
+LOW | N | If it doesn't turn, he quits.
+TURN | N | Then one night at ten o'clock, he hooks a pump to the pillar.
+COUNT | N | And he fills it with oil.
+JAB2 | D | Oh no. He thinks it's a truck.
+JAB2 | N | The dial climbs.
+JAB2 | N | And the whole road leans on the horn, and waits for him to lose his job.
+BLOW | N | But four hundred tons lifts, just a hair.
+BLOW | N | And with one push, it swings over their heads like a door.
+MECH | N | Years before, he had his car on a jack, on an oily floor.
+MECH | N | He bumped it, and the whole car spun.
+MECH | N | So he hid two flat plates in the pillar, and pumped oil in between.
+MECH | N | The arm isn't standing.
+MECH | N | It's floating.
+CLOSE | N | By sunrise, four hundred tons has turned around, and the only thing still stuck is the traffic jam.

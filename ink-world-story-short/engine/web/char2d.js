@@ -122,13 +122,13 @@ export const PROPS = {
   flag: (g, a, o) => { g.save(); line(g, [[0, 20], [0, -150]], 9, INK); g.beginPath(); g.moveTo(0, -150); g.quadraticCurveTo(45, -165 + 8 * Math.sin((o.t || 0) * .5), 92, -145); g.lineTo(92, -90); g.quadraticCurveTo(45, -108, 0, -92); g.closePath(); g.fillStyle = o.col || '#ef4b35'; g.fill(); ink(g, 6); g.restore(); },
 };
 
-// ---------- the whole figure ----------
+// ---------- the whole figure ---------- (p.bust: 1 = cut at the waist, for people leaning out of windows)
 export const drawChar = (g, L, p) => {
-  const th = clamp(p.th || 0, -Math.PI, Math.PI), hth = p.hth ?? th, lean = p.lean || 0, sq = p.sq || 1, gown = !!L.gown, legs = gown ? 0 : (L.legs || 140), mode = p.mode || 'stand', fx = p.fx || {};
-  const hipY = gown ? 0 : mode === 'sit' ? -(p.seat || 60) : mode === 'kneel' ? -legs * 0.5 : mode === 'floor' ? -16 : -legs + (p.walk != null ? 9 - 15 * Math.abs(Math.sin(p.walk * TAU)) : 0) + (p.crouch || 0);
+  const th = clamp(p.th || 0, -Math.PI, Math.PI), hth = p.hth ?? th, lean = p.lean || 0, sq = p.sq || 1, gown = !!L.gown, legs = gown || p.bust ? 0 : (L.legs || 140), mode = p.mode || 'stand', fx = p.fx || {};
+  const hipY = gown || p.bust ? 0 : mode === 'sit' ? -(p.seat || 60) : mode === 'kneel' ? -legs * 0.5 : mode === 'floor' ? -16 : -legs + (p.walk != null ? 9 - 15 * Math.abs(Math.sin(p.walk * TAU)) : 0) + (p.crouch || 0);
   const tH = L.torso * sq, tW = 1 / Math.sqrt(sq); const hip = [p.hipX || 0, hipY - (p.hop || 0)];
   // legs
-  if (!gown) { const face = Math.sign(th) || 1, side = Math.abs(Math.sin(th)), LG = legs * 1.03, tv = clamp(Math.sin(th) * 1.35, -1, 1), q0 = clamp((side - .10) / .34), tw_ = q0 * q0 * (3 - 2 * q0); const toe = (E, dir, tilt = 0) => { g.beginPath(); g.moveTo(...E); g.lineTo(E[0] + dir * 23 * Math.cos(tilt), E[1] + 3 + 23 * Math.sin(tilt)); ink(g, LIMB); };
+  if (!gown && !p.bust) { const face = Math.sign(th) || 1, side = Math.abs(Math.sin(th)), LG = legs * 1.03, tv = clamp(Math.sin(th) * 1.35, -1, 1), q0 = clamp((side - .10) / .34), tw_ = q0 * q0 * (3 - 2 * q0); const toe = (E, dir, tilt = 0) => { g.beginPath(); g.moveTo(...E); g.lineTo(E[0] + dir * 23 * Math.cos(tilt), E[1] + 3 + 23 * Math.sin(tilt)); ink(g, LIMB); };
     for (const s of [-1, 1]) { const ix = s < 0 ? 0 : 1, hx = hip[0] + s * L.bw * 0.40 * Math.max(0.35, Math.cos(th)), S = [hx, hip[1] - 4]; let foot, dir = lerp(s * .8, face, tw_), kd = [lerp(s, face, tw_), -.1], tilt = 0, Ll = LG;
       if (p.feet) { foot = [hip[0] + p.feet[ix][0], p.feet[ix][1] - (p.feetHop ? p.hop || 0 : 0)]; if (p.knee) kd = [p.knee[ix], -.1]; if (p.toe) { dir = p.toe[ix]; } tilt = p.feet[ix][2] || 0; }
       else if (p.walk != null) { const u = ((p.walk + (s > 0 ? .5 : 0)) % 1 + 1) % 1, st = (p.stride ?? 58) * tv; let x, y = 0; if (u < .5) x = lerp(st, -st, u * 2); else { const v = (u - .5) * 2, e = v * v * (3 - 2 * v); x = lerp(-st, st, e); y = -Math.sin(Math.PI * Math.min(1, v * 1.08)) * (p.lift ?? 40); tilt = lerp(.9, -.35, v); } if (u < .08) tilt = -.25; foot = [hip[0] + s * lerp(L.bw * .34, 4, side) + x, y * lerp(.55, 1, side) - (p.hop || 0) * .6]; Ll = legs * 1.07; }
