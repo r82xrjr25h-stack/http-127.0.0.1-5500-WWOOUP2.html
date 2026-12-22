@@ -151,8 +151,9 @@ const dawn = { at: at.morn, n: 10, draw: (f) => {
 
 - Someone leaning out of a car or house window: `bust: 1` (no legs), waist just inside the wall, a strong `lean`. If the frame cuts across the face, move them 10 cm further out.
 - People behind a table with something held in front of them: stand them 40-50 cm higher. Nobody sees the feet, and the face stays clear.
-- Round puffs are dust. Never use them for mud or water: they read as cannon balls. Heavy things need small clods on arcs (`mudAt`), and anything that flies must shrink before it reaches the lens.
-- Look at four frames at **full size** in the first five minutes of the render. Small previews hide ugly particles.
+- Round puffs are dust. Never use them for mud or water: they read as cannon balls. Heavy things need small clods on arcs (`mudAt`), dry dust needs soft discs without ink (`dustAt`), and anything that flies must stop growing before it reaches the lens. Rain and floating dust in the engine already do.
+- Look at four frames at **full size** in the first five minutes of the render, one of each weather. Small previews hide ugly particles, and a label half covered by a plank.
+- `skypop` also finds people who jump: a person whose place switches on a word (`x = f > t ? a : b`) needs a way to get there. Let them duck out of the picture and pop up again.
 - With `touchL/touchR` the engine steps a person toward the object. Anything they carry (a bag, a bundle on the back) must hang on `A.name.root.position`, not on the place you asked for.
 - Put an object *on* somebody's back in front of the body when we see the back, and behind the body when we see the face.
 - An umbrella or shield in front of a face fills the whole picture sooner than you think: under a third of the width, close to the face.
