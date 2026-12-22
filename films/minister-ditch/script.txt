@@ -1,0 +1,21 @@
+HOOK | N | He dug up the emperor's own street, everything but the buffalo, and then he flooded it.
+CHORUS | N | And everybody's screaming, because the emperor ordered a palace.
+CHORUS | D | Wrong way! Palaces go up!
+WORLD | N | You see, the palace just burned down, so the emperor has a throne, no roof, and a giant pile of palace.
+WORLD | N | Walls need mud, roofs need trees, and both are miles away.
+WORLD | N | So that's three problems, and his minister grabs one shovel.
+LOW | N | The tea house loses its door, the barber loses half a beard, and nobody can move the buffalo.
+LOW | N | Now there are four problems, and number four is the Minister of Holes.
+LOW | N | Some guess it's a dungeon, some guess a buffalo bath, and one little girl brings a fishing rod.
+LOW | N | Go on, your turn.
+JAB | D | Maybe he dropped a coin!
+TURN | N | Then one morning, he opens the riverbank, and invites the river in.
+COUNT | N | It picks up the noodle stall, then the barber, and drops them off at the palace gate.
+JAB2 | D | Who ordered the soup?
+JAB2 | N | And everybody laughs so hard, nobody looks behind them.
+BLOW | N | But then, around the corner, comes a forest.
+MECH | N | That's the roof, floating up the street to the same gate.
+MECH | N | And right behind them stand the walls, made out of street.
+MECH | N | Which leaves one giant hole, and one giant pile of palace.
+MECH | N | Three problems, one hole.
+CLOSE | N | And when the emperor finally comes to see the hole, he can't find it, because he's standing on his old palace.
