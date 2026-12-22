@@ -4,6 +4,7 @@
 - `ink-world-story-short/`: the skill. Start with `SKILL.md`; the style studies are in `references/`, the render engine in `engine/`
 - `ink-world-story-short.skill`: the same skill packed for upload
 - `films/highway-wrong-way/`: the first full film, 66 s. 720p copy, YouTube text, script, voice and all source files
+- `films/silk-judge/`: the second full film, 66 s, with a viewer game and a hidden clue. Same contents
 - `demo/gold-box-opening-14s.mp4`: test film made with the engine (first 14 seconds of a script)
 - `research/`: 28 researched topic candidates with fact checks
 

@@ -60,6 +60,15 @@ Three formulas with slots are in `story.md` §1: **Head Start** (he knew earlier
 
 The narrator never raises his voice, never says "said", never explains the joke and never asks for a like. The film stops on the last word.
 
+### The first frame and the viewer's part
+Most viewers decide in the first second, often with the sound off. So the opening is a picture problem before it is a sentence problem.
+- **Frame 0 is the odd act at its peak**, not the moment before it. The whip has landed, the silk is squashed, fluff is in the air, the star is on screen. No establishing shot, no person walking in.
+- The picture alone must raise the question. Test it: look at frame 0 without text and ask "what is going on here?".
+- The second beat arrives before 3 s and is the opposite of the first (a hit, then dead silence while everybody listens).
+- **Give the viewer something to do, two or three times:** a choice with a visible cursor ("Go on, pick one."), a clue hidden in plain sight 1-2 s before the choice, a scoreboard, a small forfeit for the wrong choice, a last picture that opens the next story. Each one costs under 2 s and must belong to the plot.
+- Never pay with a plea. No "comment below", no "like". The choice itself makes people answer; put the question in the pinned comment.
+- Jokes stop during the proof. The play comes back when the answer is out.
+
 ## 4. Look in one page
 - **People are flat drawings, the world is solid.** White round heads, black stick limbs, dark plum ink. One hat + one saturated body colour + one prop = one role that still reads at 25 pixels.
 - **Faces change through a blink:** half closed → closed (mouth swaps here) → open, 4 frames. A shock is the exception: 1 frame, no blink.
@@ -90,6 +99,8 @@ engine/  make.sh        every step, see its first lines        audio.py  example
   web/sb.js     storybook sets and materials          web/sea.js     water, pier, boats, sea floor, kelp
   web/city.js   tropical road and traffic jam: cars, vans, three-wheelers, buses, motorbikes, palms, wires,
                 flyover deck, T pillar with an arm that turns, pump with dial, street clock
+  web/court.js  old China: tiled roofs, hall with painted beams, red walls, lanterns, market stalls, pagoda, bamboo;
+                Silk ball, Whip + lash(), Fluff, Iron specks, Cloth (falls and lies), Ants on a path, hen, 3D judge's hat
   web/gallery.js  test scenes of every set piece      web/engine.js  light, ink, blur, camera
   score.py      fx(frame, sound, class), bed(), finish()     tools/  vo, lint, mix, captions, encode, qa
 ```
@@ -113,6 +124,10 @@ const dawn = { at: at.morn, n: 10, draw: (f) => {
 - A new prop: build it from `sb.js` materials so it gets painted grain, then look at it at half size.
 - If the crowd hides behind a prop, raise and widen the camera before moving people.
 - `qa` lists one-frame flashes. A fast object can trigger a false alarm: look at the frame and its two neighbours before you change anything.
+- Something large lying on the floor near the lens (a person rolling with laughter) covers the captions when the camera comes in: let them roll out of the picture during the move.
+- Dark spikes round a soft thing make it read as an insect. Draw fluff as a bundle of pale strands with one thin outline.
+- Words built from small pieces: put all pieces at almost the same angle. Random angles blur the letters.
+- A missing import does not stop the page server, it makes `look` hang. Read the log in the output folder first.
 - Copy `gallery.js` idioms for castle, cottage, hall and street instead of starting from nothing.
 
 - Someone leaning out of a car or house window: `bust: 1` (no legs), waist just inside the wall, a strong `lean`. If the frame cuts across the face, move them 10 cm further out.
@@ -121,7 +136,9 @@ const dawn = { at: at.morn, n: 10, draw: (f) => {
 - An arrow or halo over a head is seen edge-on at eye level. Tilt it about 30 degrees and keep it one head above the hat.
 - The payoff shot needs faces in it. A huge object turning alone looks small: put two people with their backs to us in the foreground, then let them turn round.
 
-**A finished film to copy from:** `films/highway-wrong-way/` in the repository (17 shots, 66 s): `story.js` for the shots, `sets.js` for building all sets once, `audio.py` for a full score.
+**Finished films to copy from**, both in the repository, each with `story.js` for the shots, `sets.js` for building all sets once and `audio.py` for a full score:
+- `films/highway-wrong-way/` (17 shots, 66 s): modern city, night, machines.
+- `films/silk-judge/` (14 shots, 66 s): old China, hook on frame 0, viewer game, hidden clue, robes and hats.
 
 **A new character:** add a `LOOK` entry with one hat, one body colour, 6-10 small details for a lead and 2-3 for a crowd. View it at MS and at 25 px.
 

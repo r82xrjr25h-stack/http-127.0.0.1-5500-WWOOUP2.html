@@ -1,0 +1,24 @@
+HOOK | N | He tied up a ball of silk, and had his own guards whip it until it talked.
+CHORUS | N | And the whole courtyard laughs, because this is the judge.
+CHORUS | D | Sir, it's a ball.
+WORLD | N | You see, two old ladies both swear that silk is theirs.
+WORLD | N | One sells needles, one sells sugar, and one of them is lying.
+WORLD | N | Go on, pick one.
+WORLD | N | The needle lady cries, and the sugar lady cries louder.
+WORLD | N | So the judge puts the silk on trial.
+LOW | N | They whip it once, and get nothing.
+LOW | N | They whip it twice, and get fluff.
+LOW | N | So the clerk draws its mugshot, front and side.
+JAB | D | Somebody get that ball a lawyer!
+LOW | N | And by noon, the whole town is here to watch a judge lose to a ball of string.
+TURN | N | Then he sends for one more thing, a clean white cloth.
+COUNT | N | He lays it under the post, and the whip comes down again.
+COUNT | N | Out comes more fluff, and then, tiny black specks.
+JAB2 | N | Now the whole courtyard is on the floor.
+JAB2 | D | Congratulations, sir. You cleaned it.
+BLOW | N | But the judge bends down for a closer look, and it isn't dirt, it's iron.
+MECH | N | Every needle the needle lady ever stuck in there left a little iron behind.
+MECH | N | Sugar would have left sugar.
+MECH | N | Even the ants knew, because they've been all over the sugar lady, and never once touched the silk.
+MECH | N | So if you picked sugar, the hat is yours.
+CLOSE | N | And the silk never made a sound, but the dust underneath did all the talking.

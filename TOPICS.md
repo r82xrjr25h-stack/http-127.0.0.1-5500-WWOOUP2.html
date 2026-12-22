@@ -17,6 +17,7 @@ Titles: 4-7 words, name the object, leave the answer out. Avoid "laughed" in the
 ## The ten (in making order)
 
 ### 1. The Highway Built the Wrong Way Round · Jakarta, 1988
+**Made:** `films/highway-wrong-way/`
 - **Open:** He poured a giant concrete bridge arm facing the wrong way, right above a traffic jam.
 - **They laugh:** drivers in the jam. "Professor! The cars go this way!"
 - **Truth in one picture:** cut the pillar open: two flat discs with oil pumped between them. The oil lifts the arm by a hair, it floats, and a light push turns it 90 degrees. He got the idea when his own jacked-up car spun on an oily garage floor.
@@ -25,7 +26,8 @@ Titles: 4-7 words, name the object, leave the answer out. Avoid "laughed" in the
 - **Competition:** about ten Indonesian Shorts, best 64,000 views; in English only small explainers (10 to 2,100 views), no story version found.
 - Sources: [Wikipedia](https://en.wikipedia.org/wiki/Sosrobahu), [Jakarta Post](https://www.thejakartapost.com/news/2014/12/11/man-1000-shoulders.html), [GridOto](https://www.gridoto.com/amp/221815776/sosrobahu-teknologi-jalan-layang-terinspirasi-dongrak-mobil?page=all)
 
-### 2. The Judge Who Whipped a Ball of Silk · China, 400s
+### 2. The Judge Who Whipped a Ball of Silk · China, about 480
+**Made:** `films/silk-judge/`. The final script differs from the notes below.
 - **Open:** He tied a ball of silk to a post and ordered his guards to whip it.
 - **They laugh:** the whole courtyard. "Has it confessed yet?"
 - **Truth in one picture:** two women both claim the silk; one sells needles, one sells sugar. The whip lands and specks of iron drift down on a white cloth.
