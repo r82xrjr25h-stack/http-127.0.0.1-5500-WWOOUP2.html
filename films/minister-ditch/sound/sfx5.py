@@ -31,7 +31,9 @@ def mix(*xs):
     q=[(0,x,1) if not isinstance(x,tuple) else (x+(1,))[:3] for x in xs]; st=any(np.ndim(x)==2 for _,x,_ in q); o=np.zeros((max(int(t*SR)+len(x) for t,x,_ in q),)+((2,) if st else ()))
     for t,x,g in q: put(o,t,x if not st or np.ndim(x)==2 else np.repeat(x[:,None],2,1),g)
     return o
-def pan(x,p): return np.stack([x*np.cos(p*np.pi/2),x*np.sin(p*np.pi/2)],1)*1.414
+def pan(x,p):
+    if x.ndim==2: return place(x,p)                                                                                       # a recording: to one spot, a bit of its own width stays
+    return np.stack([x*np.cos(p*np.pi/2),x*np.sin(p*np.pi/2)],1)*1.414
 def hit(x,tc): n=max(2,int(tc*SR)); p=np.sin(np.pi*(np.arange(n)+.5)/n); return fftconvolve(x,p/p.sum())[:len(x)]        # contact time tc: a soft hammer takes the top off by itself
 def modes(d,f,a,al,be,tc=.0005,r=None,det=.012):
     """struck body: partials f with levels a, damping al + be*f per second (wood 12/.02, stone 14/.01, clay 12/.006, metal 1.5/.001)"""

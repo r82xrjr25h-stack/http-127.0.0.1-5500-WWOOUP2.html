@@ -3,9 +3,10 @@
 from score import *
 import sfx5 as X,music5 as M
 M.film(); digs=[f for f,n in M.CUE if n=='dig']; land=[f for f,n in M.CUE if n.startswith('land')]
-# 1 hook
+# 1 hook; the market talks very quietly until the street gets angry
+bed(12,106,lambda d:tile(X.market_loop(0),d),'bed',db=-4)
 fx(6,X.shovel_slam(0),'hero',.5,hush=5); fx(10,X.rubble_pan(0),'story'); fx(19,X.slab_land(1),'light',.85); fx(29,X.schlonk(2,1),'light',.2); fx(37,X.thud_light(1),'light',.7); fx(45,X.crowd_gasp(0),'story'); fx(58,X.slab_land(2),'light',.15); fx(67,X.schlonk(3,2),'light',.8)
-fx(80,X.chew(1,n=1),'light',.55); fx(92,X.moo(1,'huff'),'story',.5); fx(119,dip(X.flood_hit(0),.36,-9),'hero',.5); fx(127,X.egret_squawk(1),'light',.85); fx(144,X.splash_small(1),'light',.2); fx(139,X.wing_boing(1,'A3'),'light',.65); fx(147,X.lens_gulp(0),'light',.5,2)
+fx(80,X.chew(1,n=1),'light',.55); fx(92,X.moo(1,'huff'),'story',.5); fx(119,dip(X.flood_hit(0),.34,-12),'hero',.5); fx(127,X.egret_squawk(1),'light',.85,-5); fx(144,X.splash_small(1),'light',.2); fx(139,X.wing_boing(1,'A3'),'light',.65); fx(147,X.lens_gulp(0),'light',.5,2)
 # 2 screaming, the emperor
 bed(150,238,lambda d:X.crowd_grumble(1,d),'bed'); fx(161,X.crowd_scream(0),'story',db=-2); fx(199,X.beads(0),'light',.5); fx(219,X.small_gong(0),'light',.65)
 fx(241,X.beads(1),'story',.5); fx(253,X.wing_boing(2,'C#4'),'light',.3); fx(270,X.hm(1,'flat'),'light',.75); fx(286,X.slide_up(0),'light',.5)
