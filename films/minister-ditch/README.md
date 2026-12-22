@@ -6,13 +6,15 @@ Vertical Short, 70 s, 1080x1920, 30 fps. Kaifeng, China, 1015: the emperor's pal
 
 ## Rebuild
 ```
-cp -r ink-world-story-short/engine myfilm && cd myfilm && bash setup.sh
-cp ../films/minister-ditch/web/*.js web/
-cp ../films/minister-ditch/sound/*.py . && cp -r ../films/minister-ditch/sound/samples . && mv mix.py tools/mix.py
-./make.sh voice ../films/minister-ditch/vo.mp3 ../films/minister-ditch/raw.json ../films/minister-ditch/script.txt
+cp -r ink-world-story-short/engine myfilm && cd myfilm && bash setup.sh && mkdir -p work
+D=../films/minister-ditch
+cp $D/web/*.js $D/words.js web/
+cp $D/sound/*.py . && cp -r $D/sound/samples . && mv mix.py meter5.py tools/
+ffmpeg -i $D/voice_final.flac -c:a pcm_s16le work/vo.wav
+python3 -c "t=open('web/words.js').read(); open('work/words.json','w').write(t[t.index('['):t.rindex(']')+1])"
 ./make.sh render && ./make.sh sound && ./make.sh encode "Ditch" && ./make.sh qa "Ditch"
 ```
-`web/words.js` and `vo.mp3` already hold the three pauses that `tools/pause.py` put in, so keep that `words.js`. The voice and the 16 recordings are here too: rebuilding costs no credits.
+Do **not** run `./make.sh voice` for this film: `voice_final.flac` and `words.js` hold three pauses put in by `tools/pause.py`, and the pictures are timed to them. `vo.mp3` and `raw.json` are the untouched recording. The voice and the 16 sound recordings are here, so rebuilding costs no credits.
 
 | File | What it holds |
 |---|---|

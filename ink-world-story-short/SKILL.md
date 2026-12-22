@@ -131,7 +131,7 @@ engine/  make.sh        every step, see its first lines        audio.py  example
   score.py      fx(frame, sound, class), bed(), finish()     tools/  vo, lint, mix, captions, encode, qa, pause
   look.sh, draft.sh, mux.sh   contact sheet with captions; small moving film of any range + sheets; same film with a new sound
   playful/      louder sound kit: sfx5.py (104 effects), recordings, music5.py, score.py, mix.py, example audio.py.
-                Use it with: cp -r playful/* . && mv mix.py tools/
+                Use it with: cp -r playful/* . && mv mix.py meter5.py tools/
 ```
 Everything is a pure function of the frame number, so any frame can be drawn alone and by any process.
 
@@ -184,6 +184,7 @@ const dawn = { at: at.morn, n: 10, draw: (f) => {
 - A crowd hidden behind a wall must show heads and shoulders. Hats alone read as a row of stones.
 - The last two seconds need one more small event after the last word starts (a loaf falls on the boss's hat), or the film ends on a still picture.
 - **Judge motion on a moving draft, not on stills.** `./draft.sh 0 480 a` shows in a minute what no single picture shows: a camera that rests for two seconds, a face that lives behind the captions, two copies of one person in a dissolve.
+- `keyv()` and `track()` count in frames. A track with steps under 1 (0 to 1 progress) jumps from key to key instead of gliding: multiply times and position by 1000. Whenever a pose changes with `cond ? poseA : poseB`, look at every frame around the switch: tools in the hand snap there.
 - Never mux a draft while the mixer writes the sound file: copy the file first (`mux.sh` does).
 - A dark line along the edge of the picture was the ink pass looking outside the frame. Fixed in `engine.js`. Outline colour is now reset by every light, so scenes can be drawn in any order.
 - The payoff shot needs faces in it. A huge object turning alone looks small: put two people with their backs to us in the foreground, then let them turn round.
