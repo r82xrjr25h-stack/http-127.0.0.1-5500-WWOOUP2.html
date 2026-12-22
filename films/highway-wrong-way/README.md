@@ -2,6 +2,8 @@
 
 Vertical Short, 66 s, 1080x1920, 30 fps. Jakarta, 1988: a 400-ton bridge arm is poured along the road, then turned across it on a film of oil.
 
+`highway-wrong-way-720p.mp4` is a small copy. The full 1080p file is 122 MB, above GitHub's 100 MB limit, so it is not in the repository.
+
 ## Rebuild
 ```
 cp -r ink-world-story-short/engine myfilm && cd myfilm && bash setup.sh
