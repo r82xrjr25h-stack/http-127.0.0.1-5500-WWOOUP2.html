@@ -62,7 +62,7 @@ Titles: 4-7 words, name the object, leave the answer out. Avoid "laughed" in the
 - **Truth in one picture:** one side view, three states: the ditch gives the building earth, the canal floats the timber to the gate, the rubble fills it back into a street.
 - **End:** The emperor came to see the hole everyone had complained about, and found out he was standing on it.
 - **True:** Shen Kuo's *Dream Pool Essays* tell it of minister Ding Wei after a palace fire. One source, written about 70 years later. **Ours:** the mockery, the visit.
-- **Competition:** none found in English.
+- **Competition:** one small English video, "Ancient China Dug Up Its Busiest Street... Then Flooded It" (History Hacked, 21 December 2026, 1:35, about 1,400 views). Nothing big. **Made:** see `films/minister-ditch/`.
 - Sources: [Baidu Baike (Chinese)](https://baike.baidu.com/item/%E4%B8%80%E4%B8%BE%E6%B5%8E%E4%B8%89%E5%BD%B9/5238207), [Ding Wei](https://en.wikipedia.org/wiki/Ding_Wei_(Song_dynasty))
 
 ### 6. The Broomstick That Stopped the Ocean · South Africa, 1963
