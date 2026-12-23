@@ -2,7 +2,7 @@
 
 Vertical Short, 71 s, 1080x1920, 30 fps. Egypt, 3rd century BC: the king wants a stone needle taller than ten houses, and the strongest men cannot lift one end. His little minister fills two boats with the wrong rocks. Second film of the "Wrong way with water" series.
 
-`needle-boats-720p.mp4` is a small copy. The full 1080p file is close to or above GitHub's 100 MB limit, so it is not in the repository.
+`needle-boats-720p.mp4` is a small copy. The full 1080p file (131 MB) is above GitHub's 100 MB limit, so it is not in the repository.
 
 ## Rebuild
 ```
