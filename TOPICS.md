@@ -11,7 +11,7 @@ A topic is right for this style when all six are true.
 5. **Four or five sets, one hero object.**
 6. **True, with two sources**, and what you invent is written down.
 
-Titles: 4-7 words, name the object, leave the answer out. Avoid "laughed" in the title: it is overused and the weak results in our sample had it.
+Titles: the series pattern in `series.md` (skill, references), "He [wrong thing] to [good thing]". Leave the trick out. Avoid "laughed" in the title: it is overused and the weak results in our sample had it.
 **Before production, search YouTube for the story in plain words and in the language of the country it happened in.** Small channels copy fast: "gold from the sea" had no English Short in our first check and at least seven in the next, all from six weeks, most under 10,000 views.
 
 ## The ten (in making order)
@@ -110,10 +110,18 @@ Titles: 4-7 words, name the object, leave the answer out. Avoid "laughed" in the
 - **Competition:** one close Short ("They Laughed at His Fat Tyres"), so lead with hose and tricycle.
 - Sources: [Open University](https://www.open.edu/openlearn/history-the-arts/history/social-economic-history/whizzing-all-directions-history-cycling-ireland), [Willie Hume](https://en.wikipedia.org/wiki/Willie_Hume)
 
+### 11. He Overloaded Two Boats to Lift a Giant Stone · Egypt, 3rd century BC (script ready)
+- **Truth in one picture:** a needle lies across a canal; full boats fit under it; rocks out, boats and needle up. **End:** "picked up by two empty boats".
+- **True:** Pliny 36.67-68. **Competition:** one Short found. See `films/needle-boats/`.
+
+### 12. He Sank the Greatest Ship to Save the Rest · Rome, about 42 AD (script ready)
+- **Truth in one picture:** a sunken ship with towers of volcanic mud becomes an island with a lighthouse. **End:** ships find home "by looking for the one that sank".
+- **True:** Pliny 16.201-202, Suetonius *Claudius* 20, Cassius Dio 60.11. **Competition:** four small Shorts, at most 1,400 views where known. See `films/sunken-ship/`.
+
 ## Bench
 - **The Flower Seller Who Became a Goddess** (Athens, 550s BC; Herodotus 1.60 and Aristotle). No Short found. The hero is seizing power, so handle with care.
 - **The Golf Tee That Held Up a Building** (Wisconsin, 1937). Very visual; two Shorts exist.
 - **The Paper Bag That Flew Before the King** (Lisbon, 1709). Nothing in English found; the curtain joke has one source.
 
 ## Already used or crowded: do not repeat
-Gold box in the sea (crowded; it is only this skill's example) · steel ball in a skyscraper · bending wings · coin ridges · crumple zones · elevator teeth · golf-ball dimples · revolving doors · chicken cannon · elephants on the Brooklyn Bridge · trains that carry sand · ships' giant nose · circus boat · Harrison's clock · Jenner · Wegener · Desert Dome · rail gaps, mirror at the racetrack, dragon jar (the references themselves).
+**Two Roman crews whose tunnels missed each other** (Saldae: about 20 videos, best 26,000 views) · **water on the sand in front of the Egyptian statue** (25 Shorts in one search, best 18,000 views; both checked 23 December 2026) · Gold box in the sea (crowded; it is only this skill's example) · steel ball in a skyscraper · bending wings · coin ridges · crumple zones · elevator teeth · golf-ball dimples · revolving doors · chicken cannon · elephants on the Brooklyn Bridge · trains that carry sand · ships' giant nose · circus boat · Harrison's clock · Jenner · Wegener · Desert Dome · rail gaps, mirror at the racetrack, dragon jar (the references themselves).

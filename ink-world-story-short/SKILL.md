@@ -12,6 +12,7 @@ The style was measured on three films (Mirror, Jar, Rail). Copy the **grammar**:
 ## 0. What to read when
 | Doing | Read |
 |---|---|
+| **any new film: recurring hero, buffalo, title pattern** | `references/series.md` first |
 | choosing a topic | `references/topics.md` |
 | writing or fixing a script | `references/story.md` §1 formulas, §7 linter; example: `references/example-script-gold-box.txt` |
 | planning shots | `references/camera.md` §6 (14 moves, 65 s timeline) |

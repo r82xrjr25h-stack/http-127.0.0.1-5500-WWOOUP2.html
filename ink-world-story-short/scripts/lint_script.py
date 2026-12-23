@@ -89,7 +89,7 @@ def lint(S,words=None,partial=False):
     qs=text.count('?'); qn=sum('?' in t for _,k,t in S if k!='D')
     rule('R26',1,f'{qs} ({qn} by narrator)',qs<=2 and qn==0,'<=2 questions, 0 by the narrator','Narrator asks the viewer: give the question to a mocker')
     return R
-PASTV=set("bet put sawed stuck built hid drank lifted dug drove crept threw took hung ran shot cut tied glued parked wrote sent stood sat set gave broke filled bought sold spent swept fed let left laid hit held wore blew made drew rode swam slid flew froze shook tore rolled poured painted unscrewed carried served".split())
+PASTV=set("bet put sawed stuck built hid drank lifted dug drove crept threw took hung ran shot cut tied glued parked wrote sent stood sat set gave broke filled bought sold spent swept fed let left laid hit held wore blew made drew rode swam slid flew froze shook tore rolled poured painted unscrewed carried served sank poured pulled".split())
 MONTHS=set("January February March April May June July August September October November December Monday Tuesday Wednesday Thursday Friday Saturday Sunday Empire Emperor".split())
 def load(p):
     S=[];kw={}

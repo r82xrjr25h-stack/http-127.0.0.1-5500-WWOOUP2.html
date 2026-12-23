@@ -1,0 +1,21 @@
+HOOK | N | He filled two boats with so many rocks that the river started climbing in.
+CHORUS | N | And the whole riverbank is laughing, because those boats came for a different stone.
+CHORUS | D | Wrong stone, genius!
+WORLD | N | You see, the king wants one needle of solid stone, taller than ten houses, standing in his city.
+WORLD | N | It's lying on the ground, the strongest men can't lift one end, and on top of it sleeps the buffalo.
+WORLD | N | So his little minister digs a ditch.
+LOW | N | He digs it right under the stone, lets the river in, and now the needle lies across the water like a bridge.
+LOW | N | Now he needs a boat.
+LOW | N | He brings two, stuffs them with rocks, and now he's the Captain of Gravel.
+LOW | N | Some guess he's hiding treasure, some guess he hates boats, and one little girl brings a bucket.
+LOW | N | Go on, your turn.
+JAB | D | Maybe the fish ordered them!
+TURN | N | Then one morning, he squeezes both boats under the stone, and takes one rock out.
+COUNT | N | Then another, and another, and every time, the boats come up a hair.
+JAB2 | D | Now he's unpacking!
+JAB2 | N | And everybody laughs so hard, nobody looks at the buffalo.
+BLOW | N | But the buffalo is going up.
+MECH | N | Those rocks weighed twice as much as the needle, so they pushed the boats down low enough to fit.
+MECH | N | And for every rock he takes out, the river pushes back.
+MECH | N | Until the ground lets go, and the water is holding the stone.
+CLOSE | N | So the needle that the king's strongest men couldn't lift was picked up by two empty boats.

@@ -1,0 +1,21 @@
+HOOK | N | He sank the emperor's greatest ship, on purpose, right where everybody needs to park.
+CHORUS | N | And the sailors are crying with laughter, because there isn't even a leak.
+CHORUS | D | Wrong way! Ships go on top!
+WORLD | N | You see, all the bread comes in by sea, and there's no safe harbor.
+WORLD | N | So the storms get the bread, and the fish get fat.
+WORLD | N | The experts price a harbor, and tell the emperor he doesn't want one.
+LOW | N | So his little minister picks the most famous ship there is, the one that carried a giant stone needle.
+LOW | N | It comes with a buffalo.
+LOW | N | On deck, he builds three towers of mud, and now he's the Admiral of the Bottom.
+LOW | N | Some guess it's a castle, some guess a fish hotel, and one little girl brings a towel.
+LOW | N | Go on, your turn.
+JAB | D | Where's it sailing to? Down!
+TURN | N | Then one calm morning, he pulls the plug, and down goes the ship.
+COUNT | N | First the deck, then the mast, and then there's just a buffalo, standing on the sea.
+JAB2 | D | Your boat's a bit low!
+JAB2 | N | And everybody laughs so hard, nobody sees that it stopped sinking.
+BLOW | N | But that night a storm rolls in, hits the ship, and breaks.
+MECH | N | That mud is ash from a volcano, and in the sea, it turns to stone.
+MECH | N | So it's not a wreck, it's an island.
+MECH | N | And on the island goes a tower, and on the tower goes a fire.
+CLOSE | N | And every night, the ships find their way home by looking for the one that sank.
