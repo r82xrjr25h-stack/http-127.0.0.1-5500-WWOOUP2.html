@@ -3,7 +3,7 @@
 from score import *
 import sfx5 as X,music6 as M
 M.film()
-OUT={58,66,108,152,163,209,233,281,305,315,358,478,516,541,553,592,611,634,686,707,722,752,797,824,860,886,933,941,995,1012,1025,1050,1109,1143,1151,1192,1214,1248,1262,1283,1331,1404,1449,1469,1507,1514,1557,1602,1681,1693,1739,1772,1838,1893,1903,1955,1998,2018,2036,2080,2109}   # too much of a good thing: written, heard, left out
+OUT={58,66,108,152,163,209,233,281,305,315,358,478,516,541,553,592,611,634,686,707,722,752,797,824,860,886,933,941,995,1012,1025,1050,1109,1192,1214,1248,1262,1283,1331,1404,1449,1469,1507,1514,1557,1602,1681,1693,1739,1772,1838,1893,1903,1955,1998,2018,2036,2080,2109}   # too much of a good thing: written, heard, left out
 def c(f,x,z='S',lr=0,db=0,**k): f in OUT or fx(f,x,dict(S='light',N='story',B='story',H='hero')[z],.5+.5*lr,db+(0 if z=='H' else -1.3 if z=='S' else -.6)+1.3*(z=='B'),**k)
 def sh(x,d,f=.05): x=x[:int(d*SR)].copy(); n=int(f*SR); x[:480]=(x[:480].T*np.linspace(0,1,480)).T if abs(x[0]).max()>.01 else x[:480]; x[-n:]=(x[-n:].T*np.linspace(1,0,n)).T; return x
 def rock(seed=0,size=1.,wood=.5):
@@ -54,7 +54,7 @@ c(928,X.splash_small(4),'S',.5); c(933,X.bubbles(3,.6),'S',-.4); c(941,X.chopsti
 c(995,X.hm(3,'question'),'S',-.5); c(1006,X.guess_pop(0,0),'N',-.4); c(1012,X.beads(3,.4,20),'S',-.4,2); c(1025,X.hm(4,'flat'),'S',.5); c(1038,X.guess_pop(0,1),'N',.4); c(1050,X.crowd_grumble(0,.7),'S',.3)
 c(1070,X.foot_tok(5,4,.16),'S',.6,1); c(1080,X.foot_tok(6,3,.16),'S',.4,1); c(1097,X.schlonk(1,1),'N',.2,at=.11); c(1101,X.splash_small(5),'N',.2,-2); c(1109,X.drip(0),'S',.2,2); c(1118,X.heads_turn(1,7,.4),'N',0,-1); c(1131,X.drip(1,'A4'),'S',.2,2); c(1143,X.hm(5,'question'),'S',.2); c(1151,X.drip(2,'D4'),'S',-.2,2)
 c(1166,X.guess_pop(1,2),'N',.1); c(1168,X.fish_blub(2),'B',.1); c(1182,X.wing_flap(3,3),'S',-.2); c(1192,X.bubbles(2,.4),'S',.2)
-bed(1198,1424,lambda d:tile(X.lapping_loop(2),d),'bed'); c(1203,X.egret_squawk(1),'S',-.6,-1); c(1214,X.raft_creak(2),'S',.3); 
+bed(1062,1162,lambda d:tile(X.lapping_loop(4),d),'air',db=3); bed(272,300,lambda d:tile(X.lapping_loop(4),d),'air',db=3); bed(1198,1424,lambda d:tile(X.lapping_loop(2),d),'bed'); c(1203,X.egret_squawk(1),'S',-.6,-1); c(1214,X.raft_creak(2),'S',.3); 
 for k,f in enumerate((1229,1243,1254)): c(f,scrape(k),'N',(-.4,.4,0)[k],1)
 c(1248,X.crowd_push(3,.5),'S',-.3); c(1262,X.splash_small(6),'S',.5); c(1271,hull(3),'B',0); c(1283,X.hm(7,'happy'),'S',-.3)
 for k,(a,b) in enumerate(((1309,1323),(1341,1355),(1360,1374),(1379,1393))): c(a-2,rock(60+k,1-.05*k,.3),'N',(-.4,.4)[k%2]); c(b,plop_big(k),'B',(-.6,.6)[k%2],-.5); k<3 and c(a+8,X.raft_creak(5+k,.35),'S',0,-1)
