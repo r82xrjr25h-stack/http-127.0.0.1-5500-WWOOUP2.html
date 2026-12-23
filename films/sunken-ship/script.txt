@@ -1,4 +1,4 @@
-HOOK | N | He sank the emperor's greatest ship, on purpose, right where everybody needs to park.
+HOOK | N | He sank the emperor's greatest ship, on purpose, right where everybody parks.
 CHORUS | N | And the sailors are crying with laughter, because there isn't even a leak.
 CHORUS | D | Wrong way! Ships go on top!
 WORLD | N | You see, all the bread comes in by sea, and there's no safe harbor.
