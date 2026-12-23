@@ -110,9 +110,9 @@ Titles: the series pattern in `series.md` (skill, references), "He [wrong thing]
 - **Competition:** one close Short ("They Laughed at His Fat Tyres"), so lead with hose and tricycle.
 - Sources: [Open University](https://www.open.edu/openlearn/history-the-arts/history/social-economic-history/whizzing-all-directions-history-cycling-ireland), [Willie Hume](https://en.wikipedia.org/wiki/Willie_Hume)
 
-### 11. He Overloaded Two Boats to Lift a Giant Stone · Egypt, 3rd century BC (script ready)
+### 11. He Overloaded Two Boats to Lift a Giant Stone · Egypt, 3rd century BC (made)
 - **Truth in one picture:** a needle lies across a canal; full boats fit under it; rocks out, boats and needle up. **End:** "picked up by two empty boats".
-- **True:** Pliny 36.67-68. **Competition:** one Short found. See `films/needle-boats/`.
+- **True:** Pliny 36.67-68. **Competition:** one Short found. **Made:** see `films/needle-boats/`.
 
 ### 12. He Sank the Greatest Ship to Save the Rest · Rome, about 42 AD (script ready)
 - **Truth in one picture:** a sunken ship with towers of volcanic mud becomes an island with a lighthouse. **End:** ships find home "by looking for the one that sank".

@@ -1,4 +1,4 @@
-# Film 6: He Overloaded Two Boats to Lift a Giant Stone (script stage)
+# Film 6: He Overloaded Two Boats to Lift a Giant Stone (made; these are the notes from the script stage)
 
 **Paradox:** he fills the boats with stones so that they can lift a stone.
 **Mechanism in one side view:** the needle lies across a ditch like a bridge. Full boats sit low and fit under it. Rocks out, boats up, needle up.

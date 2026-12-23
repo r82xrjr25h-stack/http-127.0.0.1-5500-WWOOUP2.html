@@ -55,6 +55,13 @@ Works well for a 70 s film: one person each for cast, set A, set B, sound, then 
 - Never judge stills only. `draft.sh FROM TO NAME` makes a small moving film and sheets with one cell per 4 frames: boring camera, faces under captions and jumps show up at once.
 - At most two render processes per person on 4 cores.
 
+### Lessons from film 6
+- **Give the machine a face.** Two boats with eyes needed no explanation: the water at their eyes says "too heavy" faster than any arrow.
+- **Let the music be the mechanism.** One scale, down for loading and up for unloading. The viewer feels the lift before the narrator says it.
+- **Check the path of the camera, not only its stops.** A flight from one good framing to another went through a person: one frame of a giant cheek reads as a hard cut. Put a key on the free side and let people slide past.
+- **After a hit, look at the mouth.** The handle of the shovel lay across the laugh at the strongest moment. Lower the hand, keep the face free.
+- Under 170 effects for 71 s was better than 230: write all, then list the frames to leave out in `OUT`.
+
 ## 7. Files of this mode
 | file | gives |
 |---|---|
@@ -62,6 +69,8 @@ Works well for a 70 s film: one person each for cast, set A, set B, sound, then 
 | `web/ditch.js`, `web/sets_street.js` | old Chinese main street: digging it up, dam, flood wave, rafts, new wall. `notes/street.md` |
 | `web/palace.js`, `web/sets_palace.js` | burnt palace, throne, heap that slides, new palace, view under the paving. `notes/palace.md` |
 | `web/base5.js` | example of a small base file that all shot files import |
+| `web/nile.js`, `web/cast6.js`, `web/base6.js` | Egypt: river bank, ditch, city by the sea, cut-away with water and earth, stone needle, two boats with faces and rocks, seven lights; the series cast in Egyptian clothes; shared shot helpers. Examples: `films/needle-boats/web/s1.js` to `s4.js` |
+| `music6.py`, `audio6_example.py` | goblet drum, lute and flute in a Middle Eastern scale; granite rocks, hull bumps, scrapes, big plops |
 | `sfx5.py`, `music5.py` | 104 effects, theme "The Dig". `notes/sound.md` lists every name |
 | `look.sh`, `draft.sh`, `mux.sh` | contact sheet with captions, moving draft, draft with new sound |
 
