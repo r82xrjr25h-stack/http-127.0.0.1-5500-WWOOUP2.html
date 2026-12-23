@@ -44,4 +44,4 @@ Place, colours, weather, music, hero object, the kind of laugh and the order of 
 | 2 | `films/needle-boats` | He Overloaded Two Boats to Lift a Giant Stone | he uses the ditch again, now under a stone needle |
 | 3 | `films/sunken-ship` | He Sank the Greatest Ship to Save the Rest | the ship that carried a stone needle |
 
-Publish in this order. The last picture of each film holds an object of the next. Put all three in one playlist, and link each Short to the one before it.
+Publish in this order. From film 2 on, the last picture holds an object of the next film (film 1 was finished before this rule). Put all three in one playlist, and link each Short to the one before it.
