@@ -27,6 +27,7 @@ Do not load them all. Each step below names the one it needs.
 - 1080x1920, 30 fps, one MP4 of 100-150 MB for a full film. Master -14 LUFS.
 - No hard cuts between places: dissolve, portal or a travelling camera. At most one whip. Very little shake.
 - No whoosh and no paper-flip sounds, although the references use both.
+- **Realistic things, ink people, always lively** (`references/series.md` section 7): not childish, no faces on objects, real materials and light, best quality. Applies to every film without being asked again.
 - Nobody freezes: every person on screen breathes, blinks and shifts weight.
 - Close-ups a little wider than feels natural. Nothing cut at the frame edge by accident.
 - Voice: "Hal - Your Animated Social Media Buddy" (ElevenLabs, eleven_v4). Generate **once per film**, after the script is final: every generation costs credits.
@@ -40,7 +41,7 @@ Do not load them all. Each step below names the one it needs.
 4. **Project.** Copy `engine/` to a new folder and work there. Run `bash setup.sh`, then `./make.sh voice in.mp3 raw.json script.txt`.
 5. **Shots.** Fill the shot table (§5). Build sets and props, then one `draw()` per shot in `web/story.js`.
 6. **Look.** `./make.sh look "10,48,98"` until frames pass §7. Look at real frames; code that runs is not a picture that works.
-7. **Lint** with `./make.sh lint`. Then `./make.sh draft`: the whole film small in about 3 minutes, as pages of every 8th frame. Read them like a comic: is somebody in every picture, does each move arrive at the thing the sentence names? Fix here, not after the big render. Then **render** with `./make.sh render` (about 1.2-1.7 s per frame in each of 3 processes on 4 CPU cores without a graphics card, so roughly 13-20 minutes for a 65 s film; resumable, run it in the background).
+7. **Lint** with `./make.sh lint`. Then `./make.sh draft`: the whole film small in about 3 minutes, as pages of every 8th frame. (`./draft6.sh` draws every 6th frame of the whole film on two or three sheets.) Read them like a comic: is somebody in every picture, does each move arrive at the thing the sentence names? Fix here, not after the big render. Then **render** with `./make.sh render` (about 1.2-1.7 s per frame in each of 3 processes on 4 CPU cores without a graphics card, so roughly 13-20 minutes for a 65 s film; resumable, run it in the background).
 8. **Sound.** Write `audio.py` from `score.py`, then `./make.sh sound`.
 9. **Encode and check.** `./make.sh encode "Title"`, `./make.sh qa "Title"`, then watch a contact sheet of the *finished* file next to the numbers in §7.
 
@@ -199,6 +200,7 @@ const dawn = { at: at.morn, n: 10, draw: (f) => {
 - `films/minister-ditch/` (21 shots, 70 s): Kaifeng 1015, the playful mode at full strength: hook with two big hits, wave, rafts, three problems on boards, picture-timed sound, hidden loop.
 - `films/needle-boats/` (71 s): Egypt, second film of the series: boats with faces, water that rises, a cut-away that proves the trick, music whose scale goes down with every rock in and up with every rock out.
 - `films/sunken-ship/` (68 s): Rome, third film of the series: ship, storm cloud and volcano with faces, a sinking ship filmed three times in one framing, lighthouse at night, sea-song whose notes are the towers.
+- `films/low-bridge/` (66 s): Japan 1854, first film with the **realistic look** and the example to start from: river valley with mirror water, stone bridge with pipes that can be cut open, jets, thatched village, teapot as explanation, music whose missing climb arrives with the water
 
 **A new character:** add a `LOOK` entry with one hat, one body colour, 6-10 small details for a lead and 2-3 for a crowd. View it at MS and at 25 px.
 

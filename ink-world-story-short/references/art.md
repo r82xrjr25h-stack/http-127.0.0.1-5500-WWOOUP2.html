@@ -388,3 +388,14 @@ Measured targets are marked M. Values marked G are starting points: render one f
 - Mouth interior, tongue, sweat and separator colours were read by eye from crops.
 - Edge thresholds, fog amounts, bloom, light angles and sharpening are guesses. The films cannot reveal the original settings.
 - Rail has phone interface over the first .7 s and the last 1.5 s. No measurement uses those parts.
+
+## Realistic world, fast enough (from film 8)
+`films/low-bridge/web/` is the example: `valley.js` (land, water, materials), `stonebridge.js`, `village.js`, `props8.js`.
+- **Materials** come from `real.js`: `relief()` bakes colour, bump and roughness of stone, wood, straw or soil once and keeps them in `texcache/`. Use them through `MT.stone()`, `MT.oldwood()`, `MT.plank()`, `MT.soil()` and so on.
+- **Only wet or metal things need the expensive standard material.** Dry stone, wood and soil look the same with Lambert and bump, and the picture is drawn in half the time (6 s down to 3 s per frame and process).
+- **Cut the land into tiles and the forest into cells** (`REAL.cell`), so the engine skips what the camera does not see.
+- **A dark wall is a wrong sun.** Make a second light with the same sky and the sun on the other side (`vDay`, `vWest`) and change it inside a fast pan.
+- **Bump that is too strong looks like carpet.** Start at half of what seems right and judge at full size: small previews show grids and jagged lines that are not in the final picture.
+- **A cut-open model** (teapot, pipe): clay walls in one warm colour, water flat and bright with a white surface line. The surface stays level when the pot tilts: that is the proof.
+- **Mirror and clipping:** after the mirror pass, draw one empty scene without clipping planes (`NOCLIP` in `valley.js`). Without it everything drawn after the water is cut off at the water line: feet, walls, splashes.
+- Water jets: 2,000 or more soft particles with one parabola, a head that runs out over one second, mist where they land. Show them from the side and a little below, with dark forest behind.

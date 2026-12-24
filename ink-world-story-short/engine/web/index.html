@@ -2,5 +2,6 @@
 <script type=importmap>{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
 <script type=module>
 await Promise.all(['LF','OS','LM','AF'].map(f=>document.fonts.load('40px '+f)));
+window.TEXC={};window.TEXNEW=[];try{const L=await(await fetch('/texcache/list')).json();await Promise.all(L.map(async n=>{const i=new Image();i.src='/texcache/'+n;await i.decode();TEXC[n]=i}))}catch(e){console.log('texcache',e.message)}
 const q=new URLSearchParams(location.search); const m=await import('./'+(q.get('m')||'story')+'.js'); window.renderFrame=m.renderFrame; window.N=m.N; window.mod=m; window.ready=true;
 </script>

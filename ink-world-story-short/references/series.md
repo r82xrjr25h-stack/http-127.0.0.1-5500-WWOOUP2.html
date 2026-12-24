@@ -5,12 +5,14 @@ The owner decided this on 23 December 2026. It applies to every film from "minis
 ## 1. Fixed in every film
 | mark | rule |
 |---|---|
-| **The little minister** | The hero of every film. Same body, face, grin, medal and shovel (`LOOK.mini`, 1.08 m, always the smallest adult). Only the costume changes with the place. Something long always sticks out left and right of his head and slaps people: hat wings in China, two stiff ribbons in Egypt, two over-long laurel leaves in Rome. The narrator says "his little minister" and never gives him a real person's name. |
+| **The little minister** | The hero of every film. Same body, face, grin, medal and shovel (`LOOK.mini`, 1.08 m, always the smallest adult). Only the costume changes with the place. Something long always sticks out left and right of his head and slaps people: hat wings in China, two stiff ribbons in Egypt, two over-long laurel leaves in Rome, a headband with far too long stiff ends in Japan. The narrator says "his little minister" and never gives him a real person's name. |
 | **The buffalo** | The same buffalo with its bird (`C5.buffalo`). Rules in section 2. |
 | **The title** | One pattern. Rules in section 3. |
-| **The nickname** | The crowd gives him a new title in every film: Minister of Holes, Captain of Gravel, Admiral of the Bottom. It goes on a new plaque. |
-| **Your turn** | Two wrong guesses, one little girl who brings an object (fishing rod, bucket, towel), then "Go on, your turn." The girl's object is useful in the last picture. |
+| **The nickname** | The crowd gives him a new title in every film: Minister of Holes, Captain of Gravel, Admiral of the Bottom, Lord Too Low. It goes on a new plaque. |
+| **Your turn** | Two wrong guesses, one little girl who brings an object (fishing rod, bucket, towel, teapot), then "Go on, your turn." The girl's object is useful in the last picture. |
 | **The blind laugh** | "And everybody laughs so hard, nobody ..." comes just before the proof. |
+
+| **The look** | Ink people in a realistic world, always lively. Rules in section 7. |
 
 ## 2. The buffalo gag
 1. It is there before the story starts, and it is in the way.
@@ -44,4 +46,15 @@ Place, colours, weather, music, hero object, the kind of laugh and the order of 
 | 2 | `films/needle-boats` | He Overloaded Two Boats to Lift a Giant Stone | he uses the ditch again, now under a stone needle |
 | 3 | `films/sunken-ship` | He Sank the Greatest Ship to Save the Rest | the ship that carried a stone needle |
 
-Publish in this order. From film 2 on, the last picture holds an object of the next film (film 1 was finished before this rule). Put all three in one playlist, and link each Short to the one before it.
+| 4 | `films/low-bridge` | He Built a Low Bridge to Lift a River | water climbs by itself: the same water, the other way up |
+
+Publish in this order. From film 2 on, the last picture holds an object of the next film (film 1 was finished before this rule). Put them all in one playlist, and link each Short to the one before it.
+
+## 7. The look: standing order of the owner (24 December 2026, for every film)
+"Not too childish. The same style, but the things and places in it more realistic. Best possible quality. Always playful and lively." The owner does not want to repeat this.
+- **Playful comes from people, timing and camera, not from toys.** Exaggerated acting, falls, squash, faces: yes. Eyes on boats, clouds or volcanoes: no longer. This replaces "Give the machine a face" in `playful.md`.
+- **People and the buffalo stay ink** (outline, flat face, small body). **Things get hardly any outline.** They get material, joints, wear, weight and a shadow.
+- Build a thing the way it is really made: a bucket has staves and hoops, a wall has courses and mortar, a gate has posts, a cross-beam and planks. Look at one photo of the real thing first and note three details.
+- Real light: one sun with a direction per act, a sky that fits it, haze with distance. Water needs a mirror, foam and spray. Dust has the colour of the ground, never white.
+- Thought clouds may stay drawn: they are what a person imagines.
+- How to do it fast enough: `art.md`, last section.

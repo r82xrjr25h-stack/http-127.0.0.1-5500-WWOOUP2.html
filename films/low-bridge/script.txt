@@ -1,0 +1,21 @@
+HOOK | N | He built a bridge to carry water uphill, and he built it twenty feet too low.
+CHORUS | N | And everybody's crying with laughter, because water doesn't climb.
+CHORUS | D | Did you tell the water?
+WORLD | N | You see, the river runs way down there, and the village sits way up here.
+WORLD | N | So down there they grow rice, and up here they grow dust.
+WORLD | N | The experts want it as high as the hill, but nobody here has ever stacked stone that high.
+LOW | N | So the little minister builds what he can, twenty feet short.
+LOW | N | The buffalo moves in on day one.
+LOW | N | On top he lays stone pipes, glues them with pine needle soup, and now he's Lord Too Low.
+LOW | N | Some guess it's a bath, some guess a slide, and one little girl brings a teapot.
+LOW | N | Go on, your turn.
+JAB | D | Will it take the stairs?
+TURN | N | Then one hot morning, he opens the gate, and in goes the water.
+COUNT | N | First it runs down, then it goes quiet, and then it's just gone.
+JAB2 | D | Your bridge drank it!
+JAB2 | N | And everybody laughs so hard, nobody looks up at the hill.
+BLOW | N | Because up there, the dust is getting wet.
+MECH | N | It's a teapot: the water in the spout climbs as high as the water in the pot.
+MECH | N | And his pot is a stream across the valley, six feet above the rice.
+MECH | N | And when mud clogs the pipes, he pulls two plugs, and the bridge spits it out.
+CLOSE | N | And a hundred and seventy years later, that hill still drinks from the bridge that's too low.

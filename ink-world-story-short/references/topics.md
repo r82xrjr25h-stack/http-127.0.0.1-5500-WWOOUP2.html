@@ -75,6 +75,7 @@ Titles: the series pattern in `series.md` (skill, references), "He [wrong thing]
 - Sources: [Aubrey Kruger](https://en.wikipedia.org/wiki/Aubrey_Kruger), [TimesLIVE](https://timeslive.co.za/news/sci-tech/2016-07-27-sa-inventor-of-dolos-sea-buffer-system-dies-aged-82)
 
 ### 7. The Bridge That Carried Water Uphill · Japan, 1854
+**Made:** see `films/low-bridge/`.
 - **Open:** He built a stone bridge twenty feet too low, and then he poured a river into it.
 - **They laugh:** thirsty farmers above. "Headman, water doesn't climb."
 - **Truth in one picture:** a bent garden hose: down one side, up the other. The same U drawn across the valley.
