@@ -62,6 +62,14 @@ Works well for a 70 s film: one person each for cast, set A, set B, sound, then 
 - **After a hit, look at the mouth.** The handle of the shovel lay across the laugh at the strongest moment. Lower the hand, keep the face free.
 - Under 170 effects for 71 s was better than 230: write all, then list the frames to leave out in `OUT`.
 
+### Lessons from film 7
+- **Look at every 4th to 6th frame of a pan.** The stops were good, but between them the camera saw an empty quay or a wall. Bring the two people closer together, or put a face on the way.
+- **Give a long flight one stop with a face.** From the ship to the buffalo the camera now meets a scared bread ship.
+- **Check the word index at the start of each shot.** Two shots began one sentence too early because the number of the word was wrong; stills looked fine, only the moving draft showed it.
+- **A list or a map needs its hero in front.** The price list alone was dull; with the minister running away from it, it is a joke.
+- **Foam and smoke must not cover the winner.** Move the burst behind the character and leave the face free.
+- `shake` tables end at a fixed length: a time after the end gives "non-finite" and stops the render. `|| 0` at the end.
+
 ## 7. Files of this mode
 | file | gives |
 |---|---|
@@ -71,6 +79,8 @@ Works well for a 70 s film: one person each for cast, set A, set B, sound, then 
 | `web/base5.js` | example of a small base file that all shot files import |
 | `web/nile.js`, `web/cast6.js`, `web/base6.js` | Egypt: river bank, ditch, city by the sea, cut-away with water and earth, stone needle, two boats with faces and rocks, seven lights; the series cast in Egyptian clothes; shared shot helpers. Examples: `films/needle-boats/web/s1.js` to `s4.js` |
 | `music6.py`, `audio6_example.py` | goblet drum, lute and flute in a Middle Eastern scale; granite rocks, hull bumps, scrapes, big plops |
+| `web/ostia.js`, `web/cast7.js`, `web/base7.js` | Rome: harbor, giant ship, grain ships, mud towers, storm cloud, volcano, sea floor, lighthouse; Roman clothes. Examples: `films/sunken-ship/web/s1.js` to `s4.js` |
+| `music7.py`, `audio7_example.py` | sea-song with accordion, fiddle, whistle, banjo, tuba; thunder, clinks, flame, coins |
 | `sfx5.py`, `music5.py` | 104 effects, theme "The Dig". `notes/sound.md` lists every name |
 | `look.sh`, `draft.sh`, `mux.sh` | contact sheet with captions, moving draft, draft with new sound |
 

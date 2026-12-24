@@ -198,6 +198,7 @@ const dawn = { at: at.morn, n: 10, draw: (f) => {
 
 - `films/minister-ditch/` (21 shots, 70 s): Kaifeng 1015, the playful mode at full strength: hook with two big hits, wave, rafts, three problems on boards, picture-timed sound, hidden loop.
 - `films/needle-boats/` (71 s): Egypt, second film of the series: boats with faces, water that rises, a cut-away that proves the trick, music whose scale goes down with every rock in and up with every rock out.
+- `films/sunken-ship/` (68 s): Rome, third film of the series: ship, storm cloud and volcano with faces, a sinking ship filmed three times in one framing, lighthouse at night, sea-song whose notes are the towers.
 
 **A new character:** add a `LOOK` entry with one hat, one body colour, 6-10 small details for a lead and 2-3 for a crowd. View it at MS and at 25 px.
 

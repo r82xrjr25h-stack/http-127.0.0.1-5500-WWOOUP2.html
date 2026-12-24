@@ -114,9 +114,9 @@ Titles: the series pattern in `series.md` (skill, references), "He [wrong thing]
 - **Truth in one picture:** a needle lies across a canal; full boats fit under it; rocks out, boats and needle up. **End:** "picked up by two empty boats".
 - **True:** Pliny 36.67-68. **Competition:** one Short found. **Made:** see `films/needle-boats/`.
 
-### 12. He Sank the Greatest Ship to Save the Rest · Rome, about 42 AD (script ready)
+### 12. He Sank the Greatest Ship to Save the Rest · Rome, about 42 AD (made)
 - **Truth in one picture:** a sunken ship with towers of volcanic mud becomes an island with a lighthouse. **End:** ships find home "by looking for the one that sank".
-- **True:** Pliny 16.201-202, Suetonius *Claudius* 20, Cassius Dio 60.11. **Competition:** four small Shorts, at most 1,400 views where known. See `films/sunken-ship/`.
+- **True:** Pliny 16.201-202, Suetonius *Claudius* 20, Cassius Dio 60.11. **Competition:** four small Shorts, at most 1,400 views where known. **Made:** see `films/sunken-ship/`.
 
 ## Bench
 - **The Flower Seller Who Became a Goddess** (Athens, 550s BC; Herodotus 1.60 and Aristotle). No Short found. The hero is seizing power, so handle with care.

@@ -1,4 +1,4 @@
-# Film 7: He Sank the Greatest Ship to Save the Rest (script stage)
+# Film 7: He Sank the Greatest Ship to Save the Rest (plan and script)
 
 **Paradox:** ships are in danger of sinking, so he sinks the best one.
 **Mechanism in one side view:** ship on the sea floor, three towers of volcanic mud reach out of the water and turn to stone: an island. On it a tower, on the tower a fire.
