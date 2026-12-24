@@ -14,7 +14,7 @@ ffmpeg -i $D/voice_final.flac -c:a pcm_s16le work/vo.wav && echo 1983 > work/N
 python3 -c "t=open('web/words.js').read(); open('work/words.json','w').write(t[t.index('['):t.rindex(']')+1])"
 ./make.sh render && ./make.sh sound && ./make.sh encode "Bridge" 14.5 && ./make.sh qa "Bridge"
 ```
-Do **not** run `./make.sh voice`: the pictures are timed to `voice_final.flac` and `words.js`. `vo.mp3` and `raw.json` are the untouched recording. Rebuilding costs no credits. The first start computes the stone, wood and straw textures (a few minutes) and keeps them in `texcache/`.
+Do **not** run `./make.sh voice`: the pictures are timed to `voice_final.flac` and `words.js`. `vo.mp3` and `raw.json` are the untouched recording. Rebuilding costs no credits. The first start computes the stone, wood and straw textures (about a minute) and keeps them in `texcache/`.
 
 | File | What it holds |
 |---|---|
