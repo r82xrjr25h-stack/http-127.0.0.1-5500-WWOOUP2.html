@@ -67,6 +67,7 @@ Works well for a 70 s film: one person each for cast, set A, set B, sound, then 
 - **Give a long flight one stop with a face.** From the ship to the buffalo the camera now meets a scared bread ship.
 - **Check the word index at the start of each shot.** Two shots began one sentence too early because the number of the word was wrong; stills looked fine, only the moving draft showed it.
 - **A list or a map needs its hero in front.** The price list alone was dull; with the minister running away from it, it is a joke.
+- **People who change place inside a shot must walk there.** An `if (f < 532)` with two positions made two men jump in one picture. `lint` reports it as "body jumps", `qa` as a "square flash": look at every such frame before the full render.
 - **Foam and smoke must not cover the winner.** Move the burst behind the character and leave the face free.
 - `shake` tables end at a fixed length: a time after the end gives "non-finite" and stops the render. `|| 0` at the end.
 
