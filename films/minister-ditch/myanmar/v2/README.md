@@ -13,4 +13,6 @@ What is new against version 1 (`..`): the pictures are cut and timed to the new 
 5. `python audio2.py`, then `mix.py work/vo.wav work/music.wav work/sfx.wav work/mix.wav 57.4 -20.5 -1.5 1.3`.
 6. `encode_v2.sh "Title" 17`.
 
-`time.json`, `words.json` and `caps.txt` are the times of the finished film.
+`time.json`, `words.json` and `caps.txt` are the times of the finished film (captions 15_1 and 15_2 were too short apart and are shown joined as 15_m).
+
+Checked: 1,722 frames, 123 MB, no hard cuts, frozen or dark frames, -14.0 LUFS, peak -2.2 dBFS.
