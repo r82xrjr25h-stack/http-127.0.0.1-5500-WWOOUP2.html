@@ -1,0 +1,1 @@
+import { film } from './film.js'; import { ROWS1 } from './m1.js'; import { ROWS2 } from './m2.js'; import { ROWS3 } from './m3.js'; import { ROWS4 } from './m4.js'; import { N as N_ } from './time.js'; export const N = N_; const R = [...ROWS1, ...ROWS2, ...ROWS3, ...ROWS4]; export const RUNS = R.map(r => r.at); export const renderFrame = film(R);
