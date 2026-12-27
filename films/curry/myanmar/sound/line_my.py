@@ -13,7 +13,7 @@ _1,_2=pc(2,1),pc(2,2); SPOON=[s(2),mid(s(2),_1,.5),_1,mid(_1,_2,.34),mid(_1,_2,.
 # 3-5 out over the city, the stone, the army and the mouth
 OUT=pc(3,1); NAME=pc(3,2); TOLD=pc(4,1); ARMY=pc(5,1); B3=pc(5,2); GULP=pc(5,3)
 # 6-9 the soup shivers, the riders, the news; to the raft; on the river; somebody swims
-SOUP=[s(6)+2+9*k for k in range(4)]; RIDERS=min(pc(6,1)+9,pc(6,3)-26); NEWS=pc(6,3); ARR=pc(6,4); JUMP=pc(7,1)+2; ABOARD=pc(7,1)+15; SOUTH=pc(8,2); POT=pc(9,1); BEHIND=pc(9,2); SWIM=pc(9,3)
+SOUP=[s(6)-4+8*k for k in range(4)]; RIDERS=min(pc(6,1)+18,pc(6,3)-24); NEWS=pc(6,3)+2; ARR=pc(6,4); JUMP=pc(7,1)+2; ABOARD=pc(7,1)+15; SOUTH=pc(8,2); POT=pc(9,1); BEHIND=pc(9,2); SWIM=pc(9,3)
 # 10-13 half the bowls go, he weeps, "poor", the village eats
 VAN0=pc(10,1)+2; HALF=pc(10,2); LEFT=pc(10,3); COVER=pc(11,1); WEEP=pc(11,2); POOR=pc(12,1); VILL=pc(13,1); EAT=pc(13,2)
 # 14-19 nobody comes; the son, the bowl, the poison, the hill, one bowl
