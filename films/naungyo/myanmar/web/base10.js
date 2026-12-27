@@ -1,7 +1,7 @@
 // base10.js — shared by all shot files of "He Told the King He Had Already Won"
 import { THREE, applyLight, setCam, camera, clamp, lerp, ramp, bump, sunBehind, scene, POST } from './engine.js'; import { keyv, jelly, HIST } from './char2d.js'; import { LOOK } from './cast.js'; import { addCast, P, A } from './act.js'; import { CAST10 } from './cast10.js'; import { Spray } from './spray.js';
-import * as C5 from './cast5.js'; import * as D from './ditch.js'; import * as BU from './burma.js'; import { T, P as PC, N } from './time.js';
-export { THREE, C5, D, BU, P, A, T, N, clamp, lerp, ramp, bump, camera, scene, keyv, jelly, POST, HIST }; export const PI = Math.PI, TAU = PI * 2, S = Math.sin, C = Math.cos; const { gy, WY } = BU; export { gy, WY };
+import * as C5 from './beasts3d.js'; import * as Dx from './ditch.js'; import * as VF from './vfx3d.js'; const D = { ...Dx, splash: VF.splash, foamAt: VF.foamAt }; import * as BU from './burma.js'; import { T, P as PC, N } from './time.js';
+export { VF, THREE, C5, D, BU, P, A, T, N, clamp, lerp, ramp, bump, camera, scene, keyv, jelly, POST, HIST }; export const PI = Math.PI, TAU = PI * 2, S = Math.sin, C = Math.cos; const { gy, WY } = BU; export { gy, WY };
 addCast(Object.fromEntries(CAST10.map(k => [k, LOOK[k]])));
 export const s = (i) => T[i][0], e = (i) => T[i][1], at = (i, u) => Math.round(lerp(T[i][0], T[i][1], u)), pc = (i, j) => Math.round(PC[i][j]);
 // ---- camera: one flowing line. key { f, p, l, fov, roll, i, o }: i / o = speed when arriving / leaving as a multiple of the mean speed (0 = settle)
@@ -19,14 +19,10 @@ export const lob = (f, f0, f1, a, b, h = 2) => { const t = (f - f0) / (f1 - f0);
 export const haha = (f, T_, o = {}) => { const q = f + T_, b = Math.abs(S(q * .46)); return { hop: 8 * b, lean: .09 * S(q * .23), sq: 1 + .035 * (b - .5), armL: [lerp(-44, -34, b), lerp(66, 46, b)], armR: [lerp(44, 36, b), lerp(66, 48, b)], ...o }; };
 export const cheer = (f, T_, o = {}) => { const q = f + T_, b = Math.abs(S(q * .34)); return { hop: 34 * b, armL: [-58 - 8 * S(q * .5), -128], armR: [58 + 8 * S(q * .44), -132], sq: 1 + .05 * (b - .5), ...o }; };
 export const quake = (f, T_, o = {}) => ({ hipX: 3.2 * S((f + T_) * 1.9), armL: [-26, 30 + 3 * S(f * 1.7 + T_)], armR: [26, 30 + 3 * S(f * 1.8 + T_)], ...o }); // hands together, shaking knees
-export const flock = (f, f0, f1, a, b, n = 5, k = 1.3) => { const t = (f - f0) / (f1 - f0); if (t < -.1 || t > 1.1) return; for (let i = 0; i < n; i++) { const r = Math.ceil(i / 2) * (i % 2 ? 1 : -1); C5.bird(f + i * 7, [lerp(a[0], b[0], t) - Math.abs(r) * 1.5 * Math.sign(b[0] - a[0]), lerp(a[1], b[1], t) + r * .8 + .4 * S(f * .07 + i), lerp(a[2], b[2], t) + r * 1.1], { k, fly: 1, id: 'fl' + i }); } };
+export const flock = (f, f0, f1, a, b, n = 5, k = 1.3) => { const t = (f - f0) / (f1 - f0); if (t < -.1 || t > 1.1) return; for (let i = 0; i < n; i++) { const r = Math.ceil(i / 2) * (i % 2 ? 1 : -1); C5.bird(f + i * 7, [lerp(a[0], b[0], t) - Math.abs(r) * 1.5 * Math.sign(b[0] - a[0]), lerp(a[1], b[1], t) + r * .8 + .4 * S(f * .07 + i), lerp(a[2], b[2], t) + r * 1.1], { k, fly: 1, id: 'fl' + i, seed: i * 11, yaw: Math.atan2(b[0] - a[0], b[2] - a[2]) }); } };
 // a point beside a person as seen on the picture: dx to the right, dy up, dz toward the lens
 export const held = (pos, dx, dy, dz = .25) => { const m = camera.matrixWorld.elements, l = Math.hypot(m[0], m[2]) || 1, rx = m[0] / l, rz = m[2] / l; return [pos[0] + rx * dx - rz * dz, pos[1] + dy, pos[2] + rz * dx + rx * dz]; };
 export const camYaw = (p) => Math.atan2(camera.position.x - p[0], camera.position.z - p[2]);
 // soft dust, smoke, sparks
-const mt = Spray.mistT, dustS = new Spray(900, mt, { ro: 6, col: '#e8cfa4' }), smokeS = new Spray(500, mt, { ro: 6, col: '#f4f0ff' }), chips = new Spray(900, Spray.dotT, { col: '#ffd76a' });
-export const puff = (f, f0, p, sz = 1, op = .5, n = 7, smoke = 0, life = 26) => { const t = f - f0; if (HIST.on || t < 0 || t > life) return; const k = t / life; for (let i = 0; i < n; i++) { const q = sz * (.9 + 1.7 * k); (smoke ? smokeS : dustS).add(p[0] + (h1(i, 3) - .5) * 3 * sz * (.4 + k), p[1] + .2 * sz + 1.1 * sz * k * h1(i, 5), p[2] + (h1(i, 4) - .5) * 2 * sz * (.4 + k), q, q, i, op * .8 * (1 - k) * Math.min(1, t / 2 + .3)); } };
-export const sparks = (f, f0, p, n = 40, sp = 1) => { const t = (f - f0) / 30; if (HIST.on || t < 0 || t > 1.1) return; for (let i = 0; i < n; i++) { const a = h1(i, 41) * TAU, v = (1.5 + 4 * h1(i, 42)) * sp, up = (2 + 5 * h1(i, 43)) * sp, y = p[1] + up * t - 4.9 * t * t; chips.add(p[0] + C(a) * v * t, y, p[2] + S(a) * v * t, .07 + .09 * h1(i, 44), .07 + .09 * h1(i, 45), a + t * 9, .95 * (1 - t / 1.1)); } };
-// running feet of a column: dust behind. L = [[x, y, z], ...]
-export const trail = (f, L, sz = 1, op = .32) => { if (HIST.on) return; L.forEach((p, i) => { const a = (f + i * 5) % 18; puff(f, f - a, p, sz, op, 2, 0, 18); }); };
+export const { puff, sparks, trail } = VF;
 export { sm } from './ditch.js';

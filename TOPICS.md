@@ -119,6 +119,11 @@ Titles: the series pattern in `series.md` (skill, references), "He [wrong thing]
 - **Truth in one picture:** a sunken ship with towers of volcanic mud becomes an island with a lighthouse. **End:** ships find home "by looking for the one that sank".
 - **True:** Pliny 16.201-202, Suetonius *Claudius* 20, Cassius Dio 60.11. **Competition:** four small Shorts, at most 1,400 views where known. **Made:** see `films/sunken-ship/`.
 
+### 13. He Reported Victory Before the Battle · Burma, 1538 (made, Burmese)
+- **Truth in one picture:** the letter "we have won" fills the lens with the enemy camp still standing behind it; at the end the same letter, and the same camp flies red flags. **End:** the king gives a new name, Bayinnaung.
+- **True:** Naungyo, 1538: told to wait, answered that the enemy was already beaten, had the rafts destroyed after crossing, attacked in three lines. **Uncertain:** army sizes (chronicles 80,000 against 10,000, Harvey 8,000 against 1,000), exact place, time of day. **Ours:** evening light, buffalo, faces, ghosts.
+- Sources: [Battle of Naungyo](https://en.wikipedia.org/wiki/Battle_of_Naungyo), [Bayinnaung](https://en.wikipedia.org/wiki/Bayinnaung). **Made:** see `films/naungyo/myanmar/`.
+
 ## Bench
 - **The Flower Seller Who Became a Goddess** (Athens, 550s BC; Herodotus 1.60 and Aristotle). No Short found. The hero is seizing power, so handle with care.
 - **The Golf Tee That Held Up a Building** (Wisconsin, 1937). Very visual; two Shorts exist.
