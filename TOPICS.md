@@ -126,7 +126,7 @@ Titles: the series pattern in `series.md` (skill, references), "He [wrong thing]
 
 ### 14. He Got His Ears Pierced in the Enemy's City · Pegu, about 1532 (made, Burmese)
 - **Truth in one picture:** a needle in front of an eye that does not blink, a ring of enemy soldiers behind it. **End:** seven years later the same city is his capital.
-- **True:** Tabinshwehti, a teenage king; ministers begged him to stay; 500 picked horsemen; ceremony at the Shwemawdaw; surrounded, broke through; took Pegu in 1538-39. **Tradition, told with "they say":** wedges under the nails as a test, "master, take your time". **Uncertain:** his exact age. **Ours:** buffalo, little minister, cane ball, the king steadying the master's hand, the thread, five men standing open-mouthed for seven years.
+- **True:** Tabinshwehti, a teenage king; ministers begged him to stay; 500 picked horsemen; ceremony at the Shwemawdaw; surrounded, broke through; took Pegu in 1538-39. **Tradition, told with "they say":** wedges under the nails as a test, "master, take your time". **Uncertain:** his exact age. **Ours:** buffalo, little minister, cane ball, the king calming the trembling master with an open palm, the thread, five men standing open-mouthed for seven years.
 - Sources: [Tabinshwehti](https://en.wikipedia.org/wiki/Tabinshwehti), [Bayinnaung](https://en.wikipedia.org/wiki/Bayinnaung), [Myawady essay](https://myawady.net.mm/node/32668), [blog](https://nyiwin.wordpress.com/2017/04/08/toungoo-crown-prince-tabin-shwehtis-earboring-ceremony-at-the-shwe-maw-taw-pagoda/). **Made:** see `films/ear/myanmar/`.
 
 ## Bench
