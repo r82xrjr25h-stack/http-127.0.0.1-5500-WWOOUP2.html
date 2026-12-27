@@ -1,6 +1,6 @@
 # Topics: how to choose, and the first ten
 
-**Contents:** How to choose · The ten · Bench · Already used or crowded
+**Contents:** How to choose · The ten · Bench · Bench, Burmese audience · Already used or crowded
 
 ## How to choose
 A topic is right for this style when all six are true.
@@ -129,5 +129,14 @@ Titles: the series pattern in `series.md` (skill, references), "He [wrong thing]
 - **The Golf Tee That Held Up a Building** (Wisconsin, 1937). Very visual; two Shorts exist.
 - **The Paper Bag That Flew Before the King** (Lisbon, 1709). Nothing in English found; the curtain joke has one source.
 
+## Bench, Burmese audience (27 December 2026)
+Shown to the channel owner as the next five. Facts come from search extracts, not full pages: read the sources in full before a script.
+1. **He Went to the Enemy's City to Get His Ears Pierced** (Tabinshwehti, Pegu, about 1532; recommended). Uninvited at the Shwemawdaw pagoda with 500 horsemen. **End:** in 1539 he took that city and made it his capital. The calm "take your time" while surrounded has one blog as source: legend. No Short found. [Tabinshwehti](https://en.wikipedia.org/wiki/Tabinshwehti), [blog](https://nyiwin.wordpress.com/2017/04/08/toungoo-crown-prince-tabin-shwehtis-earboring-ceremony-at-the-shwe-maw-taw-pagoda/)
+2. **He Reached the Enemy King's Bed and Took Only a Betel Box** (Lagun Ein, about 1410). Would not kill a sleeping king; brought back sword and betel chest, and the king's own daughter knew them. Chronicle story; sources differ on which mission. Two long Burmese videos, no Short found. [Lagun Ein](https://en.wikipedia.org/wiki/Lagun_Ein), [second page](https://military-history.fandom.com/wiki/Lagun_Ein)
+3. **He Threw Out a Golden Palace Because of a Ghost** (Thibaw, Mandalay, 1878). The hall he moved out for fear of his father's spirit is the one that survived 1945. Who lit the fire was never settled. Travel videos only. [Shwenandaw](https://en.wikipedia.org/wiki/Shwenandaw_Monastery), [Mandalay Palace](https://en.wikipedia.org/wiki/Mandalay_Palace)
+4. **He Washed His Horses With Rice** (Kwon Yul, Korea, 1590s). A fort without water; from below, white rice looks like water. Legend. One English Short. [Encyclopedia of Korean Culture](https://encykorea.aks.ac.kr/Article/E0016004)
+5. **She Chose a King With an Alms Bowl** (Shin Sawbu, Pegu, 15th century). Two monks, one fateful bowl. What was in the bowl is not confirmed. [Shin Sawbu](https://en.wikipedia.org/wiki/Shin_Sawbu)
+
 ## Already used or crowded: do not repeat
 **Two Roman crews whose tunnels missed each other** (Saldae: about 20 videos, best 26,000 views) · **water on the sand in front of the Egyptian statue** (25 Shorts in one search, best 18,000 views; both checked 23 December 2026) · Gold box in the sea (crowded; it is only this skill's example) · steel ball in a skyscraper · bending wings · coin ridges · crumple zones · elevator teeth · golf-ball dimples · revolving doors · chicken cannon · elephants on the Brooklyn Bridge · trains that carry sand · ships' giant nose · circus boat · Harrison's clock · Jenner · Wegener · Desert Dome · rail gaps, mirror at the racetrack, dragon jar (the references themselves).
+Checked 27 December 2026 and crowded: Dhammazedi's bell (about ten Burmese videos) · Hannibal's snake pots (eight Shorts) · Zhang Xun's straw men (seven Shorts) · the pine-log cannon (five Shorts).
