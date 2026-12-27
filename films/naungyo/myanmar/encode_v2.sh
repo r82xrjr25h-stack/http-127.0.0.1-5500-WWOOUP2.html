@@ -1,6 +1,6 @@
 # encode_v2.sh "Title" MBIT : captions over the pictures, two passes, sound; length from work/N
 set -e; T="$1"; M=${2:-17}; N=$(cat work/N); .venv/bin/python - <<'P'
-import os
+import os; from PIL import Image; os.path.exists('caps/blank.png') or Image.new('RGBA',(1080,240),(0,0,0,0)).save('caps/blank.png') # frames without a caption
 L=open('work/caps.txt').read().split('\n'); N=int(open('work/N').read()); os.makedirs('work/capseq',exist_ok=True)
 for k in range(N):
     p=f'work/capseq/{k:04d}.png'
