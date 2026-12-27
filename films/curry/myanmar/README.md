@@ -1,6 +1,6 @@
 # The king who had to have 300 curries (Narathihapate, Pagan, 13th century) - Burmese film
 
-1080x1920, 30 frames a second, 22 spoken lines, cloned Burmese voice (samples and recordings are not kept here).
+1080x1920, 30 frames a second, about 59 seconds (1775 pictures), 22 spoken lines, cloned Burmese voice (samples and recordings are not kept here).
 
 The look the owner asked for: **characters drawn as before (white faces, thick ink lines), everything else a true 3D world** with 3D materials, light and effects.
 
