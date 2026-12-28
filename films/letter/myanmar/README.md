@@ -60,4 +60,6 @@ Tools for it: `matchK`, `winKeys`, `elK`, `proj`, `roomPic` in `web/let.js`; the
 
 Lesson: check with the whole row of pictures, not with single good frames. A camera that flies past a quill, a wall of flat light in a doorway or a person cut off at the edge only show there.
 
+Inside one take two lines still overlap for 6-9 pictures. Whatever is in view there (head nod, turn, hop, hand, pen, things on a desk) must be driven by the same function in both lines (`quill`, `glee`, `danZ`, `stuff`), or heads look double for a moment. The server must know the type of `.jpg` files, because the two room pictures are loaded as textures.
+
 Facts, uncertain points and inventions are listed in `YOUTUBE-myanmar.txt`.
