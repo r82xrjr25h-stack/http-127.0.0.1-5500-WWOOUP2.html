@@ -32,4 +32,32 @@ Traps met here: a drawn actor seen from the far side needs `yaw: PI` (the coachm
 
 The idea in one picture: an elephant on a jetty, waiting for an answer. The letter goes round half the world and comes to rest in a safe; the elephant is still there at the end.
 
+## Version 2: one journey
+
+The owner said of version 1 that the scenes changed as if by hard cuts and one could not sink into the story. Version 2 keeps voice, captions, music and length, and rebuilds the camera:
+
+- **Inside a place there is only one take.** Golden hall (lines 1-5), library with the young king (13-15), reading room (18-19), jetty at the end (19-21): one list of camera keys each (`KH`, `KL`, `K17`, `KJ`); people walk, stand up, fade or turn into gold dust in front of the running camera.
+- **From place to place the camera goes through a thing of the story.** Two places share the same four camera keys around one object, so the object stands still in the picture while the world around it changes:
+
+| Line | Through what |
+|---|---|
+| hall -> harbour | the tusk box, first on the cushion, then in the trunk |
+| harbour -> open sea | the ship; the sails unfold meanwhile |
+| sea -> London | the window of the king's house, with a real view into his room |
+| London -> road | the fire in the fireplace becomes the flame in the coach's lamp |
+| road -> library | the open door, with a real view inside |
+| library -> hall | the red ring of the stamp |
+| hall -> harbour | the face of the elephant |
+| harbour -> library | the low sun, which becomes the opening doors |
+| dark library -> five kings | straight backwards |
+| hall -> three palaces | backwards out of a palace gate |
+| palaces -> safe | the cloud of gold dust |
+| safe, outside -> inside | the wheel on the steel door |
+| safe -> reading room | the scholar's face |
+| reading room -> dream | a glowing letter |
+
+Tools for it: `matchK`, `winKeys`, `elK`, `proj`, `roomPic` in `web/let.js`; the transitions `wave`, `dive`, `back` in `web/engine.js` (table row: `a` = first frame of the change, `c`, `r` may be functions of the frame). `room-london.jpg` and `room-library.jpg` are drawn by `web/sp.js` with the camera of the join and lie on the glass and in the doorway. `lo.sh` and `losheet.py` draw every third picture small, to judge the flow before the long render. In the sound every place fades in under the last one (`fade=` in `sound/audio_my.py`).
+
+Lesson: check with the whole row of pictures, not with single good frames. A camera that flies past a quill, a wall of flat light in a doorway or a person cut off at the edge only show there.
+
 Facts, uncertain points and inventions are listed in `YOUTUBE-myanmar.txt`.
