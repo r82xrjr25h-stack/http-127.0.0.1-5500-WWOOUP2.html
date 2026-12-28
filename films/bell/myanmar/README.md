@@ -29,6 +29,8 @@ Transitions: `sink` and `rise` in `web/film.js` (water line runs through the pic
 
 New sounds in `sound/audio_my.py`: `bronze()` (a Burmese bell struck with a wooden pole; hum, prime, tierce, quint, with slow beating), `uw()` (anything heard through water), `boo()` (hollow bamboo), `pull()` and `ho()` (rope and heave), `boilr()` (water that boils up). `score.py finish(under=[...])` dulls the music while the camera is under water.
 
+Version 2, line 18 ("the buffalo ..."): the camera comes out of the water in the pause before the line, so that the word falls on the buffalo's face. He turns to us, blinks, the eyes pop, the tip of the nose blows up in three pumps, he holds it while the line ends, and sneezes in the pause; the minister shoots out of the water. `Buffalo.at` in `web/wild3d.js` has two options for it: `swell` (0..1.4, nose tip and nostrils grow, darker inside, pinker outside) and `wide` (0..1.4, the eyes pop out); at 0 the animal is the natural one. Sounds: `pump()`, `eyes()`, `tremble()`, `inhale()`, `achoo()` in `sound/audio_my.py`. Rule learnt: a joke needs its face above y = 1237 (captions), large, on the word itself, and nothing else moving until the punch line.
+
 Order: voice takes -> `score_my.py` -> `lay.py` -> `mktime.py` -> `ov.sh` (overview with captions) -> render -> `audio_my.py` -> `mix.py` -> `fcheck.py` -> `encode_v2.sh`.
 
 Traps met here: weeds in front of the lens hide everybody (low plants only inside the view); foam patches must stay small or the river looks like sand; dust under water must not cover the bell; a buffalo needs a bank high enough that head and back are in the air; actors near the edge of a tall picture need the look point between them and the bell.

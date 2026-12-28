@@ -16,7 +16,7 @@ BOAT=s(10); POP=pc(11,1); FLY=pc(11,3); HOME=pc(11,4)+12; LAUGH=pc(12,1); HAND=p
 # 14-17 into the pole, the child, the divers
 POLE=s(14)-9; KNOCK=pc(14,1); AIR=pc(14,3); KID=s(15)-9; WETF=pc(15,3); JUMP=[pc(16,1)-11,pc(16,1)-4,pc(16,1)+3]; YANK=pc(16,2)+3; STANDF=pc(16,3)-9; KNOT=[pc(16,3)+9,pc(16,3)+27]; THUMB=pc(16,3)+47; UPT=s(17)-13; FOREST=s(17); CROWD=pc(17,1)
 # 18-20 the buffalo, the boil, the pull, the bell
-BUFF=pc(18,1); BOIL=s(19)+4; PULL=s(19)+12; RISE=s(20); OUTF=pc(20,2); TOPF=e(20)
+BUFF=s(18)-12; PUMP=[s(18)-2,s(18)+6,s(18)+15]; SNZ=e(18)+2; BOIL=s(19)+4; PULL=s(19)+12; RISE=s(20); OUTF=pc(20,2); TOPF=e(20)
 # 21-23 the hoist, today, the question
 BACKF=s(21)-9; HOIST=[s(21)+4,s(21)+23]; LOCK=s(21)+30; GARL=pc(21,1); TODAY=pc(22,2); HIT1=pc(22,3)+5; ASK=s(23); HIT2=e(23)+12
-WET=[(DOWN,s(2)-3),(SINK+4,s(9)+6),(pc(16,1)+2,pc(18,1)+4)]   # ears under water
+WET=[(DOWN,s(2)-3),(SINK+4,s(9)+6),(pc(16,1)+2,s(18)-12)]   # ears under water

@@ -90,12 +90,27 @@ for k,f in enumerate(KNOT): c(f,dip(big_((0,pull(k,.40),1.),(0,uw(X.crowd_push(k
 c(KNOT[1]+6,big_((0,X.chopstick_tick(1),.7),(0,uw(boo(2,'A3'),2600),1.),d=.6),'N',.1); c(THUMB,ting(1,2350.,.8),'N',.2); c(THUMB-22,X.hm(6,'happy'),'S',-.5); c(UPT,big_((0,X.crowd_gasp(0),.5),(0,X.slide_up(2,.9,'A3','D6'),.9),(.1,bubs(1,.9,26),.6),d=1.3),'N',-.4,1)
 # --- 17 the forest: poles knock in, faster and faster, the team pulls in time
 r_=X.rg('forest',1)
-for k in range(26): f=FOREST+(s(18)-6-FOREST)*(k/26)**.8; c(f,uw(boo(k%4,('A3','D4','E4','B3','F#4','D3')[k%6]),2800,.05),'S' if k%4 else 'N',float(r_.uniform(-.7,.7)),-2+2.5*k/26)
+for k in range(26): f=FOREST+(s(18)-17-FOREST)*(k/26)**.8; c(f,uw(boo(k%4,('A3','D4','E4','B3','F#4','D3')[k%6]),2800,.05),'S' if k%4 else 'N',float(r_.uniform(-.7,.7)),-2+2.5*k/26)
 for k in range(4): c(FOREST+36+13*k,big_((0,uw(ho(k,7),1700),1.),(0,pull(k,.35),.6),d=.9),'S',(-.4,.4)[k%2],1)
 c(e(17)+6,uw(bundle(16,.9,3),2600),'S',0,1)
-# --- 18 the buffalo; 19 what is that?
-c(BUFF-8,X.gurgle(1,.8),'S',-.3); bed(BUFF+2,RISE-4,water,'bed',db=2,fade=12); c(BUFF+3,big_((0,X.splash_small(1),.6),(.05,X.snort_water(1),1.),d=1.),'N',.1,1); c(pc(18,2)+1,X.chew(1,3),'N',.1); c(pc(18,2)+15,X.moo(1,'calm'),'N',.1); c(pc(18,2)+22,X.splash_small(2),'S',.5); c(e(18)+2,X.egret_squawk(1),'S',-.5)
-bed(BOIL,OUTF+16,boilr,'bed',db=6,fade=20); c(BOIL+2,uw(bronze(3,55.,2.6,.2),500),'N',0,1); c(BOIL+4,X.hm(4,'question'),'S',.5); c(pc(19,1)+6,X.crowd_gasp(1),'S',.4); c(pc(19,1)+2,X.ear_flick(1),'S',-.3)
+# --- 18 the buffalo: up out of the water, he turns to us, the tip of his nose blows up in three pumps, the eyes pop, he holds it ... and sneezes; the minister shoots up
+def pump(k,d=.27):                                                            # one breath into a rubber balloon: air 'fff' and skin that creaks higher every time
+    r=X.rg('pump',k); q=1.26**k; f=X.pts(d,[(0,170*q),(.7,300*q),(1,345*q)]); e=X.pts(d,[(0,0),(.12,1),(.75,.8),(1,0)]); n=len(e); ph=np.cumsum(f[:n])/X.SR; y=np.tanh(2.6*np.sin(2*np.pi*ph)+.9*np.sin(4*np.pi*ph+.5))*e; y=X.reson(y,(520*q,1050*q,1900,2900),(3,4,4,4),(1,.9,.6,.35)); a=bp(r.standard_normal(n),500,4200)*e; return X.fin(X.room(y/np.abs(y).max()*.75+a/np.abs(a).max()*.42,'street',.10),.27,.02)
+def tremble(d=.62):                                                           # full to bursting: the skin squeaks and shakes
+    r=X.rg('trem',1); t=np.arange(int(d*X.SR))/X.SR; e=np.clip(t/.08,0,1)*np.clip((d-t)/.05,0,1)*(.45+.55*t/d); f=(620+210*(t/d)**2)*(1+.045*np.sin(2*np.pi*19*t)); y=np.tanh(2*np.sin(2*np.pi*np.cumsum(f)/X.SR))*e*(.55+.45*np.sin(2*np.pi*19*t)); return X.fin(X.room(bp(y,480,3400),'street',.10),d,.04)
+def eyes(k):                                                                  # one eye: 'doink', a drop of wood and a spring
+    d=.34; t=np.arange(int(d*X.SR))/X.SR; f=(430,560)[k]*(1+.55*np.exp(-t*30)+.10*np.sin(2*np.pi*21*t)*np.exp(-t*9)); return X.fin(X.room(np.sin(2*np.pi*np.cumsum(f)/X.SR)*np.exp(-t*13)+.35*np.sin(4*np.pi*np.cumsum(f)/X.SR)*np.exp(-t*24),'street',.14),d,.03)
+def inhale(d=.30):
+    r=X.rg('inh',2); t=np.arange(int(d*X.SR))/X.SR; y=bp(r.standard_normal(len(t)),350,1500)*(t/d)**1.6+.7*bp(r.standard_normal(len(t)),1200,5200)*(t/d)**2.6; y[-300:]*=np.linspace(1,0,300); return X.fin(X.room(y,'street',.08),d,.01)
+def achoo():                                                                  # wet nostrils, a chest like a barrel
+    r=X.rg('ach',3); d=.62; t=np.arange(int(d*X.SR))/X.SR; e=np.clip(t/.006,0,1)*np.exp(-t*6.5); n=bp(r.standard_normal(len(t)),260,6200)*e*(.65+.35*np.sin(2*np.pi*(34-16*t/d)*t)); b=np.sin(2*np.pi*np.cumsum(155*np.exp(-t*5)+52)/X.SR)*np.exp(-t*7)
+    return X.fin(X.room(1.0*n/np.abs(n).max()+.75*b,'street',.22),d+.2,.08)
+c(BUFF-7,X.gurgle(1,.8),'S',-.3); bed(BUFF+2,RISE-4,water,'bed',db=2,fade=12); c(BUFF+3,X.splash_small(1),'N',.1,1); c(s(18)-11,X.ear_flick(2),'S',0,1); c(s(18)-9,X.hm(3,'question'),'S',0,-1)
+for k,f in enumerate(PUMP): c(f,pump(k),'N',(-.08,.08,0)[k],-1.5+.6*k)
+c(s(18)+2,eyes(0),'N',-.2,-2); c(s(18)+4,eyes(1),'N',.2,-2); c(PUMP[2]+9,tremble(.8),'S',0,2); c(SNZ-9,inhale(),'S',0,1)
+c(SNZ,dip(big_((0,achoo(),1.),(0,X.moo(2,'huff'),.75),(.02,X.snort_water(1),.55),(.04,X.splash_big(1),.8),(.05,X.slide_up(3,.42,'D4','D6'),.55),d=1.5),.42,-5),'N',.05,7.5)
+c(SNZ+4,X.crowd_gasp(3),'S',.4); c(SNZ+21,big_((0,X.splash_big(3),1.),(.03,X.thud_light(1),.5),d=1.2),'N',.35,3); c(e(18)+27,X.chew(1,1),'S',-.2); c(SNZ+31,X.egret_squawk(1),'S',-.5,-2)
+bed(BOIL,OUTF+16,boilr,'bed',db=6,fade=20); c(BOIL+2,uw(bronze(3,55.,2.6,.2),500),'N',0,1); c(s(19)+13,X.hm(4,'question'),'S',.5); c(pc(19,1)+6,X.crowd_gasp(1),'S',.4); c(pc(19,1)+2,X.ear_flick(1),'S',-.3)
 k=0
 while PULL+19*k<OUTF+2: c(PULL+19*k,big_((0,ho(k,8),1.),(.02,pull(k,.45),.7),(.12,X.raft_creak(k%3,.5),.5),d=1.),'N',-.5,min(3,k*.6)); k+=1
 # --- 20 up; out; joy
