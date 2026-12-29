@@ -146,6 +146,13 @@ Titles: the series pattern in `series.md` (skill, references), "He [wrong thing]
 - **End:** "Have you ever seen it?"
 - Source files: `films/bell/myanmar/`. Sources: [Shwedagon site](https://www.shwedagonpagoda.org.mm/en/project/king-singus-bell/), [Singu Min Bell](https://en.wikipedia.org/wiki/Singu_Min_Bell), [Irrawaddy](https://www2.irrawaddy.com/article.php?art_id=1279)
 
+### 18. The Village Headman Who Became King · Moksobo and Shwebo, 1752 (made, Burmese, the owner's own script)
+
+- **Story:** Ava falls, everybody gives up, one village headman does not. 46 villages, a ditch, a fence, a new name for the village, a crown. People laugh. He wins, takes Ava back, names Yangon, takes Pegu.
+- **True:** Ava fell on 23 March 1752; Aung Zeya, headman of Moksobo, won over 46 villages, built a stockade and dug a moat; the name Shwebo; an English envoy: 5 ft 11 in, solidly built, sunburnt; Dagon taken and named Yangon ("end of strife") in 1755; Pegu fell in 1757; counted as the third unifier after Anawrahta and Bayinnaung. **Loose in the script:** eight years is the reign (1752-1760), Pegu fell after five; Ava came back in early January 1754; 300 houses is not confirmed. **Ours:** the officer with the pot, the buffalo, the minister, the two captains, the giant on the map, today's street in Shwebo.
+- **End:** today's Shwebo is that little village.
+- Source files: `films/alaungpaya/myanmar/`. Sources: [Alaungpaya](https://en.wikipedia.org/wiki/Alaungpaya), [Konbaung-Hanthawaddy War](https://en.wikipedia.org/wiki/Konbaung%E2%80%93Hanthawaddy_War), [Shwebo](https://en.wikipedia.org/wiki/Shwebo), [Hsinbyushin](https://en.wikipedia.org/wiki/Hsinbyushin)
+
 ## Bench
 - **The Flower Seller Who Became a Goddess** (Athens, 550s BC; Herodotus 1.60 and Aristotle). No Short found. The hero is seizing power, so handle with care.
 - **The Golf Tee That Held Up a Building** (Wisconsin, 1937). Very visual; two Shorts exist.
@@ -183,7 +190,7 @@ Facts from search extracts only (the pages themselves could not be opened from h
 4. **The Elephant That Climbed a Staircase** (Bandoola, Burma to Assam, 1944). Steps cut into a cliff of about 270-300 feet, about 53 elephants (45 grown, 8 young; other pages say 45 or 47), refugees with them. **End:** the first one went up, the others followed. Hero is an animal. [NPR](https://www.npr.org/transcripts/342429813), [National Geographic](https://www.nationalgeographic.com/animals/article/140928-burma-elephant-teak-kipling-japan-world-war-ngbooktalk), [Caravan](https://caravanmagazine.in/history/hannibal-manipur-james-howard-williams-elephant-staircase)
 5. **The Umbrella That Chose a King** (Htilominlo, Pagan, about 1211). Five princes round a white umbrella; it leans towards one. **End:** the temple on that spot has the name. Legend; "youngest" is weakly supported. [Htilominlo](https://en.wikipedia.org/wiki/Htilominlo)
 
-Bench: **a village headman against an empire** (Alaungpaya, Moksobo, 1752: stockade, moat, wells filled, sortie on 20 June), but he was the hero of the last film.
+Then **made**, see 18: **the village headman who became king** (Alaungpaya, Moksobo, 1752), from the channel owner's own script. Sure: 46 villages, stockade and moat, the name Shwebo, about 5 ft 11 in and sunburnt (an English envoy), Dagon renamed Yangon in 1755, Pegu taken in 1757. Loose in the script: "eight years" is his reign (1752-1760), Ava came back in early January 1754, and "300 houses" was only found as "a few hundred households".
 
 Looked at and left out: **Nanda Bayin laughed to death** (only an uncited line; other sources say he was killed) · **Mindon moved a whole city** (only palace parts were moved by elephant).
 

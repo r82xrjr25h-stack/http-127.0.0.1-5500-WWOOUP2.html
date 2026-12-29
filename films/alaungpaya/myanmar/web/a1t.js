@@ -1,0 +1,2 @@
+import { film } from './film.js'; import { wrap } from './al.js'; import * as PG from './pagan3d.js'; import { macro } from './prop4.js'; const W = new URLSearchParams(location.search).get('a') || '123456', R = []; for (const i of W) { try { const m = await import('./a' + i + '.js'); R.push(...m['ROWS' + i]); } catch (e) { if (!/fetch/.test(e.message)) throw e; } }
+export const renderFrame = film(wrap(R).map(r => ({ ...r, draw: (f) => { const u = PG.uSt; u.uA.value = 1; u.uB.value = 0; u.uF.value = 0; u.uGl.value = .1; macro(false); r.draw(f); } })));
