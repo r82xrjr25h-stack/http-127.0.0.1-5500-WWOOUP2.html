@@ -18,7 +18,7 @@
 
 ကိုးကား
 https://en.wikipedia.org/wiki/Alaungpaya
-https://en.wikipedia.org/wiki/Konbaung–Hanthawaddy_War
+https://en.wikipedia.org/wiki/Konbaung%E2%80%93Hanthawaddy_War
 https://en.wikipedia.org/wiki/Shwebo
 https://en.wikipedia.org/wiki/Hsinbyushin
 မြေပုံ: Terrain Tiles (Mapzen/AWS), SRTM; Natural Earth
