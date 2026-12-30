@@ -1,0 +1,7 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>@font-face{font-family:Daung;src:url(/font.ttf)}body{margin:0;background:#000}canvas{display:block;width:100vw;height:100vh}</style></head><body><canvas id="cv"></canvas>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+await document.fonts.load('700 132px Daung','မနက်ဖြန်'); const { make } = await import('../src/film.js'); const F = await make(document.getElementById('cv')); window.F = F; let last = -99;
+// frames must be drawn in order: when jumping, run a few poses before
+window.at = (f) => { if (f !== last + 1) for (let g = Math.max(0, f - 8); g < f; g++) F.poseOnly ? F.poseOnly(g) : 0; F.at(f); last = f; }; F.at(0); window.__done = true;
+</script></body></html>
