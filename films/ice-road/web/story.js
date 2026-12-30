@@ -1,0 +1,3 @@
+import { film } from './film.js'; import { wrap, I } from './ic.js'; import * as R1 from './c1.js'; import * as R2 from './c2.js'; import * as R3 from './c3.js'; import * as R4 from './c4.js'; import * as R5 from './c5.js'; import * as R6 from './c6.js'; import { macro } from './prop4.js'; import { N as N_ } from './time.js'; export const N = N_;
+const R = wrap([...R1.ROWS1, ...R2.ROWS2, ...R3.ROWS3, ...R4.ROWS4, ...R5.ROWS5, ...R6.ROWS6]).map(r => ({ ...r, draw: (f) => { I.HALLG.scale.set(1, 1, 1); I.HALLG.position.y = 0; macro(false); r.draw(f); } })); // every picture starts from the same state, whichever worker draws it
+export const RUNS = R.map(r => r.at); export const renderFrame = film(R);
