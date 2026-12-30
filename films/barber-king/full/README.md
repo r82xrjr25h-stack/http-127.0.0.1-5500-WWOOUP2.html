@@ -16,6 +16,6 @@
 3. `node serve.mjs film 8803`, then `node sheet.mjs OUT.jpg 200 9 560:920:14` for a contact sheet.
 4. `node camcheck3.mjs 0 9999` lists turns over 95 degrees a second and heads that come close to the lens. `node scan.mjs scan 0 3002` draws every frame small and `python diff.py scan jpg 3002` finds jumps and dead frames. `python intact.py fr 3` checks that every full-size frame is whole.
 5. `./render.sh` draws the full-size frames four parts at a time (about 40 minutes on 4 cores). Do not make voice at the same time: together they need more than 16 GB.
-6. `node caps.mjs`, `python sound.py`, `python assemble.py OUT.mp4`. `sound.py` needs `smp/` as in the test, plus `crowd_yell` from the same CC0 library.
+6. `node caps.mjs`, `python sound.py`, `python assemble.py OUT.mp4`. `sound.py` needs `smp/` as in the test, plus `crowd_yell` from the same CC0 library. `python mixcheck.py KIT final16.wav` (the film's sound at 16 kHz, mono) compares what the Burmese recogniser hears in the finished mix with the script.
 
 The changes of place are hidden: a plank wall (hall to village), foam that closes over the lens (village to palace), and the razor, which shows the whisper scene as a mirror until it fills the screen.

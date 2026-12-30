@@ -13,7 +13,7 @@ def one(f):
             im.paste(q,((W-q.width)//2,round(CY*K)-q.height//2),q)
     return im.tobytes(),im.size
 if __name__=='__main__':
-    H=Image.open(f'{D}/0000.{X}').size[1]; full=W==1080; enc=['-preset','medium','-crf','16','-maxrate','13M','-bufsize','26M'] if full else ['-preset','veryfast','-crf','23']
+    H=Image.open(f'{D}/0000.{X}').size[1]; full=W==1080; enc=['-preset','medium','-crf','16','-maxrate','10.8M','-bufsize','21.6M'] if full else ['-preset','veryfast','-crf','23']
     p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r','30','-i','-','-i','mix.wav','-map','0:v','-map','1:a','-c:v','libx264',*enc,'-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-vf','scale=out_color_matrix=bt709:out_range=tv','-c:a','aac','-b:a','256k','-movflags','+faststart','-shortest',sys.argv[1]],stdin=subprocess.PIPE); th=[]
     with ProcessPoolExecutor(3) as e:
         for a in range(0,N,48):
