@@ -1,0 +1,6 @@
+import {createRequire} from 'module';const {chromium}=createRequire('/')('playwright');
+const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}),p=await b.newPage({viewport:{width:108,height:192}});p.on('pageerror',e=>console.log('[ERR]',e.message));
+await p.goto('http://127.0.0.1:8803/dev/film.html');await p.waitForFunction('window.__done',null,{timeout:120000});
+const r=await p.evaluate(()=>{const o=[];let q=null;for(let f=0;f<F.LEN;f++){F.poseOnly(f);const c=F.cam(f),d=c.l.map((v,i)=>v-c.p[i]),n=Math.hypot(...d),u=d.map(v=>v/n);let w=0,s=0;if(q&&f!==F.CA&&f!==F.CB){w=Math.acos(Math.min(1,u[0]*q.u[0]+u[1]*q.u[1]+u[2]*q.u[2]))*180/Math.PI*30;s=Math.hypot(...c.p.map((v,i)=>v-q.p[i]))*30;}o.push([f,Math.round(w),+s.toFixed(2)]);q={u,p:c.p};}return o;});
+const seg=(k,lim)=>{const S=[];let c=null;for(const x of r)if(x[k]>lim){if(c&&x[0]-c[1]<=3){c[1]=x[0];c[2]=Math.max(c[2],x[k]);}else S.push(c=[x[0],x[0],x[k]]);}return S.map(c=>`${c[0]}-${c[1]}:${c[2]}`).join('  ');};
+console.log('turn>80',seg(1,80));console.log('speed>3',seg(2,3));console.log('still',r.filter(x=>x[1]<.8&&x[2]<.02).map(x=>x[0]).join(' '));await b.close();

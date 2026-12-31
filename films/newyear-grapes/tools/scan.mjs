@@ -1,0 +1,5 @@
+// node scan.mjs OUTDIR F0 F1 [W] : every frame small (for jump / still checks and a moving preview)
+import {createRequire} from 'module';import fs from 'fs';const {chromium}=createRequire('/')('playwright');const [out,a,z,W=180]=process.argv.slice(2);fs.mkdirSync(out,{recursive:true});
+const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']}),p=await b.newPage({viewport:{width:+W,height:Math.round(W*16/9)}});p.on('pageerror',e=>console.log('[ERR]',e.message));p.on('console',m=>{const t=m.text();if(!t.includes('GPU stall'))console.log('[c]',t.slice(0,300))});
+await p.goto('http://127.0.0.1:8803/dev/film.html');await p.waitForFunction('window.__done',null,{timeout:180000});
+await p.evaluate(f=>{for(let g=Math.max(0,f-40);g<f;g++)F.poseOnly(g);},+a);for(let f=+a;f<+z;f++){await p.evaluate(f=>F.at(f),f);await p.screenshot({path:`${out}/${String(f).padStart(4,'0')}.jpg`,type:'jpeg',quality:88});}await b.close();console.log('done',a,z);
