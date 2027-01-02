@@ -1,0 +1,10 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{margin:0;background:#000}canvas{display:block;width:100vw;height:100vh}</style></head><body><canvas id="cv"></canvas>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+// dev only: places without people. pol.html?set=bridge ; window.at(frame, take, light, az, el, cam)
+import { THREE, makeStage, LIGHTS } from '../src/engine.js'; import { loadSet } from '../src/sets.js'; import { Replay, takeAt } from '../src/replay.js';
+const q = new URLSearchParams(location.search), S = makeStage(document.getElementById('cv')); S.renderer.setPixelRatio(1); const R = await new Replay(S).load(); const set = await loadSet(q.get('set')); S.scene.add(set.group); let cur = '';
+window.S = S; window.T = THREE; window.set = set; window.LIGHTS = LIGHTS;
+window.at = (f, light, az, el, cam) => { const k = takeAt(f), li = light || k.light, key = [li, az ?? k.az, el ?? k.el].join(); if (key !== cur) { cur = key; const l = set.lights.includes(li) ? li : set.lights[0], A = az ?? k.az, E = el ?? k.el; if (A != null) LIGHTS[l].az = A; if (E != null) LIGHTS[l].el = E; S.setLight(l); set.onLight?.(l); } const t = f / 30; set.tick?.(t, 0); S.U && (S.U.t.value = t); const c = S.camera; c.fov = R.pose(f, c); c.updateProjectionMatrix(); const v = new THREE.Vector3(0, 0, -2.2).applyQuaternion(c.quaternion).setY(0).add(c.position).setY(.6); if (cam) { c.position.set(...cam.p); c.lookAt(...cam.l); c.fov = cam.fov || 70; c.updateProjectionMatrix(); } S.focus(v); S.render(0); const i = S.renderer.info.render; return [i.calls, i.triangles]; };
+await document.fonts.ready; window.__done = true;
+</script></body></html>

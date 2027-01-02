@@ -1,0 +1,10 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{margin:0;background:#000}canvas{display:block;width:100vw;height:100vh}</style></head><body><canvas id="cv"></canvas>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"}}</script>
+<script type="module">
+import { THREE, makeStage } from '../src/engine.js'; import * as C from '../src/cast.js';
+const S = makeStage(document.getElementById('cv')); S.renderer.setPixelRatio(1); S.P.vig.value = 1.25; window.S = S; window.T = THREE; window.C = C; const q = new URLSearchParams(location.search), set = q.get('set') || 'plaza';
+const M = window.M = await import('../src/set_' + set + '.js'), s = window.s = M.build(); S.scene.add(s.group); S.setLight(s.lights[0]); s.onLight?.(s.lights[0]); window.act = (k, x, z, yaw, p = {}, o = {}) => { const a = new C.Actor(C.LOOKS[k], { q: 1, ...o }); S.scene.add(a.root); a.pose({ ...C.ACTIONS.idle(1), pos: [x, 0, z], yaw, ...p }); return a; };
+window.shot = (P, l, fov = 114) => { const k = S.camera; k.fov = fov; k.near = .02; k.up.set(0, 1, 0); k.position.set(...P); k.lookAt(...l); k.updateProjectionMatrix(); k.updateMatrixWorld(); const v = k.position.clone().set(...l).lerp(k.position, .35); v.y = .6; S.focus(v); S.render(0); };
+if (set === 'plaza') { const t = M.tableOf(3.6, 1.8, 1.02); s.group.add(t.group); window.tb = t; s.confetti(1); s.fw.set([{ t0: 0, p: [-7, 19, -30], r: 7, c: '#ff5a6a', c2: '#ffd070' }, { t0: -.35, p: [9, 23, -34], r: 9, c: '#5ac8ff', c2: '#ffffff', kind: 'palm' }, { t0: .2, p: [1, 27, -36], r: 7, c: '#ff4a8a', kind: 'heart', n: 80 }]); s.fw.at(.75); }
+window.__done = true;
+</script></body></html>
